@@ -4369,6 +4369,21 @@ const curveList = [
     }
   },
   {
+    id: "sinc-curve",
+    title: "Sinc Curve",
+    filename: "Sinc.html",
+    aliases: ["Sampling Function", "Cardinal Sine Curve"],
+    eqSortKey: "234.6",
+    done: true,
+    imgCount: 1,
+    equation: "y = a \\cdot \\dfrac{\\sin(x)}{x}, \\quad y = a \\cdot \\dfrac{\\sin(\\pi x)}{\\pi x}",
+    eqFind: ["y=", "y =", "sin", "sinc"],
+    imgSortKey: "234.6",
+    images: {
+      canonical: "Images/Sinc/Sinc01-360.avif"
+    }
+  },
+  {
     id: "sine-curve",
     title: "Sine Curve",
     filename: "Sine.html",

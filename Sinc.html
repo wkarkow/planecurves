@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sinc - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+
+<main>
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Sinc Curve</h1>
+      <p class="short-description">The Sinc curve is a sampling function, Fourier transform of a rectangular pulse.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/Sinc/Sinc01-360.avif"
+           alt="Sinc function, a=5, Normalized and unnormalized">
+      <figcaption>
+        Sinc function, a=5,
+        <span class="figcap-value" style="color:#000000">Normalized</span>,
+        <span class="figcap-value" style="color:#FF0000">Unnormalized</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 240px;">
+    <div class="equation-line">
+      <div class="equation-label">Sinc equation (unnormalized):</div>
+      \[ y = a \cdot \dfrac{\sin(x)}{x} \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Sinc equation (normalized):</div>
+      \[ y = a \cdot \dfrac{\sin(\pi x)}{\pi x} \]
+    </div>
+  </section>
+
+<section>
+  <h2>History and Applications</h2>
+  <p>The sinc function<sup>1,2</sup>, also called the sampling function or cardinal sine, takes the form \(\sin(x)/x\) (unnormalized) or \(\sin(\pi x)/(\pi x)\) (normalized), with the value 1 understood at the removable singularity \(x=0\). The functional form itself appears earlier in connection with spherical Bessel functions; Lord Rayleigh gave the expression for the zeroth-order spherical Bessel function of the first kind in the late nineteenth century. The short name “sinc,” a contraction of the Latin <em>sinus cardinalis</em>, was introduced by Philip M. Woodward (with I. L. Davies) in a 1952 paper on information theory and inverse probability in telecommunication, and repeated in Woodward’s 1953 book <em>Probability and Information Theory, with Applications to Radar</em>. Woodward noted that the function occurs so often in Fourier analysis that it merits a dedicated notation. The same kernel appears in the cardinal series of E. T. Whittaker (1915), later identified with the Whittaker–Shannon interpolation formula that reconstructs a band-limited continuous signal from its discrete samples. The normalized form is the Fourier transform of the unit rectangular (rect) function. Consequently the spectrum of a finite-duration rectangular pulse is a sinc, and the ideal low-pass filter whose frequency response is a perfect rectangle has a sinc impulse response. In the Nyquist–Shannon sampling theorem this property supplies the exact interpolating kernel: a signal strictly band-limited to half the sampling rate is recovered by summing its samples each multiplied by a suitably shifted normalized sinc. The same pair appears in Fourier-transform spectroscopy, where a finite observation window produces a sinc instrument function that must be deconvolved from the measured spectrum.</p>
+  <p>In physical optics the far-field amplitude diffraction pattern of a single rectangular slit is a sinc; the observed intensity is the square of that function. The first dark fringe therefore lies at a known multiple of the reciprocal of the slit width, fixing the angular width of the central lobe. Analogous sinc patterns arise in the far-field radiation of rectangular apertures and in the spectra of rectangular radar pulses. By contrast, the diffraction pattern of a circular aperture is the <a href="Airy.html">Airy disk</a>, whose radial intensity is proportional to \([2J_1(\rho)/\rho]^2\). Both patterns show a bright central lobe followed by side lobes of steadily decreasing amplitude. The side-lobe envelope of the single-slit intensity falls as \(x^{-2}\); the side-lobe envelope of the Airy-disk intensity falls as \(\rho^{-3}\). The circular case therefore dies away more rapidly. The two functions are not the same thing squared: the sinc is the Fourier transform of a rectangular aperture, while the Airy form is the Fourier transform of a circular disk expressed in radial coordinates. The extra power of decay follows from the asymptotic behaviour of the Bessel function that arises from the circular geometry.</p>
+</section>
+
+<section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathworld.wolfram.com/SincFunction.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/SincFunction.html</a> (definitions, Fourier-transform relation, sampling context)</li>
+      <li><a href="https://en.wikipedia.org/wiki/Sinc_function" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Sinc_function</a> (etymology Woodward 1952/1953, Rayleigh spherical Bessel, sampling theorem, diffraction)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:SINC (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep
+                 divpt xspan restartflag id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2 fa fb)
+  (setq id "Sinc"
+        iq "y=a·sinc(x)  (Normalized: sin(πx)/(πx); Unnormalized: sin(x)/x)"
+        dcl nil
+        opt nil
+        kw nil
+        mode 'param
+        dpr "# of divisions to x-span of division point"
+        dct 500
+        dpt '(5.0 0.0)
+        span nil
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (peak height)" 5.0)
+        fb (get_keyword 0 "Normalized Unnormalized" "Normalized or Unnormalized version?" "Normalized")
+        eq_display (strcat "\na=" (rtos fa 2 4) ", " fb)
+        xc '(eval a2)
+        yc (if (eq fb "Normalized") '(if (< (abs (eval a2)) 1e-12) fa (* fa (/ (sin (* pi (eval a2))) (* pi (eval a2)))))
+             '(if (< (abs (eval a2)) 1e-12) fa (* fa (/ (sin (eval a2)) (eval a2)))))
+        paramstep (/ xspan divcount)
+        skm '(nil T T)
+        a1 0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:SINC)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>
