@@ -41,12 +41,12 @@
 
   <section class="image-gallery">
     <figure>
-      <img src="images/ExpSpiral/ExpSpiral01-360.avif"
+      <img src="Images/ExpSpiral/ExpSpiral01-360.avif"
            alt="Exponential Spiral, a=1, start=Zero">
       <figcaption>Exponential Spiral, a=1, start=Zero</figcaption>
     </figure>
     <figure>
-      <img src="images/ExpSpiral/ExpSpiral02-360.avif"
+      <img src="Images/ExpSpiral/ExpSpiral02-360.avif"
            alt="Exponential Spiral, a=1, start=One">
       <figcaption>Exponential Spiral, a=1, start=One</figcaption>
     </figure>
@@ -91,7 +91,7 @@
         span 360
         kw (ca id iq dcl opt kw mode dpr dct dpt span))
   (setq fa (get_real 5 "a (scale)" 1.0)
-        fb (get_keyword 0 "Zero One" "Start where θ = Zero or One?" "One")
+        fb (get_keyword 0 "Zero One" "Start at θ = Zero or One?" "One")
         eq_display (strcat "\na=" (rtos fa 2 4) ", start=" fb)
         rval '(* fa (log (eval a2)))
         xc '(* (eval rval) (cos (eval a2)))
