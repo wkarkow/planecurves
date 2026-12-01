@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gielis Spiral - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Gielis Spiral</h1>
+      <p class="short-description">Gielis superformula modulated by a slow exponential growth factor so the angular shape is preserved while the curve spirals outward.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral01-360.avif"
+           alt="Gielis Spiral, Water Lily a=1,b=1,m=3,n1=4.5,n2=10,n3=10,c=1,d=0.015,f=0">
+      <figcaption>Gielis Spiral, Water Lily a=1,b=1,m=3,n1=4.5,n2=10,n3=10,c=1,d=0.015,f=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral02-360.avif"
+           alt="Gielis Spiral, Water Lily a=1,b=1,m=3,n1=4.5,n2=10,n3=10,c=1,d=0.015,f=1">
+      <figcaption>Gielis Spiral, Water Lily a=1,b=1,m=3,n1=4.5,n2=10,n3=10,c=1,d=0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral03-360.avif"
+           alt="Gielis Spiral, Figwort a=1,b=1,m=4,n1=12,n2=15,n3=15,c=1,d=0.03,f=0">
+      <figcaption>Gielis Spiral, Figwort a=1,b=1,m=4,n1=12,n2=15,n3=15,c=1,d=0.03,f=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral04-360.avif"
+           alt="Gielis Spiral, Figwort a=1,b=1,m=4,n1=12,n2=15,n3=15,c=1,d=0.03,f=1">
+      <figcaption>Gielis Spiral, Figwort a=1,b=1,m=4,n1=12,n2=15,n3=15,c=1,d=0.03,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral05-360.avif"
+           alt="Gielis Spiral, Horsetail a=1,b=1,m=7,n1=10,n2=6,n3=6,c=1,d=0.01,f=3">
+      <figcaption>Gielis Spiral, Horsetail a=1,b=1,m=7,n1=10,n2=6,n3=6,c=1,d=0.01,f=3</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral06-360.avif"
+           alt="Gielis Spiral, Horsetail a=1,b=1,m=7,n1=10,n2=6,n3=6,c=1,d=0.01,f=1">
+      <figcaption>Gielis Spiral, Horsetail a=1,b=1,m=7,n1=10,n2=6,n3=6,c=1,d=0.01,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral07-360.avif"
+           alt="Gielis Spiral, Horsetail a=1,b=1,m=7,n1=10,n2=6,n3=6,c=1,d=0.01,f=3">
+      <figcaption>Gielis Spiral, Horsetail a=1,b=1,m=7,n1=10,n2=6,n3=6,c=1,d=0.01,f=3</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral08-360.avif"
+           alt="Gielis Spiral, Raspberry a=1,b=1,m=5,n1=4,n2=4,n3=4,c=1,d=0.015,f=1">
+      <figcaption>Gielis Spiral, Raspberry a=1,b=1,m=5,n1=4,n2=4,n3=4,c=1,d=0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral09-360.avif"
+           alt="Gielis Spiral, Raspberry a=1,b=1,m=5,n1=4,n2=4,n3=4,c=1,d=-0.015,f=1">
+      <figcaption>Gielis Spiral, Raspberry a=1,b=1,m=5,n1=4,n2=4,n3=4,c=1,d=-0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral10-360.avif"
+           alt="Gielis Spiral, Raspberry a=1,b=1,m=5,n1=4,n2=4,n3=4,c=1,d=0.0,f=3">
+      <figcaption>Gielis Spiral, Raspberry a=1,b=1,m=5,n1=4,n2=4,n3=4,c=1,d=0.0,f=3</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral11-360.avif"
+           alt="Gielis Spiral, Starfish a=1,b=1,m=5,n1=2,n2=7,n3=7,c=1,d=0.015,f=1">
+      <figcaption>Gielis Spiral, Starfish a=1,b=1,m=5,n1=2,n2=7,n3=7,c=1,d=0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral12-360.avif"
+           alt="Gielis Spiral, Starfish a=1,b=1,m=5,n1=2,n2=7,n3=7,c=1,d=-0.015,f=1">
+      <figcaption>Gielis Spiral, Starfish a=1,b=1,m=5,n1=2,n2=7,n3=7,c=1,d=-0.015, f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral13-360.avif"
+           alt="Gielis Spiral, Heinz oval a=3,b=2,m=4,n1=3,n2=3,n3=3,c=1,d=0.015,f=1">
+      <figcaption>Gielis Spiral, Heinz oval a=3,b=2,m=4,n1=3,n2=3,n3=3,c=1,d=0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral14-360.avif"
+           alt="Gielis Spiral, Heinz oval a=3,b=2,m=4,n1=3,n2=3,n3=3,c=1,d=-0.015,f=1">
+      <figcaption>Gielis Spiral, Heinz oval a=3,b=2,m=4,n1=3,n2=3,n3=3,c=1,d=-0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral15-360.avif"
+           alt="Gielis Spiral, Whorl a=3,b=2,m=2,n1=3,n2=3,n3=2,c=1,d=0.01,f=1">
+      <figcaption>Gielis Spiral, Whorl a=3,b=2,m=2,n1=3,n2=3,n3=2,c=1,d=0.01,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral16-360.avif"
+           alt="Gielis Spiral, Whorl a=3,b=2,m=2,n1=3,n2=3,n3=2,c=1,d=-0.01,f=1">
+      <figcaption>Gielis Spiral, Whorl a=3,b=2,m=2,n1=3,n2=3,n3=2,c=1,d=-0.01,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral17-360.avif"
+           alt="Gielis Spiral, Leaf a=1,b=1,m=2,n1=0.5,n2=0.5,n3=0.5,c=1,d=0.0,f=3">
+      <figcaption>Gielis Spiral, Leaf a=1,b=1,m=2,n1=0.5,n2=0.5,n3=0.5,c=1,d=0.0,f=3</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral18-360.avif"
+           alt="Gielis Spiral, Leaf a=1,b=1,m=2,n1=0.5,n2=0.5,n3=0.5,c=1,d=0.015,f=1">
+      <figcaption>Gielis Spiral, Leaf a=1,b=1,m=2,n1=0.5,n2=0.5,n3=0.5,c=1,d=0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral19-360.avif"
+           alt="Gielis Spiral, Leaf a=1,b=1,m=2,n1=0.5,n2=0.5,n3=0.5,c=1,d=-0.015,f=1">
+      <figcaption>Gielis Spiral, Leaf a=1,b=1,m=2,n1=0.5,n2=0.5,n3=0.5,c=1,d=-0.015,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral20-360.avif"
+           alt="Gielis Spiral, Star a=1,b=1,m=5,n1=3,n2=6,n3=6,c=1,d=0.01,f=-1">
+      <figcaption>Gielis Spiral, Star a=1,b=1,m=5,n1=3,n2=6,n3=6,c=1,d=0.01,f=-1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral21-360.avif"
+           alt="Gielis Spiral, Star a=1,b=1,m=5,n1=3,n2=6,n3=6,c=1,d=-0.01,f=1">
+      <figcaption>Gielis Spiral, Star a=1,b=1,m=5,n1=3,n2=6,n3=6,c=1,d=-0.01,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral22-360.avif"
+           alt="Gielis Spiral, New Values a=1,b=1,m=4,n1=2,n2=2,n3=2,c=1,d=0.01,f=0">
+      <figcaption>Gielis Spiral, New Values a=1,b=1,m=4,n1=2,n2=2,n3=2,c=1,d=0.01,f=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral23-360.avif"
+           alt="Gielis Spiral, New Values a=1,b=1,m=4,n1=2,n2=2,n3=2,c=1,d=-0.01,f=1">
+      <figcaption>Gielis Spiral, New Values a=1,b=1,m=4,n1=2,n2=2,n3=2,c=1,d=-0.01,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral24-360.avif"
+           alt="Gielis Spiral, New Values a=1,b=1.5,m=5,n1=1,n2=3,n3=3,c=1,d=0.005,f=-1">
+      <figcaption>Gielis Spiral, New Values a=1,b=1.5,m=5,n1=1,n2=3,n3=3,c=1,d=0.005,f=-1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral25-360.avif"
+           alt="Gielis Spiral, New Values a=1,b=1.5,m=5,n1=1,n2=3,n3=3,c=1,d=-0.005,f=1">
+      <figcaption>Gielis Spiral, New Values a=1,b=1.5,m=5,n1=1,n2=3,n3=3,c=1,d=-0.005,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/GielisSpiral/GielisSpiral26-360.avif"
+           alt="Gielis Spiral, New Values a=1,b=2,m=3,n1=1,n2=4,n3=3,c=1,d=-0.005,f=1">
+      <figcaption>Gielis Spiral, New Values a=1,b=2,m=3,n1=1,n2=4,n3=3,c=1,d=-0.005,f=1</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 220px;">
+    <div class="equation-line">
+      <div class="equation-label">Gielis spiral polar equation:</div>
+      \[ r(\theta)=c\bigl(e^{d\theta}-f\bigr)\left[\left|\frac{\cos(m\theta/4)}{a}\right|^{n_2}+\left|\frac{\sin(m\theta/4)}{b}\right|^{n_3}\right]^{-1/n_1} \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The underlying shape is the Gielis superformula introduced by Belgian botanist Johan Gielis in 2003<sup>1,2</sup> as a polar generalization of the Lamé superellipse. The superformula recovers circles, squares, stars, and many plant cross-sections by varying the symmetry order \(m\) and the exponents \(n_1,n_2,n_3\). The version shown here multiplies that radius by a slow exponential factor \(c(e^{d\theta}-f)\) so the angular modulation is preserved while the curve grows (or contracts) with angle, producing a spiral.<sup>3</sup></p>
+    <p>The plant presets follow the examples in the 2003 American Journal of Botany paper (Nuphar, Scrophularia, Equisetum, raspberry).<sup>4</sup> Additional shapes (Heinz oval, whorl, leaf, star) illustrate other common parameter regimes. The pure superformula has been fitted to more than 50,000 biological specimens and is used for compact parametric descriptions in CAGD, CAD/CAM, antenna design, and computer graphics. The spiral form is useful whenever a self-similar angular profile must expand or contract with distance, for example in certain growth models or in generating spiral toolpaths and decorative patterns.<sup>5</sup></p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.90.3.333" target="_blank" rel="noopener noreferrer">https://bsapubs.onlinelibrary.wiley.com/doi/10.3732/ajb.90.3.333</a> (Gielis 2003, original superformula)</li>
+      <li><a href="https://www.2dcurves.com/power/powergc.html" target="_blank" rel="noopener noreferrer">https://www.2dcurves.com/power/powergc.html</a>(Simplified Gielis Superformula)</li>
+      <li><a href="https://en.wikipedia.org/wiki/Superformula" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Superformula</a></li>
+      <li><a href="https://researchoutreach.org/articles/superellipses-superformula-impact-gielis-transformations/" target="_blank" rel="noopener noreferrer">https://researchoutreach.org/articles/superellipses-superformula-impact-gielis-transformations/</a>(Superformula applications)</li>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a>(Alexander Heinz, "The Book of Spirals")</li>
+
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:GIELISSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep divpt xspan
+                         restartflag id iq dcl opt kw mode dpr dct dpt span eq_display rval xc yc skm a1 a2 x1 y1 x2 y2 fa fb fc fd fe ff fg fh fi)
+  (setq id "Gielis Spiral"
+        iq "r=c·(e^d-f)[|cos(m·θ/4)/a|^n2 + |sin(m·θ/4)/b|^n3]^(-1/n1)"
+        dcl "GIELISSPIRAL"
+        opt '("Water Lily" "Figwort" "Horsetail" "Raspberry" "Starfish" "Heinz oval" "Whorl" "Leaf" "Star" "New Values")
+        kw 0
+        mode 'polar
+        dpr "# of divisions around circle"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span))
+  (cond
+    ((eq kw 0)
+       (setq fa 1.0
+             fb 1.0
+             fc 3.0
+             fd 4.5
+             fe 10.0
+             ff 10.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.015)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 1)
+       (setq fa 1.0
+             fb 1.0
+             fc 4.0
+             fd 12.0
+             fe 15.0
+             ff 15.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.03)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 2)
+       (setq fa 1.0
+             fb 1.0
+             fc 7.0
+             fd 10.0
+             fe 6.0
+             ff 6.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.01)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 3)
+       (setq fa 1.0
+             fb 1.0
+             fc 5.0
+             fd 4.0
+             fe 4.0
+             ff 4.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.015)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 4)
+       (setq fa 1.0
+             fb 1.0
+             fc 5.0
+             fd 2.0
+             fe 7.0
+             ff 7.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.015)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 5)
+       (setq fa 3.0
+             fb 2.0
+             fc 4.0
+             fd 3.0
+             fe 3.0
+             ff 3.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.015)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 6)
+       (setq fa 3.0
+             fb 2.0
+             fc 2.0
+             fd 3.0
+             fe 3.0
+             ff 2.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.01)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 7)
+       (setq fa 1.0
+             fb 1.0
+             fc 2.0
+             fd 0.5
+             fe 0.5
+             ff 0.5
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.015)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 8)
+       (setq fa 1.0
+             fb 1.0
+             fc 5.0
+             fd 3.0
+             fe 6.0
+             ff 6.0
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.015)
+             fi (get_real 0 "f (starting offset from 1,0): " 1.0)))
+    ((eq kw 9)
+       (setq fa (get_real 2 "a (cos scale): " 1.0)
+             fb (get_real 2 "b (sin scale): " 1.0)
+             fc (get_real 2 "m (symmetry order): " 4.0)
+             fd (get_real 2 "n1 (outer exponent): " 2.0)
+             fe (get_real 2 "n2 (cos exponent): " 2.0)
+             ff (get_real 2 "n3 (sin exponent): " 2.0)
+             fg (get_real 2 "c (scale): " 1.0)
+             fh (get_real 0 "d (exponential growth factor): " 0.01)
+             fi (get_real 0 "f (starting offset from 1,0): " 0.0))))
+  (setq eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", m=" (rtos fc 2 4) ", n1=" (rtos fd 2 4) ", n2=" (rtos fe 2 4)
+                           ", n3=" (rtos ff 2 4) ", c=" (rtos fg 2 4) ", d=" (rtos fh 2 4) ", f=" (rtos fi 2 4))
+        rval '(* fg (- (exp (* fh (eval a2))) fi) (alt_expt (+ (alt_expt (abs (/ (cos (* (/ fc 4.0) (eval a2))) fa)) fe nil) (alt_expt (abs (/ (sin (* (/ fc 4.0) (eval a2))) fb)) ff nil)) (/ -1.0 fd) nil))
+        xc '(* (eval rval) (cos (eval a2)))
+        yc '(* (eval rval) (- (sin (eval a2))))
+        skm '(T T T)
+        a1 0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:GIELISSPIRAL)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

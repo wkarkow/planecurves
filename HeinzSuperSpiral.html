@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heinz Super Spiral - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Heinz Super Spiral</h1>
+      <p class="short-description">Family of decorative parametric spirals formed by additive combinations of power-law and harmonic terms, drawn from Alexander Heinz’s Book of Spirals.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral01-360.avif"
+           alt="Heinz Super Spiral 1 a=1,b=1,c=0.03,d=0.1">
+      <figcaption>Heinz Super Spiral 1 a=1,b=1,c=0.03,d=0.1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral02-360.avif"
+           alt="Heinz Super Spiral 2 a=1,b=1,c=0.01,d=1/15,e=0.018,f=1/70">
+      <figcaption>Heinz Super Spiral 2 a=1,b=1,c=0.01,d=1/15,e=0.018,f=1/70</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral03-360.avif"
+           alt="Heinz Super Spiral 3 a=1,b=1,c=0.005,d=1/15,e=0.005,f=1/19">
+      <figcaption>Heinz Super Spiral 3 a=1,b=1,c=0.005,d=1/15,e=0.005,f=1/19</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral04-360.avif"
+           alt="Heinz Super Spiral 4 a=1,b=10,c=1.06,d=1">
+      <figcaption>Heinz Super Spiral 4 a=1,b=10,c=1.06,d=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral05-360.avif"
+           alt="Heinz Super Spiral 5 a=0.003,b=2,c=1,d=0.03,e=0.1">
+      <figcaption>Heinz Super Spiral 5 a=0.003,b=2,c=1,d=0.03,e=0.1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral06-360.avif"
+           alt="Heinz Super Spiral 6 a=1,b=1.6,c=1,d=5,e=1">
+      <figcaption>Heinz Super Spiral 6 a=1,b=1.6,c=1,d=5,e=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral07-360.avif"
+           alt="Heinz Super Spiral 7 a=0.17,b=2,c=1,d=2,e=0.1,f=0.2,g=2,h=3">
+      <figcaption>Heinz Super Spiral 7 a=0.17,b=2,c=1,d=2,e=0.1,f=0.2,g=2,h=3</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral08-360.avif"
+           alt="Heinz Super Spiral 8 a=1,b=1,c=0.2,d=1,e=20,f=1">
+      <figcaption>Heinz Super Spiral 8 a=1,b=1,c=0.2,d=1,e=20,f=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral09-360.avif"
+           alt="Heinz Super Spiral 9 a=2,b=1">
+      <figcaption>Heinz Super Spiral 9 a=2,b=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral10-360.avif"
+           alt="Heinz Super Spiral 10 a=0.125,b=8,c=1">
+      <figcaption>Heinz Super Spiral 10 a=0.125,b=8,c=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral11-360.avif"
+           alt="Heinz Super Spiral 11 a=1.8,b=0.1,c=12,d=4.05,e=1">
+      <figcaption>Heinz Super Spiral 11 a=1.8,b=0.1,c=12,d=4.05,e=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral12-360.avif"
+           alt="Heinz Super Spiral 12 a=2,b=0.2,c=5,d=3.08,e=1">
+      <figcaption>Heinz Super Spiral 12 a=2,b=0.2,c=5,d=3.08,e=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzSuperSpiral/HeinzSuperSpiral13-360.avif"
+           alt="Heinz Super Spiral 13 a=0.5,b=0.05,c=20,d=9.056,e=1">
+      <figcaption>Heinz Super Spiral 13 a=0.5,b=0.05,c=20,d=9.056,e=1</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 420px;">
+    <div class="equation-line">
+      <div class="equation-label">Heinz-1 parametric equations:</div>
+      \[ x = a\theta\cos(b\theta) + c\theta\cos(d\theta), \quad y = a\theta\sin(b\theta) + c\theta\sin(d\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-2 & 3 parametric equations:</div>
+      \[ x = a\theta\cos(b\theta) + c\theta\cos(d\theta) + e\theta\cos(f\theta), \quad y = a\theta\sin(b\theta) + c\theta\sin(d\theta) + e\theta\sin(f\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-4 parametric equations:</div>
+      \[ x = \bigl(a\theta + b\cos(c\theta)\bigr)\cos(d\theta), \quad y = \bigl(a\theta + b\cos(c\theta)\bigr)\sin(d\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-5 parametric equations:</div>
+      \[ x = a\theta^{b}\cos(c\theta) + d\theta\cos(e\theta), \quad y = a\theta^{b}\sin(c\theta) + d\theta\sin(e\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-6 parametric equations:</div>
+      \[ x = a\theta^{b}\cos(c\theta), \quad y = d\theta^{e}\sin(c\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-7 parametric equations:</div>
+      \[ x = a\theta^{b}\cos(c\theta) + d\theta\cos(e\theta), \quad y = f\theta^{g}\sin(c\theta) + h\theta\cos(e\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-8 parametric equations:</div>
+      \[ x = a\theta\sin(b\theta), \quad y = -c\theta\cos(d\theta) + e\ln(f\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-9 parametric equations:</div>
+      \[ x = \frac{\sin(a\theta)}{a\theta}\sin(b\theta), \quad y = \frac{\sin(a\theta)}{a\theta}\cos(b\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-10 parametric equations:</div>
+      \[ x = e^{-a\theta}\sin(b\theta)\cos(c\theta), \quad y = e^{-a\theta}\sin(b\theta)\sin(c\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Heinz-11,12,13 parametric equations:</div>
+      \[ x = \bigl(a + b\theta + c\cos(d\theta)\bigr)\cos(e\theta), \quad y = \bigl(a + b\theta + c\cos(d\theta)\bigr)\sin(e\theta) \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The forms are drawn from the preview of Alexander Heinz’s <em>Book of Spirals</em> on MathCurve.<sup>1</sup> They consist of additive combinations of power-law radial growth \(\theta^{b}\) with one or more harmonic terms of the form \(\theta\cos(k\theta)\) or \(\theta\sin(k\theta)\), or of a radius that is itself the sum of a linear term and a cosine modulation before the polar conversion. The result is a family of decorative spirals whose local radius and angular spacing both vary periodically.</p>
+    <p>No independent engineering or natural-science applications peculiar to any of these particular combinations were located. Ordinary Archimedean and power-law spirals appear in phyllotaxis, spiral antennas, compressor volutes, and certain growth models; the added harmonic terms supply a controlled periodic ripple that can be used for decorative patterns or for testing parametric curve routines in CAD.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a> (Alexander Heinz, <em>Book of Spirals</em> preview)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:HEINZSUPERSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep restartflag
+                             id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2 fa fb fc fd fe ff fg fh)
+  (setq id "Heinz Super Spiral"
+        iq ""
+        dcl "HEINZSUPERSPIRAL"
+        opt '("Heinz-1" "Heinz-2" "Heinz-3" "Heinz-4" "Heinz-5" "Heinz-6" "Heinz-7" "Heinz-8" "Heinz-9" "Heinz-10" "Heinz-11" "Heinz-12" "Heinz-13")
+        kw 0
+        mode 'polar
+        dpr "# of divisions in 2π"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span))
+  (cond
+    ((eq kw 0)
+     (princ "x = aθ cos(bθ) + cθ cos(dθ), y = aθ sin(bθ) + cθ sin(dθ)")
+     (setq fa (get_real 2 "a (1st harmonic amplitude): " 1.0)
+           fb (get_real 2 "b (1st harmonic frequency): " 1.0)
+           fc (get_real 2 "c (2nd harmonic amplitude): " 0.03)
+           fd (get_real 2 "d (2nd harmonic frequency): " 0.1)
+           eq_display (strcat "\nHeinz-1: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4))
+           xc '(+ (* fa (eval a2) (cos (* fb (eval a2)))) (* fc (eval a2) (cos (* fd (eval a2)))))
+           yc '(+ (* fa (eval a2) (sin (* fb (eval a2)))) (* fc (eval a2) (sin (* fd (eval a2)))))))
+    ((eq kw 1)
+     (princ "x = aθ cos(bθ) + cθ cos(dθ) + eθ cos(fθ), y = aθ sin(bθ) + cθ sin(d) + eθ sin(fθ)")
+     (setq fa (get_real 2 "a (1st harmonic amplitude): " 1.0)
+           fb (get_real 2 "b (1st harmonic frequency): " 1.0)
+           fc (get_real 2 "c (2nd harmonic amplitude): " 0.01)
+           fd (get_real 2 "d (2nd harmonic frequency): " (/ 1.0 15.0))
+           fe (get_real 2 "e (3rd harmonic amplitude): " 0.018)
+           ff (get_real 2 "f (3rd harmonic frequency): " (/ 1.0 70.0))
+           eq_display (strcat "\nHeinz-2: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4) ", f=" (rtos ff 2 4))
+           xc '(+ (* fa (eval a2) (cos (* fb (eval a2)))) (* fc (eval a2) (cos (* fd (eval a2)))) (* fe (eval a2) (cos (* ff (eval a2)))))
+           yc '(+ (* fa (eval a2) (sin (* fb (eval a2)))) (* fc (eval a2) (sin (* fd (eval a2)))) (* fe (eval a2) (sin (* ff (eval a2)))))))
+    ((eq kw 2)
+     (princ "x = aθ cos(bθ) + cθ cos(dθ) + eθ cos(fθ), y = aθ sin(bθ) + cθ sin(d) + eθ sin(fθ)")
+     (setq fa (get_real 2 "a (1st harmonic amplitude): " 1.0)
+           fb (get_real 2 "b (1st harmonic frequency): " 1.0)
+           fc (get_real 2 "c (2nd harmonic amplitude): " 0.005)
+           fd (get_real 2 "d (2nd harmonic frequency): " (/ 1.0 15.0))
+           fe (get_real 2 "e (3rd harmonic amplitude): " 0.005)
+           ff (get_real 2 "f (3rd harmonic frequency): " (/ 1.0 19.0))
+           eq_display (strcat "\nHeinz-3: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4) ", f=" (rtos ff 2 4))
+           xc '(+ (* fa (eval a2) (cos (* fb (eval a2)))) (* fc (eval a2) (cos (* fd (eval a2)))) (* fe (eval a2) (cos (* ff (eval a2)))))
+           yc '(+ (* fa (eval a2) (sin (* fb (eval a2)))) (* fc (eval a2) (sin (* fd (eval a2)))) (* fe (eval a2) (sin (* ff (eval a2)))))))
+    ((eq kw 3)
+     (princ "x = (aθ + b·cos(cθ))cos(dθ), y = (aθ + b·cos(cθ))sin(dθ)")
+     (setq fa (get_real 2 "a (θ multiplier): " 1.0)
+           fb (get_real 2 "b (harmonic amplitude): " 10.0)
+           fc (get_real 2 "c (1st harmonic frequency): " 1.06)
+           fd (get_real 2 "d (2nd harmonic frequency): " 1.0)
+           eq_display (strcat "\nHeinz-4: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4))
+           xc '(* (+ (* fa (eval a2)) (* fb (cos (* fc (eval a2))))) (cos (* fd (eval a2))))
+           yc '(* (+ (* fa (eval a2)) (* fb (cos (* fc (eval a2))))) (sin (* fd (eval a2))))))
+    ((eq kw 4)
+     (princ "x = aθᵇ·cos(cθ) + dθ cos(eθ), y = aθᵇ·sin(cθ) + dθ sin(eθ)")
+     (setq fa (get_real 2 "a (1st harmonic amplitude): " 0.003)
+            fb (get_real 2 "b (θ exponent): " 2.0)
+            fc (get_real 2 "c (1st harmonic frequency): " 1.0)
+            fd (get_real 2 "d (2nd harmonic amplitude): " 0.03)
+            fe (get_real 2 "e (2nd harmonic frequency): " 0.1)
+           eq_display (strcat "\nHeinz-5: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4))
+           xc '(+ (* fa (alt_expt (eval a2) fb nil) (cos (* fc (eval a2)))) (* fd (eval a2) (cos (* fe (eval a2)))))
+           yc '(+ (* fa (alt_expt (eval a2) fb nil) (sin (* fc (eval a2)))) (* fd (eval a2) (sin (* fe (eval a2)))))))
+    ((eq kw 5)
+     (princ "x = aθᵇ·cos(cθ), y = dθᵉ·sin(cθ)")
+     (setq fa (get_real 2 "a (x harmonic amplitude): " 1.0)
+           fb (get_real 2 "b (x-θ exponent): " 1.6)
+           fc (get_real 2 "c (x harmonic frequency): " 1.0)
+           fd (get_real 2 "d (y harmonic amplitude): " 5.0)
+           fe (get_real 2 "e (y-θ exponent): " 1.0)
+           eq_display (strcat "\nHeinz-6: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4))
+           xc '(* fa (alt_expt (eval a2) fb nil) (cos (* fc (eval a2))))
+           yc '(* fd (alt_expt (eval a2) fe nil) (sin (* fc (eval a2))))))           
+    ((eq kw 6)
+     (princ "x=aθᵇ·cos(cθ) + dθ cos(eθ), y=fθᵍ·sin(cθ) + hθ cos(eθ)")
+     (setq fa (get_real 2 "a (1st x harmonic amplitude): " 0.17)
+           fb (get_real 2 "b (1st x harmonic exponent): " 2.0)
+           fc (get_real 2 "c (1st harmonic frequency): " 1.0)
+           fd (get_real 2 "d (2nd x harmonic amplitude): " 2.0)
+           fe (get_real 2 "e (2nd harmonic frequency): " 0.1)
+           ff (get_real 2 "f (1st y harmonic amplitude): " 0.2)
+           fg (get_real 2 "g (1st y harmonic exponent): " 2.0)
+           fh (get_real 2 "h (2nd y harmonic amplitude): " 3.0)
+           eq_display (strcat "\nHeinz-7: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4)
+                              ", e=" (rtos fe 2 4) ", f=" (rtos ff 2 4) ", g=" (rtos fg 2 4) ", h=" (rtos fh 2 4))
+           xc '(+ (* fa (alt_expt (eval a2) fb nil) (cos (* fc (eval a2)))) (* fd (eval a2) (cos (* fe (eval a2)))))
+           yc '(+ (* ff (alt_expt (eval a2) fg nil) (sin (* fc (eval a2)))) (* fh (eval a2) (cos (* fe (eval a2)))))))
+    ((eq kw 7)
+     (princ "x = aθ sin(bθ), y = -cθ·cos(dθ) + e ln(fθ)")
+     (setq fa (get_real 2 "a (x amplitude): " 1.0)
+           fb (get_real 2 "b (x harmonic frequency): " 1.0)
+           fc (get_real 2 "c (1st y amplitude): " 0.2)
+           fd (get_real 2 "d (1st harmonic frequency): " 1.0)
+           fe (get_real 2 "e (2nd y amplitude): " 20.0)
+           ff (get_real 2 "f (2nd log frequency): " 1.0)
+           eq_display (strcat "\nHeinz-8: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4) ", f=" (rtos ff 2 4))
+           xc '(* fa (eval a2) (sin (* fb (eval a2))))
+           yc '(+ (* (- fc) (eval a2) (cos (* fd (eval a2)))) (* fe (log (* ff (avoid_zero (eval a2))))))))
+    ((eq kw 8)
+     (princ "x = (sin(aθ)/aθ)sin(bθ), y = (sin(aθ)/aθ)cos(bθ)")
+     (setq fa (get_real 2 "a (numerator θ multiplier): " 2.0)
+           fb (get_real 2 "b (denominator θ multiplier): " 1.0)
+           eq_display (strcat "\nHeinz-9: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4))
+           xc '(- (* (/ (sin (* fa (eval a2))) (avoid_zero (* fa (eval a2)))) (sin (* fb (eval a2)))))
+           yc '(if (< (eval a2) 1e-6) 1.0 (* (/ (sin (* fa (eval a2))) (avoid_zero (* fa (eval a2)))) (cos (* fb (eval a2)))))))
+    ((eq kw 9)
+     (princ "x = e^-aθ·sin(bθ)cos(cθ), y = e^-aθ·sin(bθ)sin(cθ)")
+     (setq fa (get_real 2 "a (exponent): " 0.125)
+           fb (get_real 2 "b (1st harmonic frequency): " 8.0)
+           fc (get_real 2 "c (2nd harmonic frequency): " 1.0)
+           eq_display (strcat "\nHeinz-10: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4))
+           xc '(* (exp (* (- fa) (eval a2))) (sin (* fb (eval a2))) (cos (* fc (eval a2))))
+           yc '(* (exp (* (- fa) (eval a2))) (sin (* fb (eval a2))) (sin (* fc (eval a2))))))
+    ((eq kw 10)
+     (princ "x = (a+bθ+c·cos(dθ))cos(eθ), y = (a+bθ+c·cos(dθ))sin(eθ)")
+      (setq fa (get_real 2 "a (offset): " 1.8)
+             fb (get_real 2 "b (θ multiplier): " 0.1)
+             fc (get_real 2 "c (harmonic amplitude): " 12.0)
+             fd (get_real 2 "d (1st harmonic frequency): " 4.05)
+             fe (get_real 2 "e (2nd harmonic frequency): " 1.0)
+             eq_display (strcat "\nHeinz-11: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4))
+             xc '(* (+ fa (* fb (eval a2)) (cos (* fd (eval a2)))) (cos (* fe (eval a2))))
+             yc '(* (+ fa (* fb (eval a2)) (cos (* fd (eval a2)))) (sin (* fe (eval a2))))))
+    ((eq kw 11)
+     (princ "x = (a+bθ+c·cos(dθ))cos(eθ), y = (a+bθ+c·cos(dθ))sin(eθ)")
+      (setq fa (get_real 2 "a (offset): " 2.0)
+             fb (get_real 2 "b (θ multiplier): " 0.2)
+             fc (get_real 2 "c (harmonic amplitude): " 5.0)
+             fd (get_real 2 "d (1st harmonic frequency): " 3.08)
+             fe (get_real 2 "e (2nd harmonic frequency): " 1.0)
+             eq_display (strcat "\nHeinz-11: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4))
+             xc '(* (+ fa (* fb (eval a2)) (cos (* fd (eval a2)))) (cos (* fe (eval a2))))
+             yc '(* (+ fa (* fb (eval a2)) (cos (* fd (eval a2)))) (sin (* fe (eval a2))))))
+    ((eq kw 12)
+     (princ "x = (a+bθ+c·cos(dθ))cos(eθ), y = (a+bθ+c·cos(dθ))sin(eθ)")
+      (setq fa (get_real 2 "a (offset): " 0.5)
+             fb (get_real 2 "b (θ multiplier): " 0.05)
+             fc (get_real 2 "c (harmonic amplitude): " 20.0)
+             fd (get_real 2 "d (1st harmonic frequency): " 9.056)
+             fe (get_real 2 "e (2nd harmonic frequency): " 1.0)
+             eq_display (strcat "\nHeinz-11: a=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4) ", e=" (rtos fe 2 4))
+             xc '(* (+ fa (* fb (eval a2)) (cos (* fd (eval a2)))) (cos (* fe (eval a2))))
+             yc '(* (+ fa (* fb (eval a2)) (cos (* fd (eval a2)))) (sin (* fe (eval a2)))))))
+  (setq skm (if (eq kw 8) '(nil T T) '(T T T))
+        a1 0.0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:HEINZSUPERSPIRAL)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

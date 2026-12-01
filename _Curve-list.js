@@ -1718,8 +1718,8 @@ const curveList = [
     aliases: ["Ovoid", "Oval", "Double Egg", "Hortsch egg", "Granvill egg", "Rosillo Egg", "Sillke Egg", "Bastelein Egg", "Jacobs Egg", "Szego Egg", "Descartes Egg", "Maclaurin Egg", "Bernoulli Egg", "deSluze Egg", "Blaschke Egg", "Skovgaard Egg", "Babois Egg", "Bouma Egg", "Neyt Egg", "Yamamoto Egg"],
     eqSortKey: "092",
     done: true,
-    imgCount: 24,
-    equation: "r = a\\cos^{2}\\theta, \\quad r = a\\,e^{\\cos 2\\theta}\\cos^{2}\\theta, \\quad x = b + r\\cos t, y = \\frac{a r\\sin t}{b + r\\cos t}, \\quad y = \\pm(b-x)\\sqrt{\\frac{a^{2}-x^{2}}{c-x}}, \\quad y = \\pm\\frac{2}{3}\\sqrt{\\frac{1-x^{2}}{1+3ax}}, \\quad y = \\pm\\frac{2}{3}\\sqrt{(1-x^{2})(1-3ax)}, \\quad y = \\pm\\frac{2}{3}\\sqrt{(1-x^{2})e^{-3ax}}, \\quad y = \\pm\\frac{2}{3}\\sqrt{(1-x^{2})\\frac{1-3ax}{1+3ax}}, \\\\ y = \\pm\\sqrt{\\frac{1-x^{2}}{a\\,b^{x}}}, \\quad y = \\pm\\sqrt{e^{2x-2}-x^{2}-0.02}, \\quad x^{3}+y^{3}+0.06=3xy, \\quad y = \\pm\\sqrt{\\frac{x^{2}(3-x)-0.01}{1+x}}, \\quad y = \\pm\\sqrt{\\frac{\\sqrt{8x^{2}+0.96}-(2x^{2}+1)}{2}}, \\quad y = \\pm\\sqrt{\\frac{-x^{3}+1.5x^{2}-0.04}{x+0.5}}, \\quad y = \\pm\\sqrt{\\bigl|\\sin x + 0.1\\sin 2x\\bigr|}, \\\\ y = \\pm\\sqrt{x\\bigl(\\sqrt{a}-\\sqrt{x}\\bigr)}, \\quad y = \\pm\\sqrt{\\dfrac{6.4 - e(x-3)^{2}}{2x}}, \\quad y = \\pm\\sqrt{3\\sqrt{2x+1}-2x-3}, \\quad y = \\pm\\sqrt{\\dfrac{1}{\\varphi}\\bigl(0.1 - \\bigl(\\sqrt{x} - \\dfrac{1}{\\varphi}\\bigr)^{2}\\bigr)},\\quad \\varphi = \\dfrac{1+\\sqrt{5}}{2}, \\quad y = \\pm\\sqrt{2^{x}-x^{2}}, \\quad y = \\pm\\sqrt{x - \\dfrac{\\cosh x}{e}}, \\\\ y = \\pm\\dfrac{1}{2.8}\\sqrt{-\\ln\\bigl(1 + e^{-x} - e^{-4x^{2}}\\bigr)}",
+    imgCount: 25,
+    equation: "r = a\\cos^{2}\\theta, \\quad r = a\\,e^{\\cos 2\\theta}\\cos^{2}\\theta, \\quad x = b + r\\cos t, y = \\frac{a r\\sin t}{b + r\\cos t}, \\quad y = \\pm(b-x)\\sqrt{\\frac{a^{2}-x^{2}}{c-x}}, \\quad y = \\pm\\frac{2}{3}\\sqrt{\\frac{1-x^{2}}{1+3ax}}, \\quad y = \\pm\\frac{2}{3}\\sqrt{(1-x^{2})(1-3ax)}, \\quad y = \\pm\\frac{2}{3}\\sqrt{(1-x^{2})e^{-3ax}}, \\quad y = \\pm\\frac{2}{3}\\sqrt{(1-x^{2})\\frac{1-3ax}{1+3ax}}, \\\\ y = \\pm\\sqrt{\\frac{1-x^{2}}{a\\,b^{x}}}, \\quad y = \\pm\\sqrt{e^{2x-2}-x^{2}-0.02}, \\quad x^{3}+y^{3}+0.06=3xy, \\quad y = \\pm\\sqrt{\\frac{x^{2}(3-x)-0.01}{1+x}}, \\quad y = \\pm\\sqrt{\\frac{\\sqrt{8x^{2}+0.96}-(2x^{2}+1)}{2}}, \\quad y = \\pm\\sqrt{\\frac{-x^{3}+1.5x^{2}-0.04}{x+0.5}}, \\quad y = \\pm\\sqrt{\\bigl|\\sin x + 0.1\\sin 2x\\bigr|}, \\\\ y = \\pm\\sqrt{x\\bigl(\\sqrt{a}-\\sqrt{x}\\bigr)}, \\quad y = \\pm\\sqrt{\\dfrac{6.4 - e(x-3)^{2}}{2x}}, \\quad y = \\pm\\sqrt{3\\sqrt{2x+1}-2x-3}, \\quad y = \\pm\\sqrt{\\dfrac{1}{\\varphi}\\bigl(0.1 - \\bigl(\\sqrt{x} - \\dfrac{1}{\\varphi}\\bigr)^{2}\\bigr)},\\quad \\varphi = \\dfrac{1+\\sqrt{5}}{2}, \\quad y = \\pm\\sqrt{2^{x}-x^{2}}, \\quad y = \\pm\\sqrt{x - \\dfrac{\\cosh x}{e}}, \\\\ y = \\pm\\dfrac{1}{2.8}\\sqrt{-\\ln\\bigl(1 + e^{-x} - e^{-4x^{2}}\\bigr)}, \\quad x = k + k\\sin^{2}t + \\cos t\\sqrt{R^{2}-k^{2}\\sin^{2}t} + r\\cos t,\\ y = \\sin t\\bigl(\\sqrt{R^{2}-k^{2}\\sin^{2}t} - k\\cos t - r\\bigr)",
     eqFind: ["x=", "x =", "y=", "y =", "x^2", "y^2", "theta", "sin", "cos^2", "theta", "e^", "sqrt", "x^3", "y^3", "phi", "cosh", "ln"],
     imgSortKey: "092",
     images: {
@@ -1990,6 +1990,22 @@ const curveList = [
     imgSortKey: "106.5",
     images: {
       canonical: "Images/ExponInvolute/ExponInvolute01-360.avif"
+    }
+  },
+  {
+    id: "exponential-spiral",
+    title: "Exponential Spiral",
+    filename: "ExpSpiral.html",
+    aliases: [],
+    eqSortKey: "106.6",
+    done: true,
+    imgCount: 2,
+    equation: "r = a \\ln \\theta",
+    eqFind: ["r=", "r =", "ln", "theta"],
+    imgSortKey: "106.6",
+    images: {
+      canonical: "Images/ExpSpiral/ExpSpiral01-360.avif",
+      variant1: "Images/ExpSpiral/ExpSpiral02-360.avif"
     }
   },
   {
@@ -2296,6 +2312,23 @@ const curveList = [
     }
   },
   {
+    id: "gielis-spiral",
+    title: "Gielis Spiral",
+    filename: "GielisSpiral.html",
+    aliases: ["Superformula Spiral"],
+    eqSortKey: "122.1",
+    done: true,
+    imgCount: 26,
+    equation: "r(\\theta)=c\\bigl(e^{d\\theta}-f\\bigr)\\left[\\left|\\frac{\\cos(m\\theta/4)}{a}\\right|^{n_2}+\\left|\\frac{\\sin(m\\theta/4)}{b}\\right|^{n_3}\\right]^{-1/n_1}",
+    eqFind: ["r=", "r =", "e^", "theta", "cos^", "sin^"],
+    imgSortKey: "122.1",
+    images: {
+      canonical: "Images/GielisSpiral/GielisSpiral12-360.avif",
+      variant1: "Images/GielisSpiral/GielisSpiral16-360.avif",
+      variant2: "Images/GielisSpiral/GielisSpiral24-360.avif"      
+    }
+  },
+  {
     id: "gompertz-curve",
     title: "Gompertz Curve",
     filename: "Gompertz.html", 
@@ -2478,6 +2511,57 @@ const curveList = [
       canonical: "Images/Heart/Heart02-360.avif",
       variant1: "Images/Heart/Heart03-360.avif",
       variant2: "Images/Heart/Heart04-360.avif"      
+    }
+  },
+  {
+    id: "heinz-diamond",
+    title: "Heinz Diamond Spiral",
+    filename: "HeinzDiamond.html",
+    aliases: [],
+    eqSortKey: "133.1",
+    done: true,
+    imgCount: 5,
+    equation: "x = \\exp(t/a) \\cdot \\cos t \\cdot |\\cos t|, \\quad y = \\exp(t/a) \\cdot \\sin t \\cdot |\\sin t|",
+    eqFind: ["x=", "x =", "y=", "y =", "cos", "sin", "exp"],
+    imgSortKey: "133.1",
+    images: {
+      canonical: "Images/HeinzDiamond/HeinzDiamond01-360.avif",
+      variant1: "Images/HeinzDiamond/HeinzDiamond04-360.avif",
+      variant2: "Images/HeinzDiamond/HeinzDiamond05-360.avif"
+    }
+  },
+  {
+    id: "heinz-harm-spiral",
+    title: "Heinz Harmonic Spiral",
+    filename: "HeinzHarmSpiral.html",
+    aliases: [],
+    eqSortKey: "133.2",
+    done: true,
+    imgCount: 22,
+    equation: "x=(a\\theta)^{m}\\bigl[a+b\\cos(d\\theta)\\bigr]\\cos\\bigl(a\\theta-c\\sin(e\\theta)\\bigr), \\quad y=(a\\theta)^{m}\\bigl[a+b\\cos(d\\theta)\\bigr]\\sin\\bigl(a\\theta-c\\sin(e\\theta)\\bigr)",
+    eqFind: ["x=", "x =", "y=", "y =", "cos", "sin", "exp"],
+    imgSortKey: "133.2",
+    images: {
+      canonical: "Images/HeinzHarmSpiral/HeinzHarmSpiral01-360.avif",
+      variant1: "Images/HeinzHarmSpiral/HeinzHarmSpiral04-360.avif",
+      variant2: "Images/HeinzHarmSpiral/HeinzHarmSpiral05-360.avif"
+    }
+  },
+  {
+    id: "heinz-super-spiral",
+    title: "Heinz Super Spiral",
+    filename: "HeinzSuperSpiral.html",
+    aliases: [],
+    eqSortKey: "133.3",
+    done: true,
+    imgCount: 13,
+    equation: "x = a\\theta\\cos(b\\theta) + c\\theta\\cos(d\\theta), y = a\\theta\\sin(b\\theta) + c\\theta\\sin(d\\theta), \\quad x = a\\theta\\cos(b\\theta) + c\\theta\\cos(d\\theta) + e\\theta\\cos(f\\theta), y = a\\theta\\sin(b\\theta) + c\\theta\\sin(d\\theta) + e\\theta\\sin(f\\theta), \\quad x = \\bigl(a\\theta + b\\cos(c\\theta)\\bigr)\\cos(d\\theta), y = \\bigl(a\\theta + b\\cos(c\\theta)\\bigr)\\sin(d\\theta), \\\\ x = a\\theta^{b}\\cos(c\\theta) + d\\theta\\cos(e\\theta), y = a\\theta^{b}\\sin(c\\theta) + d\\theta\\sin(e\\theta), \\quad x = a\\theta^{b}\\cos(c\\theta), y = d\\theta^{e}\\sin(c\\theta), \\quad x = a\\theta^{b}\\cos(c\\theta) + d\\theta\\cos(e\\theta), y = f\\theta^{g}\\sin(c\\theta) + h\\theta\\cos(e\\theta), \\\\ x = a\\theta\\sin(b\\theta), y = -c\\theta\\cos(d\\theta) + e\\ln(f\\theta), \\quad x = \\frac{\\sin(a\\theta)}{a\\theta}\\sin(b\\theta), y = \\frac{\\sin(a\\theta)}{a\\theta}\\cos(b\\theta), \\quad x = e^{-a\\theta}\\sin(b\\theta)\\cos(c\\theta), y = e^{-a\\theta}\\sin(b\\theta)\\sin(c\\theta), \\quad x = \\bigl(a + b\\theta + c\\cos(d\\theta)\\bigr)\\cos(e\\theta), y = \\bigl(a + b\\theta + c\\cos(d\\theta)\\bigr)\\sin(e\\theta)",
+    eqFind: ["x=", "x =", "y=", "y =", "cos", "sin", "exp^", "ln", "theta"],
+    imgSortKey: "133.3",
+    images: {
+      canonical: "Images/HeinzSuperSpiral/HeinzSuperSpiral04-360.avif",
+      variant1: "Images/HeinzSuperSpiral/HeinzSuperSpiral11-360.avif",
+      variant2: "Images/HeinzSuperSpiral/HeinzSuperSpiral13-360.avif"
     }
   },
   {
@@ -3184,17 +3268,17 @@ const curveList = [
     id: "logarithmic-spiral",
     title: "Logarithmic Spiral",
     filename: "LogSpiral.html",
-    aliases: ["Equiangular Spiral", "Growth Spiral", "Bernoulli Spiral", "Spira Mirabilis", "Logistic Spiral", "Geometrical Spiral", "Proportional Spiral", "Descartes Spiral", "Eternal Line (Dürer)", "Golden Spiral"],
+    aliases: ["Equiangular Spiral", "Growth Spiral", "Bernoulli Spiral", "Spira Mirabilis", "Logistic Spiral", "Geometrical Spiral", "Proportional Spiral", "Descartes Spiral", "Eternal Line (Dürer)", "Golden Spiral", "Power Spiral"],
     eqSortKey: "171",
     done: true,
-    imgCount: 3,
-    equation: "r = a \\cdot e^{b\\theta}",
+    imgCount: 4,
+    equation: "r = a \\cdot e^{b\\theta}, \\quad r = a^{b\\theta}",
     eqFind: ["r=", "r =", "theta", "e^"],
     imgSortKey: "171",
     images: {
       canonical: "Images/LogSpiral/LogSpiral01-360.avif",
       variant1: "Images/LogSpiral/LogSpiral02-360.avif",
-      variant2: "Images/LogSpiral/LogSpiral03-360.avif"
+      variant2: "Images/LogSpiral/LogSpiral04-360.avif"
     }
   },
   {
@@ -3655,6 +3739,40 @@ const curveList = [
       canonical: "Images/Paracycloid/Paracycloid01-360.avif",
       variant1: "Images/Paracycloid/Paracycloid05-360.avif",
       variant2: "Images/Paracycloid/Paracycloid10-360.avif"
+    }
+  },
+  {
+    id: "parametric-coth-spiral",
+    title: "Parametric Coth Spiral",
+    filename: "ParaCothSpiral.html",
+    aliases: [],
+    eqSortKey: "196.5",
+    done: true,
+    imgCount: 4,
+    equation: "x = \\dfrac{-\\sinh(2 t)}{\\cos(2 a t) - \\cosh(2 t)}, \\quad y = \\dfrac{\\sin(2 a t)}{\\cos(2 a t) - \\cosh(2 t)}",
+    eqFind: ["x=", "x =", "cosh", "sinh", "sin", "y=", "y =", "cos"],
+    imgSortKey: "196.5",
+    images: {
+      canonical: "Images/ParaCothSpiral/ParaCothSpiral01-360.avif",
+      variant1: "Images/ParaCothSpiral/ParaCothSpiral03-360.avif",
+      variant2: "Images/ParaCothSpiral/ParaCothSpiral04-360.avif"
+    }
+  },
+  {
+    id: "parametric-tanh-spiral",
+    title: "Parametric Tanh Spiral",
+    filename: "ParaTanhSpiral.html",
+    aliases: [],
+    eqSortKey: "196.6",
+    done: true,
+    imgCount: 4,
+    equation: "x = \\dfrac{\\sinh(2 t)}{\\cos(2 a t) + \\cosh(2 t)}, \\quad y = \\dfrac{\\sin(2 a t)}{\\cos(2 a t) + \\cosh(2 t)}",
+    eqFind: ["x=", "x =", "cosh", "sinh", "sin", "y=", "y =", "cos"],
+    imgSortKey: "196.6",
+    images: {
+      canonical: "Images/ParaTanhSpiral/ParaTanhSpiral01-360.avif",
+      variant1: "Images/ParaTanhSpiral/ParaTanhSpiral03-360.avif",
+      variant2: "Images/ParaTanhSpiral/ParaTanhSpiral04-360.avif"
     }
   },
   {

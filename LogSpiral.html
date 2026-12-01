@@ -61,18 +61,24 @@
         <span class="figcap-value" style="color:#009600">0.0802</span>
       </figcaption>
     </figure>
+    <figure>
+      <img src="Images/LogSpiral/LogSpiral04-360.avif"
+           alt="Power Spiral, a=1.1,b=0.08">
+      <figcaption>Power Spiral, a=1.1,b=0.08</figcaption>
+    </figure>
   </section>
 
   <section class="equation-ribbon" style="--label-min-width: 320px;">
     <div class="equation-line">
       <div class="equation-label">Logarithmic Spiral polar equation:</div>
       \[ r = a \cdot e^{b\theta} \]
-    </div>
+      <div class="equation-label">Power Spiral polar equation:</div>
+      \[ r = a^{b\theta} \]
   </section>
 
   <section>
     <h2>History and Applications</h2>
-    <p>The logarithmic spiral<sup>1,2,3</sup>, also known as the equiangular spiral, Bernoulli spiral, or historically <em>spira mirabilis</em>, was first studied by René Descartes in 1638. Evangelista Torricelli independently investigated the curve and determined its arc length. Jacob Bernoulli systematically studied it in the late 17th century and was particularly fascinated by its self-similarity: any radial enlargement reproduces the same curve shifted outward exactly. Bernoulli requested that the logarithmic spiral be engraved on his tombstone with the inscription “Eadem mutata resurgo” (“Though changed, I remain the same”), highlighting its invariance under dilation. The engraver mistakenly carved an Archimedean spiral instead. The name “logarithmic spiral” was given by Varignon. The curve maintains a constant angle between the radius vector and the tangent at every point. This geometric property, together with the fact that a fixed increase in polar angle produces a constant multiplicative change in radius, distinguishes the logarithmic spiral from all other spirals. It is also self-similar under combined rotation and scaling.</p>
+    <p>The logarithmic spiral<sup>1,2,3</sup>, also known as the equiangular spiral, Bernoulli spiral, or historically <em>spira mirabilis</em>, was first studied by René Descartes in 1638. Evangelista Torricelli independently investigated the curve and determined its arc length. Jacob Bernoulli systematically studied it in the late 17th century and was particularly fascinated by its self-similarity: any radial enlargement reproduces the same curve shifted outward exactly. Bernoulli requested that the logarithmic spiral be engraved on his tombstone with the inscription “Eadem mutata resurgo” (“Though changed, I remain the same”), highlighting its invariance under dilation. The engraver mistakenly carved an Archimedean spiral instead. The name “logarithmic spiral” was given by Varignon. The curve maintains a constant angle between the radius vector and the tangent at every point. This geometric property, together with the fact that a fixed increase in polar angle produces a constant multiplicative change in radius, distinguishes the logarithmic spiral from all other spirals. It is also self-similar under combined rotation and scaling. The power spiral is a related curve<sup>4</sup> with the equation $ r = a^{b\theta} $, where $a^{b\theta} = e^{(b\ln a)\,\theta}$.</p>
     <p>In the natural sciences the logarithmic spiral approximates many biological growth patterns, including certain shells, horns, and the arrangement of seeds in sunflowers and scales in pine cones (phyllotaxis). In physics it describes the path of a charged particle moving perpendicular to a uniform magnetic field. In engineering the self-similar and equiangular properties are used in the design of logarithmic spiral antennas, which exhibit broadband impedance characteristics. Variations of the curve appear in the volute housings of centrifugal compressors and turbomachinery to guide fluid flow with minimal separation. The spiral also arises in ballistics and orbital mechanics as a limiting trajectory when angular momentum decreases under resistive forces. Note that while often popularly associated with the nautilus shell, the actual nautilus shell has an expansion rate that changes gradually with growth stage and is therefore better described by a sequence of approximating spirals rather than a single exact logarithmic spiral. Similarly, the so-called Fibonacci spiral is an approximation constructed from quarter-circle arcs and does not possess the continuous curvature or constant angle of the true logarithmic spiral.</p>
     <p>Also see the Spiral entry for more generalized spiral options.</p>
   </section>
@@ -83,6 +89,8 @@
       <li><a href="https://mathworld.wolfram.com/LogarithmicSpiral.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/LogarithmicSpiral.html</a> (history and equations)</li>
       <li><a href="https://mathcurve.com/courbes2d.gb/logarithmic/logarithmic.shtml" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/logarithmic/logarithmic.shtml</a> (history and properties)</li>
       <li><a href="https://www.2dcurves.com/spiral/spirallo.html" target="_blank" rel="noopener noreferrer">https://www.2dcurves.com/spiral/spirallo.html</a> (history, applications, and equiangular property)</li>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a> (Power spiral equation and image)</li>
+
     </ol>
   </section>
 
@@ -91,7 +99,7 @@
 <pre><code>(defun C:LOGSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep divpt xspan
                       restartflag id iq dcl opt kw mode dpr dct dpt span eq_display rval xc yc skm a1 a2 x1 y1 x2 y2 fa fb fc fd fe p1)
   (setq id "Logarithmic Spiral"
-        iq "r=a·exp(b·θ)"
+        iq "r=a·exp(b·θ) or r=a^(b·θ) if Power chosen"
         dcl "LOGSPIRAL"
         opt '("a,b values" "curve point")
         kw 0
@@ -103,9 +111,11 @@
         kw (ca id iq dcl opt kw mode dpr dct dpt span))
   (cond
     ((eq kw 0)
-     (setq fa (get_real 2 "a (scale)" 1.0)
+     (setq fa (get_real 2 "a (scale, forced to + if Power chosen)" 1.0)
            fb (get_real 2 "b (growth rate)" 0.2)
-           paramstep (if (eq (get_keyword 0 "Outward Inward" "direction of curve = Outward or Inward" "Outward") "Inward") (- paramstep) paramstep)))
+           fc (get_keyword 0 "Logarithmic Power" "Logarithmic (a·e^(b·θ)) or Power (a^(b·θ))?" "Logarithmic")
+           paramstep (if (eq (get_keyword 0 "Outward Inward" "direction of curve = Outward or Inward" "Outward") "Inward") (- paramstep) paramstep))
+     (if (eq fc "Power") (setq fb (* fb (log (if (< fa 0.0) -fa fa))) fa 1.0)))
     ((eq kw 1)
      (setq fa 1.0
            fd (* (get_real 2 "rotation offset in °" 0.0) (/ pi 180.0))
@@ -114,7 +124,7 @@
            paramstep (if (eq (get_keyword 0 "Outward Inward" "direction of curve = Outward or Inward" "Outward") "Inward") (- paramstep) paramstep)
            fe (+ (- (- (angle basept p1) xaxisangle) fd) (* 2.0 pi fc))
            fb (/ (log (distance basept p1)) (avoid_zero fe)))))
-  (setq eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 4))
+  (setq eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 16))
         rval '(* fa (exp (* fb (eval a2))))
         xc '(* (eval rval) (cos (eval a2)))
         yc '(* (eval rval) (sin (eval a2)))

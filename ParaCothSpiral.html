@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Parametric Coth Spiral - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Parametric Coth Spiral</h1>
+      <p class="short-description">A parametric spiral curve of Bourke (2001) with equations involving hyperbolic and trigonometric functions of the parameter \( t \).</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/ParaCothSpiral/ParaCothSpiral01-360.avif"
+           alt="Parametric Coth Spiral, a=0.5 to 8">
+      <figcaption>
+        Parametric Coth Spiral, a=
+        <span class="figcap-value" style="color:#000000">0.5</span>,
+        <span class="figcap-value" style="color:#FF0000">1</span>,
+        <span class="figcap-value" style="color:#0000FF">2</span>,
+        <span class="figcap-value" style="color:#009600">3</span>,
+        <span class="figcap-value" style="color:#FF9600">6</span>,
+        <span class="figcap-value" style="color:#9600FF">8</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/ParaCothSpiral/ParaCothSpiral02-360.avif"
+           alt="Parametric Coth Spiral, a=0.5 to 8, zoomed">
+      <figcaption>
+        Parametric Coth Spiral, a=
+        <span class="figcap-value" style="color:#000000">0.5</span>,
+        <span class="figcap-value" style="color:#FF0000">1</span>,
+        <span class="figcap-value" style="color:#0000FF">2</span>,
+        <span class="figcap-value" style="color:#009600">3</span>,
+        <span class="figcap-value" style="color:#FF9600">6</span>,
+        <span class="figcap-value" style="color:#9600FF">8</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/ParaCothSpiral/ParaCothSpiral03-360.avif"
+           alt="Parametric Coth Spiral, a=1">
+      <figcaption>Parametric Coth Spiral, a=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/ParaCothSpiral/ParaCothSpiral04-360.avif"
+           alt="Parametric Coth Spiral, a=32">
+      <figcaption>Parametric Coth Spiral, a=32</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 280px;">
+    <div class="equation-line">
+      <div class="equation-label">Parametric Coth Spiral equations:</div>
+      \[ x = \frac{-\sinh(2 t)}{\cos(2 a t) - \cosh(2 t)}, \quad y = \frac{\sin(2 a t)}{\cos(2 a t) - \cosh(2 t)} \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>This parametric form appears on Paul Bourke’s spiral page dated January 2001, with the example value \( a = 4 \). It is referenced in the preview of Alexander Heinz’s <em>Book of Spirals</em> hosted on MathCurve. The curve is distinct from the polar spiral of the hyperbolic cotangent \( r = a \coth(b \theta) \).</p>
+    <p>No applications in engineering or the natural sciences particular to this parametric specimen have been located.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://paulbourke.net/geometry/spiral/" target="_blank" rel="noopener noreferrer">https://paulbourke.net/geometry/spiral/</a> (equations and date)</li>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a> (reference to Bourke form)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:PARACOTHSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep
+                           restartflag rval id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2 fa)
+  (setq id "Parametric Coth Spiral"
+        iq "x=-sinh(2t)/(cos(2a t)-cosh(2t)), y=sin(2a t)/(cos(2a t)-cosh(2t))"
+        dcl nil
+        opt nil
+        kw nil
+        mode 'polar
+        dpr "# of divisions in 2π"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (turn frequency)" 2.0)
+        eq_display (strcat "\na=" (rtos fa 2 4))
+        xc '(/ (* -1.0 (sinh (* 2.0 (eval a2)))) (- (cos (* 2.0 fa (eval a2))) (cosh (* 2.0 (eval a2)))))
+        yc '(/ (sin (* 2.0 fa (eval a2))) (- (cos (* 2.0 fa (eval a2))) (cosh (* 2.0 (eval a2)))))
+        skm '(T T nil)
+        a1 1e-6
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:PARACOTHSPIRAL)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

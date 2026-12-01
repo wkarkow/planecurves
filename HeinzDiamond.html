@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heinz Diamond Spiral - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Heinz Diamond Spiral</h1>
+      <p class="short-description">Parametric spiral with absolute-value factors that bias the radius toward the axes, producing a diamond pattern under exponential growth.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/HeinzDiamond/HeinzDiamond01-360.avif"
+           alt="Heinz Diamond Spiral, a=1">
+      <figcaption>Heinz Diamond Spiral, a=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzDiamond/HeinzDiamond02-360.avif"
+           alt="Heinz Diamond Spiral, a=8">
+      <figcaption>Heinz Diamond Spiral, a=8</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzDiamond/HeinzDiamond03-360.avif"
+           alt="Heinz Diamond Spiral, a=16">
+      <figcaption>Heinz Diamond Spiral, a=4</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzDiamond/HeinzDiamond04-360.avif"
+           alt="Heinz Diamond Spiral, a=32">
+      <figcaption>Heinz Diamond Spiral, a=32</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzDiamond/HeinzDiamond05-360.avif"
+           alt="Heinz Diamond Spiral, a=128">
+      <figcaption>Heinz Diamond Spiral, a=128</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 280px;">
+    <div class="equation-line">
+      <div class="equation-label">Parametric equations:</div>
+      \[ x = \exp(t/a) \cdot \cos t \cdot |\cos t|, \quad y = \exp(t/a) \cdot \sin t \cdot |\sin t| \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>This parametric form, incorporating the absolute values of the cosine and sine, appears in the preview of Alexander Heinz’s <em>Book of Spirals</em> hosted on MathCurve. The factors \( |\cos t| \) and \( |\sin t| \) increase the contribution near the coordinate axes relative to the diagonals, yielding an increasingly straight-sided diamond appearance with increasing values of \( a \) as the exponential term expands the figure.</p>
+    <p> No applications in engineering or the natural sciences particular to this specimen have been located.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a> (source of the form)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:HEINZDIAMOND (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep
+                         restartflag rval id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2 fa)
+  (setq id "Heinz Diamond Spiral"
+        iq "x=exp(t/a)*cos(t)*|cos(t)|, y=exp(t/a)*sin(t)*|sin(t)|"
+        dcl nil
+        opt nil
+        kw nil
+        mode 'polar
+        dpr "# of divisions per revolution"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (exponential divisor)" 16.0)
+        eq_display (strcat "\na=" (rtos fa 2 2))
+        xc '(* (exp (/ (eval a2) fa)) (cos (eval a2)) (abs (cos (eval a2))))
+        yc '(* (exp (/ (eval a2) fa)) (sin (eval a2)) (abs (sin (eval a2))))
+        skm '(T T T)
+        a1 0.0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:HEINZDIAMOND)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

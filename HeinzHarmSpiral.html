@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heinz Harmonic Spiral - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Heinz Harmonic Spiral</h1>
+      <p class="short-description">Parametric spiral combining a power-law radial growth with a harmonic modulation of both the radius and the local phase angle.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral01-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.5,c=0.05,d=3,e=3,f=3,g=3,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.5,c=0.05,d=3,e=3,f=3,g=3,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral02-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=1,c=0.05,d=3,e=3,f=3,g=3,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=1,c=0.05,d=3,e=3,f=3,g=3,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral03-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.5,c=0.1,d=4,e=4,f=4,g=4,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.5,c=0.1,d=4,e=4,f=4,g=4,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral04-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.3,c=0.3,d=5,e=5,f=5,g=5,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.3,c=0.3,d=5,e=5,f=5,g=5,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral05-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=-0.3,c=0.3,d=4,e=4,f=4,g=4,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=-0.3,c=0.3,d=4,e=4,f=4,g=4,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral06-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=30,e=30,f=30,g=30,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=30,e=30,f=30,g=30,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral07-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=30,e=3,f=3,g=3,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=30,e=3,f=3,g=3,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral08-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=20,e=20,f=20,g=20,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=20,e=20,f=20,g=20,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral09-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=10,e=20,f=10,g=20,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=10,e=20,f=10,g=20,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral10-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=50,e=50,f=50,g=50,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=50,e=50,f=50,g=50,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral11-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=21,e=22,f=23,g=24,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=21,e=22,f=23,g=24,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral12-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=30,e=40,f=30,g=40,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.1,c=0.05,d=30,e=40,f=30,g=40,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral13-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.2,c=0.05,d=-30,e=-30,f=-30,g=-30,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.2,c=0.05,d=-30,e=-30,f=-30,g=-30,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral14-360.avif"
+           alt="Heinz Harmonic Spiral a=2,b=0,c=0.4,d=10,e=10,f=10,g=10,m=1">
+      <figcaption>Heinz Harmonic Spiral a=2,b=0,c=0.4,d=10,e=10,f=10,g=10,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral15-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=4,c=2,d=1,e=5,f=5,g=1,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=4,c=2,d=1,e=5,f=5,g=1,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral16-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.25,c=0.25,d=3,e=3,f=3,g=3,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.25,c=0.25,d=3,e=3,f=3,g=3,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral17-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.25,c=0.25,d=3,e=3,f=3,g=3,m=1.5">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.25,c=0.25,d=3,e=3,f=3,g=3,m=1.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral18-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.25,c=0.25,d=3,e=3,f=3,g=3,m=0.5">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.25,c=0.25,d=3,e=3,f=3,g=3,m=0.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral19-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=7,f=7,g=7,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=7,f=7,g=7,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral20-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=21,f=7,g=21,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=21,f=7,g=21,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral21-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=13,f=7,g=13,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=13,f=7,g=13,m=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/HeinzHarmSpiral/HeinzHarmSpiral22-360.avif"
+           alt="Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=10.5,f=7,g=10.5,m=1">
+      <figcaption>Heinz Harmonic Spiral a=1,b=0.4,c=0.1,d=7,e=10.5,f=7,g=10.5,m=1</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 360px;">
+    <div class="equation-line">
+      <div class="equation-label">Heinz Harmonic Spiral parametric equations:</div>
+      \[
+      x=(a\theta)^{m}\bigl[a+b\cos(d\theta)\bigr]\cos\bigl(a\theta-c\sin(e\theta)\bigr), \quad 
+      y=(a\theta)^{m}\bigl[a+b\cos(f\theta)\bigr]\sin\bigl(a\theta-c\sin(g\theta)\bigr)
+      \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The equations appear in the preview of Alexander Heinz’s <em>Book of Spirals</em> hosted on MathCurve.<sup>1</sup> The form multiplies a power-law radial factor \((a\theta)^{m}\) by a harmonic radius modulation \(a + b\cos(d\theta)\) and advances the angle by a constant term \(a\theta\) plus harmonic phase corrections \(-c\sin(e\theta)\) and \(-c\sin(g\theta)\). The result is a spiral whose local radius and angular speed both vary periodically.</p>
+    <p>No independent engineering or natural-science applications peculiar to this particular combination were located. Ordinary power-law and Archimedean spirals appear in phyllotaxis, spiral antennas, compressor volutes, and certain growth models; the added harmonic terms supply a controlled periodic ripple that can be used for decorative patterns or for testing parametric curve routines in CAD.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a> (Alexander Heinz, <em>Book of Spirals</em> preview)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:HEINZHARMSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep
+                            restartflag id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2 fa fb fc fd fh)
+  (setq id "Heinz Harmonic Spiral"
+        iq "x=aθ((a+b cos(dθ))cos(aθ - c sin(eθ)))ᵐ, y=aθ((a+b cos(fθ))sin(aθ - c sin(gθ)))ᵐ"
+        dcl nil
+        opt nil
+        kw nil
+        mode 'polar
+        dpr "# of divisions in 2π"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (scale / base frequency): " 1.0)
+        fb (get_real 0 "b (cosine amplitude): " 0.5)
+        fc (get_real 2 "c (phase sine amplitude): " 0.05)
+        fd (get_real 2 "d (harmonic frequency): " 3.0)
+        fe (get_real 2 "e (phase cosine amplitude): " fd)
+        ff (get_real 2 "f (phase sine frequency): " fd)
+        fg (get_real 2 "g (phase cosine frequency): " ff)
+        fh (get_real 2 "m (power exponent): " 1.0)
+        eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", c=" (rtos fc 2 4) ", d=" (rtos fd 2 4)
+                           ", e=" (rtos fe 2 4) ", f=" (rtos ff 2 4) ", g=" (rtos fg 2 4) ", m=" (rtos fh 2 4))
+        xc '(* fa (eval a2) (alt_expt (* (+ fa (* fb (cos (* fd (eval a2))))) (cos (- (* fa (eval a2)) (* fc (sin (* fe (eval a2))))))) fh nil))
+        yc '(* fa (eval a2) (alt_expt (* (+ fa (* fb (cos (* ff (eval a2))))) (sin (- (* fa (eval a2)) (* fc (sin (* fg (eval a2))))))) fh nil))
+        skm '(T T T)
+        a1 0.0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:HEINZHARMSPIRAL)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exponential Spiral - Plane Curves</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Exponential Spiral</h1>
+      <p class="short-description">A plane curve with polar equation \( r = a \ln \theta \) (θ > 0). Radius grows with the natural logarithm of the polar angle, producing a slowly expanding spiral, not to be confused with the logarithmic spiral \( r = a e^{b\theta} \), which is sometimes also called an exponential spiral.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="images/ExpSpiral/ExpSpiral01-360.avif"
+           alt="Exponential Spiral, a=1, start=Zero">
+      <figcaption>Exponential Spiral, a=1, start=Zero</figcaption>
+    </figure>
+    <figure>
+      <img src="images/ExpSpiral/ExpSpiral02-360.avif"
+           alt="Exponential Spiral, a=1, start=One">
+      <figcaption>Exponential Spiral, a=1, start=One</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 300px;">
+    <div class="equation-line">
+      <div class="equation-label">Exponential Spiral polar equation:</div>
+      \[ r = a \ln \theta \quad (\theta > 0) \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The polar equation \( r = \ln\theta \)<sup>1,2</sup> appears in calculus textbooks as a standard exercise in sketching polar curves. It has no classical attribution comparable to the Archimedean, Fermat, hyperbolic, or logarithmic spirals. Some elementary sources label it a “logarithmic spiral,” but that name is historically and conventionally reserved for the equiangular curve \( r = a e^{b\theta} \).<sup>3</sup> The classical naming of the equiangular spiral as “logarithmic” follows from the integrated form of its defining differential relation: the polar angle is proportional to the logarithm of the radius (\( \ln r = b\theta + \text{const} \)). The exponential form is simply the solved expression of the same relation. Naming the present curve \( r = \ln\theta \) an “exponential spiral” therefore inverts the classical terminology for clarity in a modern catalogue while preserving the established name for the equiangular spiral. See also the <a href="Logspiral.html">Logarithmic Spiral</a> entry for the equiangular curve \( r = a e^{b\theta} \), and the <a href="Spiral.html">Spiral</a> entry for generalized forms.</p>
+    <p>No engineering or natural-science applications particular to \( r = a \ln\theta \) have been identified. The curve is used pedagogically to illustrate the behavior of the logarithm in polar coordinates: growth is slower than any positive power of θ. It belongs to the broad class of spirals defined by a monotone function of the polar angle.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf</a> (Exponential Spiral, equation & plot)</li>
+      <li><a href="https://math.stackexchange.com/questions/2319556/graph-r-ln-theta" target="_blank" rel="noopener noreferrer">https://math.stackexchange.com/questions/2319556/graph-r-ln-theta</a> (equation and plot of r=ln(θ))</li>
+      <li><a href="https://mathworld.wolfram.com/LogarithmicSpiral.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/LogarithmicSpiral.html</a> (Logarithmic spiral equations)</li>
+
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:EXPSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep divpt xspan
+                      restartflag id iq dcl opt kw mode dpr dct dpt span eq_display rval xc yc skm a1 a2 x1 y1 x2 y2 fa fb)
+  (setq id "Exponential Spiral"
+        iq "r = a·ln(θ)"
+        dcl nil
+        opt nil
+        kw 0
+        mode 'polar
+        dpr "# of divisions around circle"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span))
+  (setq fa (get_real 5 "a (scale)" 1.0)
+        fb (get_keyword 0 "Zero One" "Start where θ = Zero or One?" "One")
+        eq_display (strcat "\na=" (rtos fa 2 4) ", start=" fb)
+        rval '(* fa (log (eval a2)))
+        xc '(* (eval rval) (cos (eval a2)))
+        yc '(* (eval rval) (sin (eval a2)))
+        skm '(T T T)
+        a1 (if (eq fb "One") 1.0 1e-6)
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:EXPSPIRAL)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_modal.js"></script>
+</body>
+</html>

@@ -250,6 +250,11 @@
            alt="Egg Curve, Yamamoto form">
       <figcaption>Egg Curve, Yamamoto form</figcaption>
     </figure>
+    <figure>
+      <img src="Images/EggCurve/EggCurve25-360.avif"
+           alt="Egg Curve, ChronoMath form, R=4,k=1,r=1">
+      <figcaption>Egg Curve, ChronoMath form, R=4,k=1,r=1</figcaption>
+    </figure>
   </section>
 
   <section class="equation-ribbon" style="--label-min-width: 280px;">
@@ -332,13 +337,18 @@
       <div class="equation-label">Yamamoto egg (Cartesian):</div>
       \[ y = \pm\dfrac{1}{2.8}\sqrt{-\ln\bigl(1 + e^{-x} - e^{-4x^{2}}\bigr)} \]
     </div>
+    <div class="equation-line">
+      <div class="equation-label">ChronoMath egg (parametric):</div>
+      \[ x = k + k\sin^{2}t + \cos t\sqrt{R^{2}-k^{2}\sin^{2}t} + r\cos t, \quad y = \sin t\bigl(\sqrt{R^{2}-k^{2}\sin^{2}t} - k\cos t - r\bigr) \]
+    </div>
   </section>
 
   <section>
     <h2>History and Applications</h2>
     <p>Inventing “egg” curves has long been a cottage industry in recreational mathematics. The collection implemented here is not exhaustive; it gathers classical forms that receive a mild “eggifying” tweak together with a large number of hobbyist constructions that have appeared on mathematical websites, often accompanied by construction notes and dated e-mail contributions. The principal living archives for these shapes are Robert Ferréol’s MathCurve<sup>1</sup> and Jürgen Köller’s Mathematische Basteleien.<sup>2</sup></p>
     <p>The double-egg polar form \(r=a\cos^{2}\theta\) appears on MathCurve with a geometric construction and links to related two-lobed eggs; it is already present in the work of Villalpando (1606) and Münger (1894). A century later Granville (1908/1929) obtained an egg-shaped quartic as the hyperbolism of a circle; the same site records the Euclidean construction (point, line, circle, perpendicular) that yields a modern-looking profile. Nicolas Rosillo’s 2009 locus—built from a circle and two marked points on a diameter—produces a rational quartic that can be tuned into a clean egg silhouette. Köller’s page “Egg Curves and Ovals” collects the Bastelein family (ellipse modulated by a linear, reciprocal or exponential factor), the Jacobs exponential-weight egg, the Szegő form obtained by adding a small constant to an open exponential curve, and a long list of reader contributions (Sillke, Blaschke, Skovgaard, Babois, Bouma, Neyt, Yamamoto<sup>3</sup>). Several of the entries are simply classical curves—the folium of Descartes, the trisectrix of Maclaurin, the lemniscate of Bernoulli, the conchoid of de Sluze—given a constant offset that closes an otherwise asymptotic or looped figure into a compact oval.</p>
-    <p>The classical double-egg polar form coincides with the magnetic field lines of a dipole; the orthogonal trajectories are the curves of the companion polar equation.<sup>1</sup> No engineering applications have been identified for the remaining recreational forms. A separate scientific literature continues to study the geometry of real avian eggs, producing “universal” formulae intended for biological and poultry-industry use.<sup>4</sup> The recreational constructions and the biological models share the same practical spirit: capture a believable egg silhouette with the simplest possible algebraic expression.</p>
+    <p>The double-egg polar form \(r=a\cos^{2}\theta\) appears on MathCurve with a geometric construction and links to related two-lobed eggs; it is already present in the work of Villalpando (1606) and Münger (1894). A century later Granville (1908/1929) obtained an egg-shaped quartic as the hyperbolism of a circle; the same site records the Euclidean construction (point, line, circle, perpendicular) that yields a modern-looking profile. Nicolas Rosillo’s 2009 locus—built from a circle and two marked points on a diameter—produces a rational quartic that can be tuned into a clean egg silhouette. Köller’s page “Egg Curves and Ovals” collects the Bastelein family (ellipse modulated by a linear, reciprocal or exponential factor), the Jacobs exponential-weight egg, the Szegő form obtained by adding a small constant to an open exponential curve, and a long list of reader contributions (Sillke, Blaschke, Skovgaard, Babois, Bouma, Neyt, Yamamoto<sup>3</sup>). Several of the entries are simply classical curves—the folium of Descartes, the trisectrix of Maclaurin, the lemniscate of Bernoulli, the conchoid of de Sluze—given a constant offset that closes an otherwise asymptotic or looped figure into a compact oval. The ChronoMath equant form<sup>4</sup> is the trajectory of a planet under the Ptolemaic equant construction with n = −1 (retrograde epicycle).</p>
+    <p>The classical double-egg polar form coincides with the magnetic field lines of a dipole; the orthogonal trajectories are the curves of the companion polar equation.<sup>1</sup> No engineering applications have been identified for the remaining recreational forms. A separate scientific literature continues to study the geometry of real avian eggs, producing “universal” formulae intended for biological and poultry-industry use.<sup>5</sup> The recreational constructions and the biological models share the same practical spirit: capture a believable egg silhouette with the simplest possible algebraic expression.</p>
   </section>
 
   <section>
@@ -347,7 +357,7 @@
       <li><a href="https://mathcurve.com/courbes2d.gb/oeufdouble/oeufdouble.shtml" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/oeufdouble/oeufdouble.shtml</a> (double egg, magnetic-dipole field lines); <a href="https://mathcurve.com/courbes2d.gb/oeuf/oeufgranville.shtml" target="_blank" rel="noopener noreferrer">Granville egg</a>; <a href="https://mathcurve.com/courbes2d.gb/rosillo/rosillo.shtml" target="_blank" rel="noopener noreferrer">Rosillo curve</a>; <a href="https://mathcurve.com/surfaces.gb/ovoid/ovoid.shtml" target="_blank" rel="noopener noreferrer">Ovoid</a>; <a href="https://mathcurve.com/courbes2d.gb/ovale/ovale.shtml" target="_blank" rel="noopener noreferrer">Oval</a>.</li>
       <li><a href="https://www.mathematische-basteleien.de/eggcurves.htm" target="_blank" rel="noopener noreferrer">https://www.mathematische-basteleien.de/eggcurves.htm</a> (Köller’s collection of Bastelein, Jacobs, Szegő, Sillke, Blaschke, Skovgaard, Babois, Bouma, Neyt, Yamamoto and related recreational eggs; Hortsch 1990 reference).</li>
       <li><a href="https://nyjp07.com/index_egg6_E.html" target="_blank" rel="noopener noreferrer">https://nyjp07.com/index_egg6_E.html</a> (Yamamoto equation #6).</li>
-
+      <li><a href="http://serge.mehl.free.fr/anx/equant.html#oeuf" target="_blank" rel="noopener noreferrer">http://serge.mehl.free.fr/anx/equant.html#oeuf</a> (ChronoMath equation and derivation).</li>
       <li><a href="https://www.biorxiv.org/content/10.1101/2020.08.15.252148v1.full" target="_blank" rel="noopener noreferrer">https://www.biorxiv.org/content/10.1101/2020.08.15.252148v1.full</a>(Narushin et. al. universal formula for egg shape).</li>
     </ol>
   </section>
@@ -360,8 +370,8 @@
         iq ""
         dcl "EGGCURVE"
         opt '("Double" "Hortsch" "Granville" "Rosillo" "Bastelein" "Jacobs" "Szego" "Descartes" "MacLauren" "Bernoulli" "deSluze"
-              "Sillke" "Blaschke" "Skovgaard" "Babois" "Bouma" "Neyt" "Yamamoto")
-        kw 0
+              "Sillke" "Blaschke" "Skovgaard" "Babois" "Bouma" "Neyt" "Yamamoto" "ChronoMath")
+        kw 18
         mode 'param
         dpr "# of divisions in curve"
         dct 360
@@ -531,8 +541,17 @@
            xc '(eval a2)
            yc '(if (<= (- (log (max 1e-12 (+ 1.0 (exp (- (eval x2))) (- (exp (* -4.0 (* (eval x2) (eval x2))))))))) 1e-12) 0.0
                (* (/ 1.0 2.8) (sqrt (max 0.0 (- (log (max 1e-12 (+ 1.0 (exp (- (eval x2))) (- (exp (* -4.0 (* (eval x2) (eval x2)))))))))))))
-           paramstep (/ 0.25 divcount))))
-  (setq skm (if (or (< kw 3) (eq kw 7)) '(T T T) '(T nil T))
+           paramstep (/ 0.25 divcount)))
+    ((eq kw 18)
+      (princ "\nChronoMath egg: x=k+k·sin²(t)+cos(t)·√(R²-k²·sin²(t))+r·cos(t), y=sin(t)·(√(R²-k²·sin²(t))-k·cos(t))+r·sin(t)")
+      (setq fa (get_real 2 "R (deferent radius)" 4.0)
+            fb (get_real 0 "k (Earth–center offset; k=0 → ellipse)" 1.0)
+            fc (get_real 2 "r (epicycle radius)" 1.0)
+            eq_display (strcat "\nR=" (rtos fa 2 4) ", k=" (rtos fb 2 4) ", r=" (rtos fc 2 4))
+            xc '(+ fb (* fb (sin (eval a2)) (sin (eval a2))) (* (cos (eval a2)) (sqrt (max 0.0 (- (* fa fa) (* fb fb (sin (eval a2)) (sin (eval a2))))))) (* fc (cos (eval a2))))
+            yc '(* (sin (eval a2)) (- (sqrt (max 0.0 (- (* fa fa) (* fb fb (sin (eval a2)) (sin (eval a2)))))) (* fb (cos (eval a2))) fc))
+            paramstep (/ (* 2.0 pi) divcount))))
+  (setq skm (if (or (< kw 3) (eq kw 7) (eq kw 18)) '(T T T) '(T nil T))
         a1 0
         a2 a1
         x1 (eval xc)
