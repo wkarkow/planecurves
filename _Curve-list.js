@@ -2565,6 +2565,23 @@ const curveList = [
     }
   },
   {
+    id: "heinz-trans-spiral",
+    title: "Heinz Transcendental Spiral",
+    filename: "HeinzTransSpiral.html",
+    aliases: ["Clef Curve"],
+    eqSortKey: "133.4",
+    done: true,
+    imgCount: 21,
+    equation: " x = a\\theta\\sin(b\\theta) + c\\,e^{d\\theta}\\sin(e\\theta), y = a\\theta\\cos(b\\theta) + f\\,e^{d\\theta}\\cos(g\\theta), \\quad x = \\frac12\\sin(a\\theta)\\,e^{-c\\theta}, y = \\frac12\\bigl(1 - \\cos(a\\theta)\\,e^{-c\\theta}\\bigr), \\quad x = \\frac12\\cos(a\\theta)\\,e^{-c\\theta}, y = \\frac12\\bigl[1 + \\sin(a\\theta)\\,e^{-c\\theta}\\bigr]\\bigl[1 - e^{-b\\theta}\\bigr], \\\\ x = \\frac12\\bigl[1 - \\cos(a\\theta)\\,e^{-c\\theta}\\bigr], y = \\frac12\\bigl[1 + \\sin(a\\theta)\\,e^{-c\\theta}\\bigr]\\bigl[1 - e^{-b\\theta}\\bigr], \\quad x = \\frac12\\sin(a\\theta)\\,e^{-c\\theta}, y = \\frac12\\bigl[1 - \\cos(a\\theta)\\bigr]\\,e^{-c\\theta}, \\quad x = \\frac12\\cos(a\\theta)\\,e^{-c\\theta}\\bigl[1 - e^{-b\\theta}\\bigr], y = \\frac12\\bigl\\{[\\sin(a\\theta) - 1]\\,e^{-c\\theta} + 2\\bigr\\}\\bigl[1 - e^{-b\\theta}\\bigr], \\\\ x = \\frac12\\cos(a\\theta)\\,e^{-c\\theta}, \\quad y = \\frac12\\bigl[1 + \\sin(a\\theta)\\bigr]\\bigl[1 - e^{-b\\theta}\\bigr]\\,e^{-d\\theta}, \\quad x = \\frac12\\cos(a\\theta)\\,e^{-c\\theta}, y = \\frac12\\bigl\\{[\\sin(a\\theta) - 1]\\,e^{-c\\theta} + 2\\bigr\\}\\bigl[1 - e^{-b\\theta}\\bigr], \\quad x = \\frac12\\bigl[\\cos(a\\theta)\\,e^{-c\\theta} + e^{-d\\theta}\\bigr], y = \\frac12\\bigl[1 + \\sin(a\\theta)\\,e^{-c\\theta}\\bigr]\\bigl[1 - e^{-b\\theta}\\bigr], \\\\ x = \\frac12\\cos(a\\theta)\\,e{-c\\theta}, y = \\frac12\\bigl[1 - \\sin(a\\theta)\\,e{-c\\theta}\\bigr]\\bigl[1 - e{-b\\theta}\\bigr], \\quad x = a\\sin(b/\\theta)\\sin(c\\theta), y = \\sin(d/\\theta)\\cos(e\\theta)",
+    eqFind: ["x=", "x =", "y=", "y =", "cos", "sin", "exp^", "theta"],
+    imgSortKey: "133.4",
+    images: {
+      canonical: "Images/HeinzTransSpiral/HeinzTransSpiral04-360.avif",
+      variant1: "Images/HeinzTransSpiral/HeinzTransSpiral10-360.avif",
+      variant2: "Images/HeinzTransSpiral/HeinzTransSpiral21-360.avif"
+    }
+  },
+  {
     id: "hippopede",
     title: "Hippopede",
     filename: "Hippopede.html",
