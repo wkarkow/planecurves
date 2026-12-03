@@ -99,18 +99,18 @@
     <div class="curve-title-block">
       <h1>Equation Lookup</h1>
       <p class="short-description">
-        Filter equations using ASCII math style for a particular term. 
-        Examples: y =, sqrt, cos^2, sin(t), dx/dt, k^2, J_1, alpha, theta, phi, rho, a x (spaces separate variables).
+        Filter equations using ASCII math style. Enter one or more comma-separated terms (AND match).
+        Examples: y =, sqrt, cos^2, sin(t), dx/dt, ln, exp^, r=, du, J_1, alpha, theta, phi, rho
       </p>
     </div>
   </section>
 
   <div class="index-container">
     <div class="list-meta">
-      <span id="eq-count"></span> equations · Only curves with documented equations appear.
+      <span id="eq-count"></span> equations · Only curves with documented equations appear. Multi-term filter uses comma-separated AND match.
     </div>
 
-    <input type="text" id="search-input" class="search-box" placeholder="Filter by equation in text form..." aria-label="Filter the equation list">
+    <input type="text" id="search-input" class="search-box" placeholder="Filter by terms (e.g. sqrt, cos^2)..." aria-label="Filter the equation list">
 
     <div id="eq-grid" class="eq-grid"></div>
 
@@ -184,31 +184,44 @@
       countEl.textContent = eqCurves.length;
     }
 
-    // Live filter (single-letter searches use word boundaries for cleanliness)
+    // Live filter — supports multiple comma-separated terms (AND match)
+    // Each term uses the same rules as before (single letter → word boundary; longer → substring)
     if (searchInput) {
       searchInput.addEventListener("input", function() {
-        const term = searchInput.value.toLowerCase().trim();
-        if (!term) {
+        const raw = searchInput.value.toLowerCase().trim();
+        if (!raw) {
           renderList(eqCurves);
           return;
         }
+
+        // Split on commas, trim, drop empty terms
+        const terms = raw.split(",").map(t => t.trim()).filter(t => t.length > 0);
+        if (terms.length === 0) {
+          renderList(eqCurves);
+          return;
+        }
+
         const filtered = eqCurves.filter(c => {
           if (!Array.isArray(c.eqFind)) return false;
 
-          return c.eqFind.some(entry => {
-            if (typeof entry !== "string") return false;
-            const text = entry.toLowerCase();
+          // Every term must match at least one eqFind entry
+          return terms.every(term => {
+            return c.eqFind.some(entry => {
+              if (typeof entry !== "string") return false;
+              const text = entry.toLowerCase();
 
-            // Single letter (e.g. "t", "x", "y") → use word boundaries
-            if (term.length === 1) {
-              const regex = new RegExp(`\\b${term}\\b`, "i");
-              return regex.test(text);
-            }
+              // Single letter → word boundaries
+              if (term.length === 1) {
+                const regex = new RegExp(`\\b${term}\\b`, "i");
+                return regex.test(text);
+              }
 
-            // Normal substring match for longer terms ("dt", "theta", "cos^2", etc.)
-            return text.includes(term);
+              // Longer term → substring
+              return text.includes(term);
+            });
           });
         });
+
         renderList(filtered);
       });
     }
