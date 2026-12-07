@@ -1826,6 +1826,23 @@ const curveList = [
     }
   },
   {
+    id: "ellipse-hypotrochoid",
+    title: "Ellipse Hypotrochoid",
+    filename: "EllipseHypotrochoid.html",
+    aliases: ["Ellipse Peritrochoid"],
+    eqSortKey: "098.5",
+    done: true,
+    imgCount: 31,
+    equation: "P=(a\\cos\\theta,\\,b\\sin\\theta),\\quad\\psi=\\theta/r,\\quad C=P-R_\\beta(r\\cdot P(\\psi)),\\quad T=C+R_\\beta(d\\angle\\alpha), \\quad r=p/q",
+    eqFind: ["cos", "sin", "theta", "psi", "beta"],
+    imgSortKey: "098.5",
+    images: {
+      canonical: "Images/EllipseHypotrochoid/EllipseHypotrochoid04-360.avif",
+      variant1: "Images/EllipseHypotrochoid/EllipseHypotrochoid31-360.avif",
+      variant2: "Images/EllipseHypotrochoid/EllipseHypotrochoid30-360.avif"
+    }
+  },
+  {
     id: "ellipse-trochoid",
     title: "Ellipse Trochoid",
     filename: "EllipseTrochoid.html",
@@ -3316,6 +3333,22 @@ const curveList = [
     }
   },
   {
+    id: "lorentz-curve",
+    title: "Lorentz Curve",
+    filename: "Lorentz.html",
+    aliases: ["Time Dilation Curve", "Special Relativity Curve"],
+    eqSortKey: "172.5",
+    done: true,
+    imgCount: 2,
+    equation: "y = a \\cdot \\dfrac{1}{\\sqrt{1-x^{2}}}",
+    eqFind: ["y=", "y =", "x^2", "sqrt"],
+    imgSortKey: "172.5",
+    images: {
+      canonical: "Images/Lorentz/Lorentz01-360.avif",
+      variant1: "Images/Lorentz/Lorentz02-360.avif"
+    }
+  },
+  {
     id: "loriga-curve",
     title: "Loriga Curve",
     filename: "Loriga.html",
@@ -4701,6 +4734,23 @@ const curveList = [
       canonical: "Images/Sluze/Sluze01-360.avif",
       variant1: "Images/Sluze/Sluze03-360.avif",
       variant2: "Images/Sluze/Sluze15-360.avif"
+    }
+  },
+  {
+    id: "spencer-curve",
+    title: "Spencer Curve",
+    filename: "Spencer.html",
+    aliases: ["Carotid Doppler Curve", "Arterial Stenosis Curve"],
+    eqSortKey: "242.5",
+    done: true,
+    imgCount: 3,
+    equation: "V = \\dfrac{a/d + b/d^{2} + c/d^{3}}{a + b + c}, \\quad y = \\dfrac{a/(1 - x) + b/(1 - x)^{2} + c/(1 - x)^{3}}{a + b + c}",
+    eqFind: ["r=", "r =","y^2", "x^2", "cos", "theta"],
+    imgSortKey: "242.5",
+    images: {
+      canonical: "Images/Spencer/Spencer01-360.avif",
+      variant1: "Images/Spencer/Spencer02-360.avif",
+      variant2: "Images/Spencer/Spencer03-360.avif"
     }
   },
   {

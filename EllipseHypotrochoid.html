@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ellipse Hypotrochoid - Plane Curves</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Ellipse Hypotrochoid</h1>
+      <p class="short-description">No-slip roulette of a similar ellipse rolling on the concave side of a fixed ellipse (ordinary internal contact); the same kinematics with scale factor > 1 produce the enclosing peritrochoid-style case.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid01-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid02-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=3,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=3,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid03-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=4,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=4,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid04-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=5,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=5,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid05-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=6,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=6,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid06-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=2,q=3,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=2,q=3,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid07-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid08-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=1,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=1,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid09-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=1.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=1.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid10-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=-0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=-0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid11-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=-1.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=-1.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid12-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=3,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=3,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid13-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=4,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=4,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid14-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=5,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=5,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid31-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=5,d=1.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=5,d=1.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid15-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=45">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=45°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid16-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=90">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=90°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid17-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=135">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=2,d=0.5,α=135°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid18-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=3,q=4,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=3,q=4,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid19-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=-3,q=4,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=-3,q=4,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid20-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=5,q=4,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=5,q=4,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid21-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=7,q=4,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=7,q=4,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid22-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=1,q=3,d=1.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=1,q=3,d=1.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid23-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=2,q=1,d=0.5,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=2,q=1,d=0.5,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid24-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=2,q=1,d=0.0,α=0, 'human eye lens'">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=2,q=1,d=0.0,α=0°, 'human eye lens'</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid25-360.avif"
+           alt="Ellipse hypotrochoid a=3,b=1,p=4,q=3,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=3,b=1,p=4,q=3,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid26-360.avif"
+           alt="Ellipse hypotrochoid a=3,b=1,p=9,q=4,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=3,b=1,p=9,q=4,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid27-360.avif"
+           alt="Ellipse hypotrochoid a=3,b=2.5,p=9,q=4,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=3,b=1,p=9,q=4,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid28-360.avif"
+           alt="Ellipse hypotrochoid a=2,b=1.5,p=33,q=4,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=2,b=1.5,p=33,q=4,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid29-360.avif"
+           alt="Ellipse hypotrochoid a=3,b=1,p=33,q=4,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=3,b=1,p=33,q=4,d=0.0,α=0°</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseHypotrochoid/EllipseHypotrochoid30-360.avif"
+           alt="Ellipse hypotrochoid a=3,b=1,p=65,q=4,d=0.0,α=0">
+      <figcaption>Ellipse hypotrochoid a=3,b=1,p=65,q=4,d=0.0,α=0°</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 320px;">
+    <div class="equation-line">
+      <div class="equation-label">Ellipse hypotrochoid parametric equations:</div>
+      \[ P=(a\cos\theta,\,b\sin\theta),\quad\psi=\theta/r,\quad C=P-R_\beta(r\cdot P(\psi)),\quad T=C+R_\beta(d\angle\alpha), \quad r=p/q \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The ellipse hypotrochoid presented here is the roulette traced by a point fixed to one ellipse as that ellipse rolls without slipping on the concave side of a second, fixed ellipse. The construction is restricted to similar ellipses (identical eccentricity \(ε\)) so that equal arc lengths correspond exactly to equal eccentric angles; the rolling scale factor is the rational number \(r=p/q\). With this restriction the kinematic steps reduce to locating the contact point on the fixed ellipse, advancing the matching eccentric angle on the rolling ellipse, aligning tangents with the internal (opposite) sense of rotation, placing the rolling center along the common normal, and offsetting the tracing point by the fixed body-frame vector \((d,\alpha)\). Because the ellipses are similar the perimeter ratio equals the linear scale \(r\). The curve therefore closes after a finite number of orbital revolutions precisely when \(r\) is rational. The minimal number of orbital revolutions required for arbitrary offset \(d\) is \(M=p/\gcd(p,q)\); when \(d=0\) and \(p\) is even the central symmetry of the ellipse permits closure after the shorter period \(M/2\). The same internal-contact kinematics with \(r>1\) place a larger rolling ellipse so that it surrounds the fixed ellipse, producing an enclosing peritrochoid-style curve. When \(r\) exceeds the eccentricity \(ε\) of the fixed ellipse, the rolling ellipse may cross the fixed ellipse (portions lying both inside and outside) even though the parametric path of the tracing point remains well-defined and closed. The circular limit \(a=b\) recovers the classical hypotrochoid (and the Tusi couple when \(r=1/2\) and \(d=r\)), confirming the arc-length matching and rotation sense.</p>
+    <p>No classical attribution or independent engineering application peculiar to the similar-ellipse hypotrochoid has been located. The parent circular hypotrochoids appear in rotary mechanisms and Spirograph-type devices; the present construction remains a kinematic generalization whose primary interest is geometric.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathworld.wolfram.com/Hypotrochoid.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/Hypotrochoid.html</a> (classical hypotrochoid; circular limit)</li>
+      <li><a href="https://en.wikipedia.org/wiki/Hypotrochoid" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Hypotrochoid</a> (Tusi couple and special cases)</li>
+      <li><a href="https://mathcurve.com/courbes2d.gb/trochoidgene/trochoidgene.shtml" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/trochoidgene/trochoidgene.shtml</a> (any-based trochoid)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:ELLIPSEHYPOTROCHOID (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep divpt xspan
+                                restartflag id iq dcl opt kw mode dpr dct dpt span eq_display xc yc rval skm a1 a2 x1 y1 x2 y2 fa fb fc fd fe ff fg fh fi)
+  (defun E_P (a b c d e f / g h i j)
+    (setq g (list (* b (cos a)) (* c (sin a)))
+          h (/ a d)
+          i (- (atan (* c (cos a)) (* -1.0 b (sin a))) (atan (* c (cos h)) (* -1.0 b (sin h))))
+          j (list (* d b (cos h)) (* d c (sin h)))
+          j (list (- (* (car j) (cos i)) (* (cadr j) (sin i))) (+ (* (car j) (sin i)) (* (cadr j) (cos i)))))
+    (list (+ (- (car g) (car j)) (* e (cos (+ f i)))) (+ (- (cadr g) (cadr j)) (* e (sin (+ f i))))))
+  (setq id "Ellipse Hypotrochoid"
+        iq "\nP=(a cos θ, b sin θ), ψ=θ/r,\nC=P − R_β(r·P(ψ)), T=C + R_β(d∠α)"
+        dcl nil
+        opt nil
+        kw nil
+        mode 'polar
+        dpr "# of divisions per rolling ellipse revolution"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (fixed ellipse semi-major axis)" 2.0)
+        fb (get_real 2 "b (fixed ellipse semi-minor axis)" 1.5)
+        fc (sqrt (- 1.0 (/ (* fb fb) (* (float fa) fa))))
+        fd (get_integer 2 "p (numerator of rolling ellipse scale r=p/q)" 1)
+        fe (get_integer 2 (strcat "q (denominator of rolling ellipse scale r=p/q),not purely internal if <" (rtos (/ fd fc) 2 4)) 2)
+        fi (/ (float fd) (float fe))
+        ff (get_real 0 "d (tracing offset from rolling center, default = rolling vertex)" (* fi fa))
+        fg (get_real 0 "α (° from rolling major axis)" 0.0)
+        fh (/ fd (gcd fd fe))
+        divcount (* divcount (if (and (equal ff 0 1e-6) (equal (rem fd 2) 0 1e-6)) (/ fh 2) fh))
+        eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", p=" (rtos fd 2 4) ", q=" (rtos fe 2 4) ", r=" (rtos fi 2 4)
+                           ", ε=" (rtos fc 2 4) ", d=" (rtos ff 2 4) ", α=" (rtos fg 2 2) "°")
+        xc '(car (E_P (eval a2) fa fb fi ff (* fg (/ pi 180.0))))
+        yc '(cadr (E_P (eval a2) fa fb fi ff (* fg (/ pi 180.0))))
+        skm '(T T T)
+        a1 0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:ELLIPSEHYPOTROCHOID)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>
