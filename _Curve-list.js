@@ -2043,6 +2043,23 @@ const curveList = [
     }
   },
   {
+    id: "ferreol-ngon-spiral",
+    title: "Ferreol Polygonal Spiral",
+    filename: "FerreolngonSpiral.html",
+    aliases: ["n-gon Spiral", "Polygonal Spiral"],
+    eqSortKey: "107.4",
+    done: true,
+    imgCount: 13,
+    equation: "r = \\frac{e^{t/a}}{\\cos f(t) + \\sin f(t)}, \\quad f(t) = \\frac{n t}{4} - \\frac{\\pi}{2} \\left\\lfloor \\frac{n t}{2\\pi} \\right\\rfloor",
+    eqFind: ["r=", "r =", "exp^", "cos", "sin"],
+    imgSortKey: "107.4",
+    images: {
+      canonical: "Images/FerreolngonSpiral/FerreolngonSpiral02-360.avif",
+      variant1: "Images/FerreolngonSpiral/FerreolngonSpiral03-360.avif",
+      variant2: "Images/FerreolngonSpiral/FerreolngonSpiral07-360.avif"
+    }
+  },
+  {
     id: "ferreol-tetracuspid",
     title: "Ferreol Tetracuspid",
     filename: "FerreolTetracuspid.html",

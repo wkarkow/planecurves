@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ferreol Polygonal Spiral - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Ferreol Polygonal Spiral</h1>
+      <p class="short-description">Polar spiral with n-fold radial modulation that produces sharp-cornered polygonal sides under exponential growth.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral01-360.avif"
+           alt="Ferreol Polygonal Spiral, n=4,a=10">
+      <figcaption>Ferreol Polygonal Spiral, n=4,a=10</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral02-360.avif"
+           alt="Ferreol Polygonal Spiral, n=4,a=20">
+      <figcaption>Ferreol Polygonal Spiral, n=4,a=20</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral03-360.avif"
+           alt="Ferreol Polygonal Spiral, n=4,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=4,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral04-360.avif"
+           alt="Ferreol Polygonal Spiral, n=4,a=200">
+      <figcaption>Ferreol Polygonal Spiral, n=4,a=200</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral13-360.avif"
+           alt="Ferreol Polygonal Spiral, n=3,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=3,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral05-360.avif"
+           alt="Ferreol Polygonal Spiral, n=5,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=5,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral06-360.avif"
+           alt="Ferreol Polygonal Spiral, n=6,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=6,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral07-360.avif"
+           alt="Ferreol Polygonal Spiral, n=7,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=7,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral08-360.avif"
+           alt="Ferreol Polygonal Spiral, n=8,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=8,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral09-360.avif"
+           alt="Ferreol Polygonal Spiral, n=9,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=9,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral10-360.avif"
+           alt="Ferreol Polygonal Spiral, n=10,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=10,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral11-360.avif"
+           alt="Ferreol Polygonal Spiral, n=11,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=11,a=80</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/FerreolngonSpiral/FerreolngonSpiral12-360.avif"
+           alt="Ferreol Polygonal Spiral, n=12,a=80">
+      <figcaption>Ferreol Polygonal Spiral, n=12,a=80</figcaption>
+    </figure>
+  </section>
+
+<section class="equation-ribbon" style="--label-min-width: 280px;">
+    <div class="equation-line">
+      <div class="equation-label">Polar equation:</div>
+      \[ r = \frac{e^{t/a}}{\cos f(t) + \sin f(t)}, \quad f(t) = \frac{n t}{4} - \frac{\pi}{2} \left\lfloor \frac{n t}{2\pi} \right\rfloor \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>Inspired by the Heinz Diamond Spiral<sup>1</sup>, Robert Ferréol improved the equation for the diamond structure to consist of true sharp corners regardless of the exponential growth parameter, which he shared by email.<sup>2</sup> That equation has been generalized to a polygonal spiral of n sides. The fractional-part function produces a periodic modulation of period \( 2\pi/n \). At the sample angles \( t = 2\pi k / n \) the denominator equals 1, so the vertices lie on the pure logarithmic spiral \( r = e^{t/a} \). Between those angles the denominator rises (reaching \( \sqrt{2} \) at the midpoint of each sector), pulling the continuous curve inward. When the curve is sampled only at the n vertices per revolution and joined by straight segments, the result is an n-sided polygonal spiral whose sides remain perfectly straight for any value of a.</p>
+    <p>No applications in engineering or the natural sciences particular to this specimen have been located.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://mathcurve.com/courbes2d.gb/spirale/Alexander%20Heinz%20-%20BOOK%20OF%20SPIRALS%20-%20Preview.pdf" target="_blank" rel="noopener noreferrer">Alexander Heinz, Book of Spirals (preview on MathCurve)</a> (related diamond form)</li>
+      <li>Robert Ferréol, personal email communication (source of the n=4 diamond form)</li>
+    </ol>
+  </section>
+
+<section class="code-ribbon">
+  <h2>AutoLISP Code</h2>
+<pre><code>(defun C:FERREOLNGONSPIRAL (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep
+                           restartflag rval id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2 fa fb fc fd fe)
+  (setq id "Ferreol Polygonal Spiral"
+        iq "r=exp(t/a)/(cos(f(t))+sin(f(t))), f(t)=(pi/2)*frac(n*t/(2*pi))"
+        dcl nil
+        opt nil
+        kw nil
+        mode 'polar
+        dpr "# of divisions per revolution"
+        dpt nil
+        span 360
+        fe (get_integer 6 "n (sides)" 4)
+        dct fe
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (exponential divisor)" 10.0)
+        eq_display (strcat "\nn=" (itoa fe) ", a=" (rtos fa 2 2))
+        rval '(progn (setq fb (eval a2) fc (/ (* fe fb) (* 2.0 pi)) fd (* (/ pi 2.0) (- fc (fix fc)))) (/ (exp (/ fb fa)) (+ (cos fd) (sin fd))))
+        xc '(* (eval rval) (cos fb))
+        yc '(* (eval rval) (sin fb))
+        skm '(T T T T)
+        a1 0.0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc))
+(C:FERREOLNGONSPIRAL)</code></pre>
+</section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>
