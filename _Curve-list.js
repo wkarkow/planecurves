@@ -2435,14 +2435,14 @@ const curveList = [
     aliases: ["Kidney Bean Curve", "Bow Tie Curve", "Four-Leaf Clover Curve"],
     eqSortKey: "127",
     done: true,
-    imgCount: 11,
-    equation: "r = 1 + \\cos(n\\theta) + \\sin^{2}(n\\theta) \\quad r = a \\cdot \\bigl(1 + \\cos(b\\theta) + c \\cdot |\\sin(b\\theta)|^{d} + e \\cdot |\\sin(g\\theta)|^{f}\\bigr)",
-    eqFind: ["r=", "r =", "cos", "sin^2", "theta"],
+    imgCount: 16,
+    equation: "r = 4\\bigl(1 + \\cos 3\\theta\\bigr) + 4\\sin^{2} 3\\theta, \\quad r = 4\\bigl(1 + \\cos 3\\theta\\bigr) - 4\\sin^{2} 3\\theta, \\quad r = 2\\bigl(\\cos\\theta + \\sqrt{3 + \\cos^{2}\\theta}\\bigr) - 6\\sin^{2}\\tfrac{7\\theta}{2} - 0.3\\sin^{2} 60\\theta, \\\\ r = a \\bigl[ 3\\bigl(1 + \\cos^{9}\\theta\\bigr) + 2\\cos\\theta + \\sin^{2}\\theta - 2\\sin^{2}(3\\theta)\\cos^{4}\\tfrac{\\theta}{2} \\bigr], \\quad r = a \\Bigl[ 10\\sqrt{2}\\cos\\tfrac{\\theta}{2} - 5\\bigl(1 + \\sin^{2}(5.5\\theta)\\cos^{2}\\tfrac{\\theta}{2}\\bigr) + 2\\sin^{2}(11\\theta)\\cos^{4}\\tfrac{\\theta}{2} \\Bigr], \\\\ r = a \\Bigl[ 5\\sqrt{2}\\cos\\tfrac{\\theta}{2} + 10\\bigl(0.5 + \\cos^{2}(3.5\\theta)\\cos^{2}\\tfrac{\\theta}{2}\\bigr) - 2\\sin^{2}(11\\theta)\\cos^{4}\\tfrac{\\theta}{2} - \\sin^{6}(21\\theta)\\cos^{2}\\tfrac{\\theta}{2} \\Bigr], \\quad r = a \\cdot \\bigl(1 + \\cos(b\\theta) + c \\cdot |\\sin(b\\theta)|^{d} + e \\cdot |\\sin(g\\theta)|^{f}\\bigr)",
+    eqFind: ["r=", "r =", "cos^2", "sin^2", "theta", "cos^9", "cos^4", "sin^6"],
     imgSortKey: "127",
     images: {
-      canonical: "Images/Habenicht/Habenicht01-360.avif",
-      variant1: "Images/Habenicht/Habenicht03-360.avif",
-      variant2: "Images/Habenicht/Habenicht04-360.avif"      
+      canonical: "Images/Habenicht/Habenicht03-360.avif",
+      variant1: "Images/Habenicht/Habenicht15-360.avif",
+      variant2: "Images/Habenicht/Habenicht17-360.avif"      
     }
   },
   {

@@ -1,0 +1,477 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="GENERATOR" content="Mozilla/4.6 [fr] (WinNT; I) [Netscape]">
+   <title>Ellipses</title>
+</head>
+<body>
+&iuml;&raquo;&iquest;Animation r&eacute;alis&eacute;e par Gian
+Marco TODESCO
+<p><!--  COMMENTAIRE ESCULIER
+pour redimensionner le canevas, remplacer dans canvas {... width: 1000px; height: 800px;...}
+  par les valeurs dÃ©sirÃ©es:
+      function draw(ctx) {
+          ctx.clearRect(0, 0, 1000, 1000);  
+          ctx.save();
+          ctx.translate(1000,1000);
+mettre les mÃªmes valeurs dans : var canvasW=1000; var canvasH=1000;		  
+<canvas width=1000 height=1000>Your browser doesn't support canvas!</canvas> 		  
+		  
+pour redimensionner les dents, remplacer les valeurs dans:
+    var toothLength = 15;      // valeur initiale  3;      
+    var toothHeight = toothLength*0.80;  
+--><style> 
+body {
+  background: #FFFFFF;
+}
+
+
+
+canvas {
+  float:left;
+  width: 1000px;
+  height: 800px; 
+  border:solid 4px #888888;
+}
+
+#controlPanel {
+  float:left;
+  margin-left:20px;
+}
+
+fieldset {
+ margin:10px; 
+ font-family : times;
+}
+
+legend {
+  font-weight:bold; 
+}
+
+</style>
+
+<p><!-- crÃ©ation du contenant de l'image --><canvas width=1000 height=800 >Your
+browser doesn't support canvas!</canvas>
+<div id="controlPanel"><fieldset id="titre" style="margin:0px;font-size : 1.8em; border:0px;width: 280px;"><legend>Roulettes
+elliptiques</legend></fieldset><fieldset id="e1fs"   style="font-size : 1.2em;  width: 200px;" ><legend>Base</legend>
+taille :<br/><input 
+  type="range" id="s1" 
+  min="70" max="300" step="2" value="150"
+  onchange="updateShape0()"/><br/>Excentricit&eacute;
+:<br/><input 
+  type="range" id="s2" 
+  min="0" max="1.0" step="0.01"  value="0.95"
+  onchange="updateShape0()"/><br/></fieldset><fieldset id="e2fs"  style="font-size : 1.2em;  width: 200px;" ><legend>Roulante</legend>
+taille :<br/><input 
+  type="range" id="s3" 
+  min="10" max="300" step="2" value="50"
+  onchange="updateShape1()"/><br/>Excentricit&eacute;
+:<br/><input 
+  type="range" id="s4" 
+  min="0" max="0.95" step="0.01" value="0.89"
+  onchange="updateShape1()"/><br/>Position
+du point tra&ccedil;ant :
+<br><input 
+  type="range" id="s5" 
+  min="0" max="1" step="0.001" value="0.35"
+  onchange="updatePenLocalPos()"/><br/></fieldset><fieldset id="ofs"  style="font-size : 1.2em;  width: 200px;"><legend>Point
+tra&ccedil;ant</legend> Vitesse :
+<br><input 
+  type="range" id="s6" 
+  min="0" max="0.3" step="0.001" value="0.2"
+  /><br/>longueur
+de la trace:
+<br><input 
+  type="range" id="s7" 
+  min="3" max="1000" step="1" value="500" 
+  //  value="750" //tour complet pour les val. initiales ci-dessus
+  /><br/></fieldset><!-- input type="text" name="fps" id="fps" value=""/><br/ --></div>
+<script> 
+var canvasW=1000;  var canvasH=800;
+
+function $(id) { return document.getElementById(id); }
+	
+// ------------ Point2 ------------
+function Point2(x,y) { this.x=x; this.y=y;}
+Point2.prototype.norm2 = function() { return this.x*this.x+this.y*this.y; }	
+Point2.prototype.norm = function() { return Math.sqrt(this.norm2()); }
+Point2.prototype.sub = function(p) { return new Point2(this.x-p.x,this.y-p.y); }
+Point2.prototype.add = function(p) { return new Point2(this.x+p.x,this.y+p.y); }
+Point2.prototype.mult = function(k) { return new Point2(this.x*k,this.y*k); }
+Point2.prototype.normalized = function() { return this.mult(1/this.norm()); }
+Point2.prototype.blend = function(p,t) { return new Point2((1-t)*this.x+t*p.x,(1-t)*this.y+t*p.y); }
+
+// ------------ matrices ------------
+function Matrix(m11,m12,m13,m21,m22,m23) { 
+	this.m11=m11;this.m12=m12;this.m13=m13;
+	this.m21=m21;this.m22=m22;this.m23=m23;
+}
+Matrix.prototype.apply = function(p) { 
+	return new Point2(this.m11*p.x+this.m12*p.y+this.m13, this.m21*p.x+this.m22*p.y+this.m23);
+}
+Matrix.prototype.mult = function(m) { 
+	return new Matrix(
+		this.m11*m.m11+this.m12*m.m21, this.m11*m.m12+this.m12*m.m22, 
+		this.m11*m.m13+this.m12*m.m23+this.m13,
+		this.m21*m.m11+this.m22*m.m21, this.m21*m.m12+this.m22*m.m22, 
+		this.m21*m.m13+this.m22*m.m23+this.m23);
+}
+function translation(x,y) { return new Matrix(1,0,x,0,1,y); }
+function rotation(phi) { var cs = Math.cos(phi), sn = Math.sin(phi); return new Matrix(cs,-sn,0,sn,cs,0); }
+
+// ------------ EllipseCurve ------------
+function EllipseCurve(e) {
+  this.a = 1
+  this.e = e
+  this.rx = 1
+  this.ry = Math.sqrt(1-e*e)*this.a
+}
+EllipseCurve.prototype.pos = function(t) {
+   var phi = 2*Math.PI*t;
+   return new Point2(this.rx*Math.cos(phi), this.ry*Math.sin(phi));
+}
+
+// ------------ Shape ------------
+function Shape(curve, toothCount, tickSgn) {
+  // toothCount must be an even integer
+  toothCount = 2*Math.floor(toothCount*0.5+0.5);
+  this.vertices = []
+  this.name = "Ellipse";
+  this.color = "#CCCCFF";
+  this.toothCount = toothCount;
+  var n = 6 + toothCount*5; //----- pourquoi ces valeurs ??? -----
+  var toothLength = 10;      //   3;      
+  var toothHeight = toothLength*0.40;
+  // shape length
+  this.length = toothCount * toothLength;
+  this.curve = curve;
+  // for each vertex, compute: t,p,v,a
+  //------------ vecteur tangent et son angle polaire ------------
+  for(var i=0;i<n;i++) {
+    var t = i/n;
+    var vertex = {};
+	this.vertices[i] = vertex;
+	vertex.p = curve.pos(t);
+	vertex.t = t;
+	var h = 0.001;
+	var v = curve.pos(t+h).sub(curve.pos(t-h));	
+	vertex.v = v.normalized();
+	vertex.a = Math.atan2(v.y,v.x);	
+  }
+  // for each vertex, compute: ds
+  for(var i=0;i<n;i++) {
+    var i1 = (i+1)%n;
+    var curVertex = this.vertices[i];
+	var nextVertex = this.vertices[i1];
+    curVertex.ds = nextVertex.p.sub(curVertex.p).norm();
+  }
+  // for each vertex, compute: s
+  // compute shape length
+  var s = 0;
+  for(var i=0;i<n;i++) {
+    var vertex = this.vertices[i];
+	vertex.s = s;
+	s += vertex.ds;
+  }
+  
+  // scale the image (we want shape-length == this.length)
+  var factor = this.length/s;
+  // for each vertex: scale p,s,ds
+  for(var i=0;i<n;i++) {
+    var vertex = this.vertices[i];
+    vertex.p = vertex.p.mult(factor);
+	vertex.s = vertex.s*factor;
+	vertex.ds = vertex.ds*factor;
+  }
+  // for each vertex: compute dp, da
+  for(var i=0;i<n;i++) {
+    var i1 = (i+1)%n;
+    var curVertex = this.vertices[i];
+	var nextVertex = this.vertices[i1];
+    curVertex.dp = nextVertex.p.sub(curVertex.p);
+	var da = nextVertex.a-curVertex.a;
+	if(da<-Math.PI) da+=2*Math.PI;
+	else if(da>Math.PI) da-=2*Math.PI;
+	curVertex.da = da;
+  }
+  
+  //-------- compute teeth ----------
+  this.teeth = [];
+  var c = new Cursor(this,0);    
+  for(var i=0;i<toothCount;i++) {
+	var pa = c.pos(t);
+	var angle = c.angle() + Math.PI/2;
+	var w = new Point2(Math.cos(angle), Math.sin(angle));
+	var pb = pa.add(w.mult(toothHeight*tickSgn));
+	this.teeth[i] = pb;
+	tickSgn = -tickSgn;
+	c.advance(toothLength);
+  }
+}
+
+Shape.prototype.draw = function(ctx) {
+  ctx.beginPath();
+  ctx.moveTo(this.teeth[0].x,this.teeth[0].y);
+  for(var i=0;i<this.teeth.length;i++) {
+    var pa = this.teeth[i];
+	ctx.lineTo(pa.x,pa.y);
+  }
+  ctx.closePath();
+  ctx.fillStyle = this.color; //---- pour l'intÃ©rieur ------
+  ctx.strokeStyle="#000000"; //---- pour le bord ------
+  ctx.lineWidth=1.5;
+  ctx.fill();
+  ctx.stroke();
+  //----- Ã©criture du nom au centre de l'ellipse ----------
+  ctx.fillStyle = "#000000";
+  ctx.lineWidth=1;
+  ctx.font = '20px Arial';
+  ctx.textAlign = "center";
+  ctx.fillText(this.name,0,10);
+  /*
+  for(var i=0;i<this.teeth.length;i+=2) {
+    var pa = this.teeth[i].mult(0.8);
+	ctx.strokeText(i,pa.x,pa.y);
+ }
+ */
+  
+}
+
+//
+// Cursor
+//
+function Cursor(shape, s) {
+  this.shape = shape;
+  this.vertices = shape.vertices;
+  this.length = shape.length;
+  if(s<0) { while(s<0) s+=shape.length; }
+  else if(s>=shape.length) { while(s>=shape.length) s-=shape.length; }
+  this.s = s;
+//----- dichotomie pour trouver le point correspondant Ã  l'abcisse curviligne s ----
+  var k=shape.vertices.length-1;
+  if(s<shape.vertices[k].s)
+  {
+	var ia=0, ib=k;
+	while(ib-ia>1) {
+	  var ic = Math.floor((ia+ib)/2);
+	  if(shape.vertices[ic].s>s) ib=ic; else ia=ic;
+	}
+	k=ia;  
+  }
+  this.k = k;
+}
+
+Cursor.prototype.advance = function(inc) {
+	this.s += inc; 
+	if(inc>0) {
+		if(this.s>=this.length) {
+			while(this.s>=this.length) this.s-=this.length;
+			this.k = 0;
+		}
+		while(this.k<this.vertices.length-1 && 
+		      this.vertices[this.k].s+this.vertices[this.k].ds
+			    <=this.s) this.k++;
+	} else if(inc<0) {
+		if(this.s<0) {
+			while(this.s<0) this.s+=this.length;
+			this.k = this.vertices.length-1;
+		}
+		while(this.k>=1 && this.s<this.vertices[this.k].s) 
+		  this.k--;  
+	}
+}
+
+Cursor.prototype.pos = function() {
+	var vertex = this.vertices[this.k];
+	var t = (this.s-vertex.s)/vertex.ds;
+	return vertex.p.add(vertex.dp.mult(t));
+}
+
+Cursor.prototype.angle = function() {
+	var vertex = this.vertices[this.k];
+	var t = (this.s-vertex.s)/vertex.ds;
+	return vertex.a + vertex.da*t;
+}
+
+
+//
+// Initialize
+//
+var canvas = document.getElementsByTagName('canvas')[0];
+var start = new Date().getTime();
+var time = 0;
+var oldTime = 0;
+var shape0, shape1, cursor0, cursor1;
+var penLocalPos;
+
+//
+// updateShape0
+//
+function updateShape0() {
+  var olds = 0;
+  var q0 = 0;
+  if(cursor0!=undefined) {
+    q0 = cursor0.s/cursor0.shape.length;
+    olds = cursor0.s;
+  }
+  // ------------ appel shape base ------------
+                                         //---  exentricitÃ© et taille de la base 
+  shape0 = new Shape( new EllipseCurve($("s2").value),  $("s1").value,1);
+  shape0.name = "base";
+  shape0.color = "#FFCC55";
+  cursor0 = new Cursor(shape0,q0 * shape0.length);
+  if(cursor1!=undefined) {
+    var ds = cursor0.s - olds;   
+	if(ds>0) 
+	{
+	  while(ds>24)ds-=24;
+	}
+	else
+	{
+	  while(ds<-24)ds+=24;
+	}
+	
+    cursor1 = new Cursor(shape1, cursor1.s - ds);  
+  }
+}
+
+
+//
+// updateShape1
+//
+function updateShape1() {               //---  exentricitÃ© et taille de la roulante 
+  shape1 = new Shape(new EllipseCurve($("s4").value),$("s3").value,-1);
+  shape1.name = "roulante";
+  shape1.color = "#55CCFF";
+  cursor1 = new Cursor(shape1,-cursor0.s);
+  updatePenLocalPos();
+}
+
+//
+// changeTime() [not used]
+//
+
+function changeTime() {
+  var q = $("s5").value;   //--- paramÃ¨tre du point traÃ§ant
+  cursor0 = new Cursor(shape0,shape0.length*q);
+  cursor1 = new Cursor(shape1,-cursor0.s);
+}
+
+//
+// updatePenLocalPos()
+//
+function updatePenLocalPos() {
+  var k = Math.floor(shape1.vertices.length*$("s5").value);
+  penLocalPos = shape1.vertices[k].p;
+}
+
+//
+// draw()
+//
+
+function draw(ctx) {
+  ctx.clearRect(0, 0,canvasW,canvasH);  
+  ctx.save();
+  ctx.translate(canvasW/2,canvasH/2);
+  ctx.lineWidth=3;
+  //--- couleurs pour la base -----
+  ctx.strokeStyle="#0000FF"; 
+  ctx.fillStyle = "#FFFF00";
+  
+  var dt = time-oldTime;
+  oldTime = time;
+  //var fps = document.getElementById('fps');
+  //fps.value = dt;  
+  var ds = dt*$("s6").value;  
+  
+  cursor0.advance(ds);
+  cursor1.advance(-ds);
+  
+  //--- disque du point traÃ§ant -----
+  shape0.draw(ctx);
+  var p0 = cursor0.pos();
+  var p1 = cursor1.pos();
+  var angle = Math.PI+cursor0.angle()-cursor1.angle();
+  ctx.save();
+  ctx.translate(p0.x,p0.y);
+  ctx.rotate(angle);
+  ctx.translate(-p1.x,-p1.y);
+  shape1.draw(ctx);
+ //--- couleurs pour le point traÃ§ant -----
+  ctx.fillStyle = "#FF55FF";
+  ctx.strokeStyle = "#000000";
+  ctx.beginPath();
+  ctx.arc(penLocalPos.x,penLocalPos.y,4,0,Math.PI*2);
+  ctx.closePath();
+  ctx.fill();
+  ctx.beginPath();
+  ctx.arc(penLocalPos.x,penLocalPos.y,5,0,Math.PI*2);
+  ctx.closePath();
+  ctx.stroke();
+  
+  ctx.restore();
+
+  
+  var p = cursor0.pos();
+  var angle = cursor0.angle();
+
+  //----- les triangles des points de contact ----------
+  ctx.save();
+  ctx.translate(p.x,p.y);
+  ctx.rotate(angle);
+  ctx.beginPath();
+  ctx.moveTo(0,5);    //--- tracÃ© des triangles en absolu ----
+  ctx.lineTo(5,10);   //--- comment les passe-t-on Ã  la position de tracÃ©
+  ctx.lineTo(-5,10);
+  ctx.lineTo(0,5);
+  ctx.moveTo(0,-5);
+  ctx.lineTo(5,-10);
+  ctx.lineTo(-5,-10);
+  ctx.lineTo(0,-5);
+  ctx.lineWidth=1;
+  ctx.strokeStyle = "#000000";
+  ctx.fillStyle = "#FF0000";
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+  //--- la trace du point traÃ§ant ---------------------  
+  var c0 = new Cursor(shape0,cursor0.s);
+  var c1 = new Cursor(shape1,cursor1.s);
+  ctx.beginPath();
+  for(var i=0;i<$("s7").value;i++) {
+    var p0 = c0.pos();
+    var p1 = c1.pos();
+    var angle = Math.PI+c0.angle()-c1.angle();
+    var penPos = translation(p0.x,p0.y).mult(rotation(angle).mult(translation(-p1.x,-p1.y))).apply(penLocalPos);
+    if(i==0) ctx.moveTo(penPos.x,penPos.y);
+	else ctx.lineTo(penPos.x,penPos.y);
+	var ds = 2;
+	c0.advance(-ds);
+	c1.advance(ds);
+  }
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = "#990099";
+  ctx.stroke();
+  
+  ctx.restore();
+}
+
+//
+// Start
+//
+if (canvas.getContext!=undefined && canvas.getContext('2d')) {
+  ctx = canvas.getContext('2d');
+  updateShape0();
+  updateShape1();
+  draw(ctx);
+  
+  var timer = setInterval(function() {
+    time = new Date().getTime() - start;
+	draw(ctx);
+  }, 30);
+}	
+</script>
+
+</body>
+</html>
