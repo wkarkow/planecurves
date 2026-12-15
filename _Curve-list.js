@@ -2043,40 +2043,6 @@ const curveList = [
     }
   },
   {
-    id: "ferreol-ngon-spiral",
-    title: "Ferreol Polygonal Spiral",
-    filename: "FerreolngonSpiral.html",
-    aliases: ["n-gon Spiral", "Polygonal Spiral"],
-    eqSortKey: "107.4",
-    done: true,
-    imgCount: 13,
-    equation: "r = \\frac{e^{t/a}}{\\cos f(t) + \\sin f(t)}, \\quad f(t) = \\frac{n t}{4} - \\frac{\\pi}{2} \\left\\lfloor \\frac{n t}{2\\pi} \\right\\rfloor",
-    eqFind: ["r=", "r =", "exp^", "cos", "sin"],
-    imgSortKey: "107.4",
-    images: {
-      canonical: "Images/FerreolngonSpiral/FerreolngonSpiral02-360.avif",
-      variant1: "Images/FerreolngonSpiral/FerreolngonSpiral03-360.avif",
-      variant2: "Images/FerreolngonSpiral/FerreolngonSpiral07-360.avif"
-    }
-  },
-  {
-    id: "ferreol-tetracuspid",
-    title: "Ferreol Tetracuspid",
-    filename: "FerreolTetracuspid.html",
-    aliases: ["Four-lobed Tetracuspid"],
-    eqSortKey: "107.5",
-    done: true,
-    imgCount: 6,
-    equation: "a^\\alpha \\bigl(|x|^\\alpha + |y|^\\alpha\\bigr) = (x^2 + y^2)^\\alpha, \\quad x = a \\dfrac{\\cos^n(t)}{\\cos^{2n}(t) + \\sin^{2n}(t)}, y = a \\dfrac{\\sin^n(t)}{\\cos^{2n}(t) + \\sin^{2n}(t)}",
-    eqFind: ["x=", "x =", "y=", "y =", "x^2", "y^2", "alpha", "cos^n", "sin^n"],
-    imgSortKey: "107.5",
-    images: {
-      canonical: "Images/FerreolTetracuspid/FerreolTetracuspid02-360.avif",
-      variant1: "Images/FerreolTetracuspid/FerreolTetracuspid04-360.avif",
-      variant2: "Images/FerreolTetracuspid/FerreolTetracuspid06-360.avif"      
-    }
-  },
-  {
     id: "fermat-spiral",
     title: "Fermat Spiral",
     filename: "Fermat.html",
@@ -2093,6 +2059,41 @@ const curveList = [
       variant2: "Images/Fermat/Fermat03-360.avif"      
     }
   },
+  {
+    id: "ferreol-ngon-spiral",
+    title: "Ferreol Polygonal Spiral",
+    filename: "FerreolngonSpiral.html",
+    aliases: ["n-gon Spiral", "Polygonal Spiral", "Star of Bethlehem Spiral", "Star of David Spiral", "Spiderweb Spiral"],
+    eqSortKey: "108.4",
+    done: true,
+    imgCount: 13,
+    equation: "r = \\dfrac{e^{t/a}}{1+(\\cos \\dfrac{\\pi}{2}\\operatorname{frac}\\Bigl(\\dfrac{nt}{2\\pi}\\Bigr)+\\sin \\dfrac{\\pi}{2}\\operatorname{frac}\\Bigl(\\dfrac{nt}{2\\pi}\\Bigr)-1)/\\dfrac{(\\sqrt{2}-1)\\,b\\cos(\\pi/n)}{1-b\\cos(\\pi/n)}}, \\quad r = e^{t/a}\\cdot\\dfrac{\\cos(\\pi/n)}{\\cos(t-\\dfrac{2\\pi}{n}\\Bigl\\lfloor\\dfrac{nt}{2\\pi}\\Bigr\\rfloor-\\pi/n)}",
+    eqFind: ["r=", "r =", "exp^", "cos", "sin", "sqrt"],
+    imgSortKey: "108.4",
+    images: {
+      canonical: "Images/FerreolngonSpiral/FerreolngonSpiral02-360.avif",
+      variant1: "Images/FerreolngonSpiral/FerreolngonSpiral19-360.avif",
+      variant2: "Images/FerreolngonSpiral/FerreolngonSpiral36-360.avif"
+    }
+  },
+  {
+    id: "ferreol-tetracuspid",
+    title: "Ferreol Tetracuspid",
+    filename: "FerreolTetracuspid.html",
+    aliases: ["Four-lobed Tetracuspid"],
+    eqSortKey: "108.5",
+    done: true,
+    imgCount: 6,
+    equation: "a^\\alpha \\bigl(|x|^\\alpha + |y|^\\alpha\\bigr) = (x^2 + y^2)^\\alpha, \\quad x = a \\dfrac{\\cos^n(t)}{\\cos^{2n}(t) + \\sin^{2n}(t)}, y = a \\dfrac{\\sin^n(t)}{\\cos^{2n}(t) + \\sin^{2n}(t)}",
+    eqFind: ["x=", "x =", "y=", "y =", "x^2", "y^2", "alpha", "cos^n", "sin^n"],
+    imgSortKey: "108.5",
+    images: {
+      canonical: "Images/FerreolTetracuspid/FerreolTetracuspid02-360.avif",
+      variant1: "Images/FerreolTetracuspid/FerreolTetracuspid04-360.avif",
+      variant2: "Images/FerreolTetracuspid/FerreolTetracuspid06-360.avif"      
+    }
+  },
+
   {
     id: "fish-curve",
     title: "Fish Curve",
