@@ -2066,7 +2066,7 @@ const curveList = [
     aliases: ["n-gon Spiral", "Polygonal Spiral", "Star of Bethlehem Spiral", "Star of David Spiral", "Spiderweb Spiral"],
     eqSortKey: "108.4",
     done: true,
-    imgCount: 13,
+    imgCount: 37,
     equation: "r = \\dfrac{e^{t/a}}{1+(\\cos \\dfrac{\\pi}{2}\\operatorname{frac}\\Bigl(\\dfrac{nt}{2\\pi}\\Bigr)+\\sin \\dfrac{\\pi}{2}\\operatorname{frac}\\Bigl(\\dfrac{nt}{2\\pi}\\Bigr)-1)/\\dfrac{(\\sqrt{2}-1)\\,b\\cos(\\pi/n)}{1-b\\cos(\\pi/n)}}, \\quad r = e^{t/a}\\cdot\\dfrac{\\cos(\\pi/n)}{\\cos(t-\\dfrac{2\\pi}{n}\\Bigl\\lfloor\\dfrac{nt}{2\\pi}\\Bigr\\rfloor-\\pi/n)}",
     eqFind: ["r=", "r =", "exp^", "cos", "sin", "sqrt"],
     imgSortKey: "108.4",
