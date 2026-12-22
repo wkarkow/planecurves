@@ -9,7 +9,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
   <style>
-    /* Add eqSortKey + equation fields to _Curve-list.js entries as new curves are completed.*/
+    /* Add equation and eqFind fields to _Curve-list.js entries as new curves are completed.*/
     .index-container {
       max-width: 1600px;
       margin: 8px auto;
@@ -100,6 +100,7 @@
       <h1>Equation Lookup</h1>
       <p class="short-description">
         Filter equations using ASCII math style. Enter one or more comma-separated terms (AND match).
+        Prefix a term with - to exclude it (e.g. cos, -sin).
         Examples: y =, sqrt, cos^2, sin(t), dx/dt, ln, exp^, r=, du, J_1, alpha, theta, phi, rho
       </p>
     </div>
@@ -107,10 +108,10 @@
 
   <div class="index-container">
     <div class="list-meta">
-      <span id="eq-count"></span> equations · Only curves with documented equations appear. Multi-term filter uses comma-separated AND match.
+      <span id="eq-count"></span> equations · Only curves with documented equations appear. Multi-term filter uses comma-separated AND match; terms beginning with - are excluded.
     </div>
 
-    <input type="text" id="search-input" class="search-box" placeholder="Filter by terms (e.g. sqrt, cos^2)..." aria-label="Filter the equation list">
+    <input type="text" id="search-input" class="search-box" placeholder="Filter by terms (e.g. cos, -sin)..." aria-label="Filter the equation list">
 
     <div id="eq-grid" class="eq-grid"></div>
 
@@ -130,17 +131,14 @@
       return;
     }
 
-    // Filter to curves that have both eqSortKey and equation defined
-    let eqCurves = curveList.filter(c => c.eqSortKey && typeof c.equation === "string" && c.equation.length > 0);
+    // Curves that have a documented equation, in the order they appear in the list
+    let eqCurves = curveList.filter(c => typeof c.equation === "string" && c.equation.length > 0);
 
     if (eqCurves.length === 0) {
-    grid.innerHTML = "<div style='color:#555; grid-column:1/-1;'>No equations documented yet. Add curves with eqSortKey + equation in _Curve-list.js. Populate eqFind for filtering.</div>";
-    if (countEl) countEl.textContent = "0";
-    return;
+      grid.innerHTML = "<div style='color:#555; grid-column:1/-1;'>No equations documented yet. Add curves with equation (and eqFind for filtering) in _Curve-list.js.</div>";
+      if (countEl) countEl.textContent = "0";
+      return;
     }
-
-    // Sort by eqSortKey (numeric-aware string compare so 001, 002, 010 sort correctly)
-    eqCurves.sort((a, b) => a.eqSortKey.localeCompare(b.eqSortKey, undefined, { numeric: true, sensitivity: "base" }));
 
     function renderList(filteredCurves) {
       grid.innerHTML = "";
@@ -185,6 +183,8 @@
     }
 
     // Live filter — supports multiple comma-separated terms (AND match)
+    // Terms beginning with - are exclusions (must NOT match)
+    // A lone "-" (incomplete) is ignored so typing remains usable
     // Each term uses the same rules as before (single letter → word boundary; longer → substring)
     if (searchInput) {
       searchInput.addEventListener("input", function() {
@@ -195,17 +195,35 @@
         }
 
         // Split on commas, trim, drop empty terms
-        const terms = raw.split(",").map(t => t.trim()).filter(t => t.length > 0);
-        if (terms.length === 0) {
+        const rawTerms = raw.split(",").map(t => t.trim()).filter(t => t.length > 0);
+        if (rawTerms.length === 0) {
           renderList(eqCurves);
           return;
         }
 
+        // Separate positive and negative (exclusion) terms
+        // Ignore a lone "-" so the user can continue typing the exclusion
+        const positiveTerms = [];
+        const negativeTerms = [];
+        rawTerms.forEach(term => {
+          if (term === "-") {
+            // incomplete exclusion — ignore for now
+            return;
+          }
+          if (term.startsWith("-") && term.length > 1) {
+            const excl = term.slice(1).trim();
+            if (excl.length > 0) negativeTerms.push(excl);
+          } else if (term.length > 0) {
+            positiveTerms.push(term);
+          }
+        });
+
         const filtered = eqCurves.filter(c => {
           if (!Array.isArray(c.eqFind)) return false;
 
-          // Every term must match at least one eqFind entry
-          return terms.every(term => {
+          // Helper: does this term match any eqFind entry?
+          const termMatches = (term) => {
+            if (!term) return false;
             return c.eqFind.some(entry => {
               if (typeof entry !== "string") return false;
               const text = entry.toLowerCase();
@@ -219,7 +237,15 @@
               // Longer term → substring
               return text.includes(term);
             });
-          });
+          };
+
+          // Every positive term must match
+          const positivesOk = positiveTerms.every(term => termMatches(term));
+
+          // No negative term may match
+          const negativesOk = negativeTerms.every(term => !termMatches(term));
+
+          return positivesOk && negativesOk;
         });
 
         renderList(filtered);

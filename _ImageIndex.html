@@ -132,7 +132,7 @@
 
   <div class="index-container">
     <div class="list-meta">
-      <span id="curve-count"></span> curves · imaged curves first, then pending roadmap · filter by name below
+      <span id="curve-count"></span> curves · listed in curve-list order · filter by name below
     </div>
 
     <input type="text" id="search-input" class="search-box" placeholder="Filter curves by name..." aria-label="Filter the image list">
@@ -173,26 +173,8 @@ document.addEventListener("DOMContentLoaded", function() {
     return;
   }
 
-  // Partition curves
-  let withImages = [];
-  let withoutImages = [];
-
-  curveList.forEach(curve => {
-    if (curve.imgSortKey && curve.images && typeof curve.images === "object") {
-      withImages.push(curve);
-    } else {
-      withoutImages.push(curve);
-    }
-  });
-
-  // Sort imaged curves by imgSortKey (numeric-aware)
-  withImages.sort((a, b) => a.imgSortKey.localeCompare(b.imgSortKey, undefined, { numeric: true, sensitivity: "base" }));
-
-  // Sort pending curves alphabetically by title
-  withoutImages.sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: "base" }));
-
-  // Final ordered list
-  const orderedCurves = [...withImages, ...withoutImages];
+  // Use curveList in its existing order (no custom sort key)
+  const orderedCurves = curveList.slice();
 
   function renderTable(filteredCurves) {
     tbody.innerHTML = "";
@@ -243,7 +225,7 @@ document.addEventListener("DOMContentLoaded", function() {
           img.onclick = () => window.open(entry.url, "_blank", "noopener,noreferrer");
           td.appendChild(img);
 
-        } else if (curve.imgSortKey && entry && typeof entry === "string") {
+        } else if (entry && typeof entry === "string") {
           // Normal local image → open modal
           const thumbSrc = entry;
           const highResSrc = thumbSrc.replace('-360', '-1600');
@@ -255,7 +237,7 @@ document.addEventListener("DOMContentLoaded", function() {
           img.onclick = () => showModal(highResSrc, curve.title);
           td.appendChild(img);
 
-        } else if (!curve.imgSortKey) {
+        } else if (!curve.images || !curve.images.canonical) {
           // No images at all for this curve
           td.innerHTML = `<div class="pending-text">Images pending</div>`;
         } else {

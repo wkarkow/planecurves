@@ -262,7 +262,7 @@
         iq ""
         dcl "FERREOLNGONSPIRAL"
         opt '("Curved" "Indented" "Straight")
-        kw 1
+        kw 0
         mode 'polar
         dpr "n (sides)"
         dpt nil
@@ -278,15 +278,15 @@
   (cond
     ((eq kw 0)
      (setq iq "r=exp(t/a)/(1+(cos(f)+sin(f)-1)/b), mid-r = b*cos(pi/n)*exp(t/a)  [Curved]"
-           fd (get_integer 6 "points per side" 10)
+           fd (get_integer 6 "d (points per side" 10)
            paramstep (/ paramstep fd)
-           divcount (* divcount fd)
+           divcount (* divcount fd 6)
            eq_display (strcat eq_display "  Curved (" (itoa fd) " pts/side)")
            rval '(progn (setq fg (eval a2) fh (/ (* fc fg) (* 2.0 pi)) fi (* (/ pi 2.0) (- fh (fix fh)))) (/ (exp (/ fg fa)) (+ 1.0 (/ (- (+ (cos fi) (sin fi)) 1.0) ff))))))
     ((eq kw 1)
      (setq iq "r=exp(t/a)/(1+(cos(f)+sin(f)-1)/b), mid-r = b*cos(pi/n)*exp(t/a)  [Indented]"
            paramstep (/ paramstep 2.0)
-           divcount (* divcount 2)
+           divcount (* divcount 2 40)
            rval '(progn (setq fg (eval a2) fh (/ (* fc fg) (* 2.0 pi)) fi (* (/ pi 2.0) (- fh (fix fh)))) (/ (exp (/ fg fa)) (+ 1.0 (/ (- (+ (cos fi) (sin fi)) 1.0) ff))))))
     ((eq kw 2)
      (princ "r=exp(t/a)*cos(pi/n)/cos(f-pi/n), f=t-(2*pi/n)*floor(n*t/(2*pi))  [Straight]\n")

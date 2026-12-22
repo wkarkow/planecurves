@@ -1,477 +1,412 @@
-<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
-   <meta name="GENERATOR" content="Mozilla/4.6 [fr] (WinNT; I) [Netscape]">
-   <title>Ellipses</title>
+  <meta charset="UTF-8">
+  <title>Ellipse Epitrochoid - Plane Curves</title>
+  <link rel="stylesheet" href="_styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
 </head>
 <body>
-&iuml;&raquo;&iquest;Animation r&eacute;alis&eacute;e par Gian
-Marco TODESCO
-<p><!--  COMMENTAIRE ESCULIER
-pour redimensionner le canevas, remplacer dans canvas {... width: 1000px; height: 800px;...}
-  par les valeurs dÃ©sirÃ©es:
-      function draw(ctx) {
-          ctx.clearRect(0, 0, 1000, 1000);  
-          ctx.save();
-          ctx.translate(1000,1000);
-mettre les mÃªmes valeurs dans : var canvasW=1000; var canvasH=1000;		  
-<canvas width=1000 height=1000>Your browser doesn't support canvas!</canvas> 		  
-		  
-pour redimensionner les dents, remplacer les valeurs dans:
-    var toothLength = 15;      // valeur initiale  3;      
-    var toothHeight = toothLength*0.80;  
---><style> 
-body {
-  background: #FFFFFF;
-}
+<header>
+  <div class="header-container">
+    <nav class="main-nav left-nav">
+      <a href="_Main.html">Home</a>
+      <a href="_CurveIndex.html">Curve Lookup</a>
+      <a href="_AliasIndex.html">Alias Lookup</a>
+    </nav>
+    <h2 class="site-title">
+      <a href="_Main.html">Plane Curves with AutoCAD</a>
+    </h2>
+    <nav class="main-nav right-nav">
+      <a href="_EquationIndex.html">Equation Lookup</a>
+      <a href="_ImageIndex.html">Image Lookup</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Ellipse Epitrochoid</h1>
+      <p class="short-description">No-slip roulette of an ellipse rolling externally on a fixed ellipse.</p>
+    </div>
+  </section>
 
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid01-360.avif"
+           alt="Ellipse a=2,b=1.5,p=1,q=1, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=2,b=1.5,p=1,q=1,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=1.7589</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=2.76,b'=0.0585</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=2,b'=1.5</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid02-360.avif"
+           alt="Ellipse a=2,b=1.5,p=1,q=2, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=2,b=1.5,p=1,q=2,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=0.8795</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=1.38,b'=0.0292</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=1,b'=0.75</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid03-360.avif"
+           alt="Ellipse a=2,b=1.5,p=1,q=3, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=2,b=1.5,p=1,q=3,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=0.5863</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=0.92,b'=0.0195</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=0.6667,b'=0.5</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid04-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=1, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=1,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=4.8545</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=7.62,b'=0.1293</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=7,b'=2</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid05-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=2, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=2,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=2.4272</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=3.81,b'=0.0647</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=3.5,b'=1</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid06-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=1.6182</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=2.54,b'=0.0431</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=2.3333,b'=0.6667</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid07-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3, Circular,Free,Similar epitrochoids">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=90°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=d=1.6182</span>,
+        <span class="figcap-value" style="color:#0000FF">Free, a'=2.54,b'=d=0.0431</span>,
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=2.3333,b'=d=0.6667</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid08-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=45°,d=0.9065 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=45°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=2.3333,b'=0.6667,d=0.9065</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid09-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=45°,d=1.5 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=45°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=2.3333,b'=0.6667,d=1.5</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid16-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=45°,d=2.5 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=45°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=2.3333,b'=0.6667,d=2.5</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid10-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=45°,d=0.5 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=45°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=2.3333,b'=0.6667,d=0.5</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid11-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=0°,d=0 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=0°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=2.3333,b'=0.6667,d=0</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid12-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=0°,d=0 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.6182,d=0</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid13-360.avif"
+           alt="Ellipse a=7,b=2,p=2,q=3,α=0°,d=4.6667 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=2,q=3,α=0°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=4.6667,b'=1.3333</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid14-360.avif"
+           alt="Ellipse a=7,b=2,p=4,q=35,α=0°,d=0.8 Similar epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=4,q=35,α=0°<br>
+        <span class="figcap-value" style="color:#00AA00">Similar, a'=d=0.8,b'=0.2286</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid15-360.avif"
+           alt="Ellipse a=7,b=2,p=6,q=53,α=0°,d=0.9 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=6,q=53,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=0.5496,b'=0.2286,d=0.9</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid17-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=3,α=90°,d=3 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=3,α=90°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.6182,d=3</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid18-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=4,α=81.35°,d=4.008 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=4,α=81.35°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.2136,d=4.008</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid19-360.avif"
+           alt="Ellipse a=7,b=2,p=65,q=64,α=0°,d=6 Free epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=65,q=64,α=0°<br>
+        <span class="figcap-value" style="color:#0000FF">Free, a'=d=6,b'=3.7275</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid20-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=4,α=0°,d=3 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=4,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.6182,d=3</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid21-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=5,α=0°,d=3 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=5,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.6182,d=3</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid22-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=6,α=0°,d=3 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=6,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.6182,d=3</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/EllipseEpitrochoid/EllipseEpitrochoid23-360.avif"
+           alt="Ellipse a=7,b=2,p=1,q=7,α=0°,d=3 Circular epitrochoid">
+      <figcaption>
+        <span class="figcap-value" style="color:#000000">Ellipse</span>, a=7,b=2,p=1,q=7,α=0°<br>
+        <span class="figcap-value" style="color:#FF0000">Circular, a'=b'=1.6182,d=3</span>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="equation-ribbon" style="--label-min-width: 320px;">
+    <div class="equation-line">
+      <div class="equation-label">Ellipse epitrochoid kinematic equations:</div>
+      \[ s_f = s,\quad s_r = -s,\quad \theta = \pi + \psi_f - \psi_r,\quad T = P_f + R_\theta(d\angle\alpha - P_r) \]
+    </div>
+  </section>
 
+  <section>
+    <h2>History and Applications</h2>
+    <p>The ellipse epitrochoid is the roulette traced by a point fixed in the body of one ellipse as that ellipse rolls externally without slipping on a second, fixed ellipse. Contact points advance by equal arc length; the rigid motion that superposes them is the external rule taken from the Todesco animation.<sup>1</sup> When both ellipses reduce to circles the construction recovers the classical epicycloid<sup>2</sup> (tracing point on the circumference) and epitrochoid<sup>3,4</sup> (arbitrary radial offset). The ratio \(p/q\) fixes the relative perimeters so that the path closes after a known number of transits of the fixed ellipse.The code gives 3 options for the rolling ellipse parameters; a circle, a free setting of its major semi-axis within limits that allow closure of the curve, and a similar ellipse to the fixed one.</p>
+    <p>No classical attribution or independent engineering application peculiar to the elliptic epitrochoid has been located. The circular parents appear in rotary mechanisms, gear tooth profiles, and Spirograph-type devices; the elliptic version remains a kinematic generalization of primarily geometric interest.</p>
+  </section>
 
-canvas {
-  float:left;
-  width: 1000px;
-  height: 800px; 
-  border:solid 4px #888888;
-}
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.mathcurve.com/courbes2d/roulette%20ellipse%20sur%20ellipse/rouletteTodesco.html" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d/roulette%20ellipse%20sur%20ellipse/rouletteTodesco.html</a> (Todesco ellipse epitrochoidanimation on mathcurve.com)</li>
+      <li><a href="https://mathworld.wolfram.com/Epicycloid.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/Epicycloid.html</a> (classical epicycloid; circular limit)</li>
+      <li><a href="https://mathworld.wolfram.com/Epitrochoid.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/Epitrochoid.html</a> (epitrochoid)</li>
+      <li><a href="https://mathcurve.com/courbes2d.gb/epitrochoid/epitrochoid.shtml" target="_blank" rel="noopener noreferrer">https://mathcurve.com/courbes2d.gb/epitrochoid/epitrochoid.shtml</a> (epitrochoid family)</li>
+    </ol>
+  </section>
 
-#controlPanel {
-  float:left;
-  margin-left:20px;
-}
+  <section class="code-ribbon">
+    <h2>AutoLISP Code</h2>
+    <pre><code>(defun C:ELLIPSEEPITROCHOID (/ basept xaxisangle cd sa sb sm om os divcount cosangle sinangle x0 y0 plineents segcount baseinfo paramstep divpt xspan
+                               restartflag id iq dcl opt kw mode dpr dct dpt span eq_display xc yc skm a1 a2 x1 y1 x2 y2
+                               fa fb fc fd fe ff fg fj fh fi fj fk fl fm fn fo fp fq fr fs ft fu fv)
+  (defun B_T (a b c / d e f g h i j k l m)
+    (setq d nil
+      f (/ (* 2 pi) (float c))
+      g 0.0
+      e 0.0
+      h a
+      i 0.0)
+    (repeat (1+ c)
+      (setq j (* a (cos e))
+            k (* b (sin e))
+            l (distance (list h i) (list j k))
+            g (+ g l)
+            m (atan (* b (cos e)) (* -1 a (sin e)))
+            d (cons (list e g j k m) d)
+            h j
+            i k
+            e (+ e f)))
+     (reverse d))
+  (defun P_P (a b c d / e f g h i j k l m)
+     (setq e (cadr (last b))
+           f (cadr (last c))
+           g (rem a e)
+           h (rem (- a) f))
+     (if (< g 0.0) (setq g (+ g e)))
+     (if (< h 0.0) (setq h (+ h f)))
+     (setq i (L_E g b 'fu)
+           j (L_E h c 'fv)
+           k (+ pi (- (nth 4 i) (nth 4 j)))
+           l (- (car d) (nth 2 j))
+           m (- (cadr d) (nth 3 j)))
+     (list (+ (nth 2 i) (- (* l (cos k)) (* m (sin k))))
+           (+ (nth 3 i) (+ (* l (sin k)) (* m (cos k))))))
+  (defun L_E (a b c / d e f g h i j)
+    (setq d (eval c))
+    (if (or (null d) (< a (cadr (car d)))) (setq d b))
+    (setq e (car d))
+    (while (and (cdr d) (< (cadr (cadr d)) a))
+      (setq d (cdr d)
+            e (car d)))
+    (setq c d)
+    (setq f (cadr d))
+    (if (and f (<= (cadr e) a) (< a (cadr f)))
+        (setq h (cadr e)
+              i (cadr f)
+              j (if (> (- i h) 1e-12) (/ (- a h) (- i h)) 0.0)
+              g (list (nth 0 e) a (+ (nth 2 e) (* j (- (nth 2 f) (nth 2 e)))) (+ (nth 3 e) (* j (- (nth 3 f) (nth 3 e)))) (+ (nth 4 e) (* j (- (nth 4 f) (nth 4 e))))))
+        (setq g (if e e (car b))))
+    g)
+  (defun S_P (a b / c d e f)
+    (setq c 1e-6
+          d a)
+    (repeat 40
+      (setq e (/ (+ c d) 2.0)
+            f (cadr (last (B_T a e 500))))
+      (if (< f b) (setq c e) (setq d e)))
+    (/ (+ c d) 2.0))
+  (setq id "EllipseEpitrochoid"
+        iq "s_f=s, s_r=-s, θ=π+ψ_f-ψ_r, T=P_f+R_θ(d∠α − P_r)"
+        dcl "ELLIPSEEPITROCHOID"
+        opt '("Circular" "Free" "Similar")
+        kw 0
+        mode 'param
+        dpr "# of divisions per fixed perimeter"
+        dct 2000
+        dpt nil
+        span nil
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 2 "a (fixed semi-major)" 7.0)
+        fb (get_real 2 "b (fixed semi-minor)" 2.0)
+        fc (get_integer 6 "p (rolling/fixed numerator)" 1)
+        fd (get_integer 6 "q (rolling/fixed denominator)" 3)
+        fe (/ fc (gcd fc fd))
+        ff (fix (max 2000 (* 8 (/ divcount (float fe)))))
+        fg (B_T fa fb 500)
+        fh (cadr (last fg)))
+  (cond
+    ((= kw 0)
+     (setq fi (/ (float fc) (float fd))
+           fj (/ (* fh fi) (* 2 pi))
+           fk fj))
+    ((= kw 1)
+     (setq fl (* fh (/ (float fc) (float fd)))
+           fm (/ fl (* 2 pi))
+           fn (/ fl 4.0)
+           fj (get_boundr 6 (strcat "a' (roller semi-major between " (rtos fm 2 4) " and " (rtos fn 2 4) ")") (/ (+ fm fn) 2.0) fm fn T T)
+           fk (S_P fj fl)))
+    ((= kw 2)
+     (setq fi (/ (float fc) (float fd))
+           fj (* fi fa)
+           fk (* fi fb))))
+  (setq fo (get_real 0 "d (pen distance from roller center)" fj)
+        fp (get_real 0 "alpha (pen angle from roller major, deg)" 0.0)
+        fq (* fp (/ pi 180.0))
+        fr (list (* fo (cos fq)) (* fo (sin fq)))
+        fg (B_T fa fb ff)
+        fh (cadr (last fg))
+        fs (B_T fj fk ff)
+        ft (cadr (last fs))
+        span (* fe fh)
+        divcount (* divcount fe)
+        eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", a'=" (rtos fj 2 4) ", b'=" (rtos fk 2 4)
+                           ", p=" (itoa fc) ", q=" (itoa fd) ", d=" (rtos fo 2 4) ", alpha=" (rtos fp 2 4))
+        skm '(T T T)
+        paramstep (/ span (float divcount))
+        xc '(car (P_P (eval a2) fg fs fr))
+        yc '(cadr (P_P (eval a2) fg fs fr))
+        a1 0.0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc)
+        fu fg
+        fv fs)
+  (cc)
+  (princ))
+(C:ELLIPSEEPITROCHOID)</code></pre>
+  </section>
+</main>
 
-fieldset {
- margin:10px; 
- font-family : times;
-}
-
-legend {
-  font-weight:bold; 
-}
-
-</style>
-
-<p><!-- crÃ©ation du contenant de l'image --><canvas width=1000 height=800 >Your
-browser doesn't support canvas!</canvas>
-<div id="controlPanel"><fieldset id="titre" style="margin:0px;font-size : 1.8em; border:0px;width: 280px;"><legend>Roulettes
-elliptiques</legend></fieldset><fieldset id="e1fs"   style="font-size : 1.2em;  width: 200px;" ><legend>Base</legend>
-taille :<br/><input 
-  type="range" id="s1" 
-  min="70" max="300" step="2" value="150"
-  onchange="updateShape0()"/><br/>Excentricit&eacute;
-:<br/><input 
-  type="range" id="s2" 
-  min="0" max="1.0" step="0.01"  value="0.95"
-  onchange="updateShape0()"/><br/></fieldset><fieldset id="e2fs"  style="font-size : 1.2em;  width: 200px;" ><legend>Roulante</legend>
-taille :<br/><input 
-  type="range" id="s3" 
-  min="10" max="300" step="2" value="50"
-  onchange="updateShape1()"/><br/>Excentricit&eacute;
-:<br/><input 
-  type="range" id="s4" 
-  min="0" max="0.95" step="0.01" value="0.89"
-  onchange="updateShape1()"/><br/>Position
-du point tra&ccedil;ant :
-<br><input 
-  type="range" id="s5" 
-  min="0" max="1" step="0.001" value="0.35"
-  onchange="updatePenLocalPos()"/><br/></fieldset><fieldset id="ofs"  style="font-size : 1.2em;  width: 200px;"><legend>Point
-tra&ccedil;ant</legend> Vitesse :
-<br><input 
-  type="range" id="s6" 
-  min="0" max="0.3" step="0.001" value="0.2"
-  /><br/>longueur
-de la trace:
-<br><input 
-  type="range" id="s7" 
-  min="3" max="1000" step="1" value="500" 
-  //  value="750" //tour complet pour les val. initiales ci-dessus
-  /><br/></fieldset><!-- input type="text" name="fps" id="fps" value=""/><br/ --></div>
-<script> 
-var canvasW=1000;  var canvasH=800;
-
-function $(id) { return document.getElementById(id); }
-	
-// ------------ Point2 ------------
-function Point2(x,y) { this.x=x; this.y=y;}
-Point2.prototype.norm2 = function() { return this.x*this.x+this.y*this.y; }	
-Point2.prototype.norm = function() { return Math.sqrt(this.norm2()); }
-Point2.prototype.sub = function(p) { return new Point2(this.x-p.x,this.y-p.y); }
-Point2.prototype.add = function(p) { return new Point2(this.x+p.x,this.y+p.y); }
-Point2.prototype.mult = function(k) { return new Point2(this.x*k,this.y*k); }
-Point2.prototype.normalized = function() { return this.mult(1/this.norm()); }
-Point2.prototype.blend = function(p,t) { return new Point2((1-t)*this.x+t*p.x,(1-t)*this.y+t*p.y); }
-
-// ------------ matrices ------------
-function Matrix(m11,m12,m13,m21,m22,m23) { 
-	this.m11=m11;this.m12=m12;this.m13=m13;
-	this.m21=m21;this.m22=m22;this.m23=m23;
-}
-Matrix.prototype.apply = function(p) { 
-	return new Point2(this.m11*p.x+this.m12*p.y+this.m13, this.m21*p.x+this.m22*p.y+this.m23);
-}
-Matrix.prototype.mult = function(m) { 
-	return new Matrix(
-		this.m11*m.m11+this.m12*m.m21, this.m11*m.m12+this.m12*m.m22, 
-		this.m11*m.m13+this.m12*m.m23+this.m13,
-		this.m21*m.m11+this.m22*m.m21, this.m21*m.m12+this.m22*m.m22, 
-		this.m21*m.m13+this.m22*m.m23+this.m23);
-}
-function translation(x,y) { return new Matrix(1,0,x,0,1,y); }
-function rotation(phi) { var cs = Math.cos(phi), sn = Math.sin(phi); return new Matrix(cs,-sn,0,sn,cs,0); }
-
-// ------------ EllipseCurve ------------
-function EllipseCurve(e) {
-  this.a = 1
-  this.e = e
-  this.rx = 1
-  this.ry = Math.sqrt(1-e*e)*this.a
-}
-EllipseCurve.prototype.pos = function(t) {
-   var phi = 2*Math.PI*t;
-   return new Point2(this.rx*Math.cos(phi), this.ry*Math.sin(phi));
-}
-
-// ------------ Shape ------------
-function Shape(curve, toothCount, tickSgn) {
-  // toothCount must be an even integer
-  toothCount = 2*Math.floor(toothCount*0.5+0.5);
-  this.vertices = []
-  this.name = "Ellipse";
-  this.color = "#CCCCFF";
-  this.toothCount = toothCount;
-  var n = 6 + toothCount*5; //----- pourquoi ces valeurs ??? -----
-  var toothLength = 10;      //   3;      
-  var toothHeight = toothLength*0.40;
-  // shape length
-  this.length = toothCount * toothLength;
-  this.curve = curve;
-  // for each vertex, compute: t,p,v,a
-  //------------ vecteur tangent et son angle polaire ------------
-  for(var i=0;i<n;i++) {
-    var t = i/n;
-    var vertex = {};
-	this.vertices[i] = vertex;
-	vertex.p = curve.pos(t);
-	vertex.t = t;
-	var h = 0.001;
-	var v = curve.pos(t+h).sub(curve.pos(t-h));	
-	vertex.v = v.normalized();
-	vertex.a = Math.atan2(v.y,v.x);	
-  }
-  // for each vertex, compute: ds
-  for(var i=0;i<n;i++) {
-    var i1 = (i+1)%n;
-    var curVertex = this.vertices[i];
-	var nextVertex = this.vertices[i1];
-    curVertex.ds = nextVertex.p.sub(curVertex.p).norm();
-  }
-  // for each vertex, compute: s
-  // compute shape length
-  var s = 0;
-  for(var i=0;i<n;i++) {
-    var vertex = this.vertices[i];
-	vertex.s = s;
-	s += vertex.ds;
-  }
-  
-  // scale the image (we want shape-length == this.length)
-  var factor = this.length/s;
-  // for each vertex: scale p,s,ds
-  for(var i=0;i<n;i++) {
-    var vertex = this.vertices[i];
-    vertex.p = vertex.p.mult(factor);
-	vertex.s = vertex.s*factor;
-	vertex.ds = vertex.ds*factor;
-  }
-  // for each vertex: compute dp, da
-  for(var i=0;i<n;i++) {
-    var i1 = (i+1)%n;
-    var curVertex = this.vertices[i];
-	var nextVertex = this.vertices[i1];
-    curVertex.dp = nextVertex.p.sub(curVertex.p);
-	var da = nextVertex.a-curVertex.a;
-	if(da<-Math.PI) da+=2*Math.PI;
-	else if(da>Math.PI) da-=2*Math.PI;
-	curVertex.da = da;
-  }
-  
-  //-------- compute teeth ----------
-  this.teeth = [];
-  var c = new Cursor(this,0);    
-  for(var i=0;i<toothCount;i++) {
-	var pa = c.pos(t);
-	var angle = c.angle() + Math.PI/2;
-	var w = new Point2(Math.cos(angle), Math.sin(angle));
-	var pb = pa.add(w.mult(toothHeight*tickSgn));
-	this.teeth[i] = pb;
-	tickSgn = -tickSgn;
-	c.advance(toothLength);
-  }
-}
-
-Shape.prototype.draw = function(ctx) {
-  ctx.beginPath();
-  ctx.moveTo(this.teeth[0].x,this.teeth[0].y);
-  for(var i=0;i<this.teeth.length;i++) {
-    var pa = this.teeth[i];
-	ctx.lineTo(pa.x,pa.y);
-  }
-  ctx.closePath();
-  ctx.fillStyle = this.color; //---- pour l'intÃ©rieur ------
-  ctx.strokeStyle="#000000"; //---- pour le bord ------
-  ctx.lineWidth=1.5;
-  ctx.fill();
-  ctx.stroke();
-  //----- Ã©criture du nom au centre de l'ellipse ----------
-  ctx.fillStyle = "#000000";
-  ctx.lineWidth=1;
-  ctx.font = '20px Arial';
-  ctx.textAlign = "center";
-  ctx.fillText(this.name,0,10);
-  /*
-  for(var i=0;i<this.teeth.length;i+=2) {
-    var pa = this.teeth[i].mult(0.8);
-	ctx.strokeText(i,pa.x,pa.y);
- }
- */
-  
-}
-
-//
-// Cursor
-//
-function Cursor(shape, s) {
-  this.shape = shape;
-  this.vertices = shape.vertices;
-  this.length = shape.length;
-  if(s<0) { while(s<0) s+=shape.length; }
-  else if(s>=shape.length) { while(s>=shape.length) s-=shape.length; }
-  this.s = s;
-//----- dichotomie pour trouver le point correspondant Ã  l'abcisse curviligne s ----
-  var k=shape.vertices.length-1;
-  if(s<shape.vertices[k].s)
-  {
-	var ia=0, ib=k;
-	while(ib-ia>1) {
-	  var ic = Math.floor((ia+ib)/2);
-	  if(shape.vertices[ic].s>s) ib=ic; else ia=ic;
-	}
-	k=ia;  
-  }
-  this.k = k;
-}
-
-Cursor.prototype.advance = function(inc) {
-	this.s += inc; 
-	if(inc>0) {
-		if(this.s>=this.length) {
-			while(this.s>=this.length) this.s-=this.length;
-			this.k = 0;
-		}
-		while(this.k<this.vertices.length-1 && 
-		      this.vertices[this.k].s+this.vertices[this.k].ds
-			    <=this.s) this.k++;
-	} else if(inc<0) {
-		if(this.s<0) {
-			while(this.s<0) this.s+=this.length;
-			this.k = this.vertices.length-1;
-		}
-		while(this.k>=1 && this.s<this.vertices[this.k].s) 
-		  this.k--;  
-	}
-}
-
-Cursor.prototype.pos = function() {
-	var vertex = this.vertices[this.k];
-	var t = (this.s-vertex.s)/vertex.ds;
-	return vertex.p.add(vertex.dp.mult(t));
-}
-
-Cursor.prototype.angle = function() {
-	var vertex = this.vertices[this.k];
-	var t = (this.s-vertex.s)/vertex.ds;
-	return vertex.a + vertex.da*t;
-}
-
-
-//
-// Initialize
-//
-var canvas = document.getElementsByTagName('canvas')[0];
-var start = new Date().getTime();
-var time = 0;
-var oldTime = 0;
-var shape0, shape1, cursor0, cursor1;
-var penLocalPos;
-
-//
-// updateShape0
-//
-function updateShape0() {
-  var olds = 0;
-  var q0 = 0;
-  if(cursor0!=undefined) {
-    q0 = cursor0.s/cursor0.shape.length;
-    olds = cursor0.s;
-  }
-  // ------------ appel shape base ------------
-                                         //---  exentricitÃ© et taille de la base 
-  shape0 = new Shape( new EllipseCurve($("s2").value),  $("s1").value,1);
-  shape0.name = "base";
-  shape0.color = "#FFCC55";
-  cursor0 = new Cursor(shape0,q0 * shape0.length);
-  if(cursor1!=undefined) {
-    var ds = cursor0.s - olds;   
-	if(ds>0) 
-	{
-	  while(ds>24)ds-=24;
-	}
-	else
-	{
-	  while(ds<-24)ds+=24;
-	}
-	
-    cursor1 = new Cursor(shape1, cursor1.s - ds);  
-  }
-}
-
-
-//
-// updateShape1
-//
-function updateShape1() {               //---  exentricitÃ© et taille de la roulante 
-  shape1 = new Shape(new EllipseCurve($("s4").value),$("s3").value,-1);
-  shape1.name = "roulante";
-  shape1.color = "#55CCFF";
-  cursor1 = new Cursor(shape1,-cursor0.s);
-  updatePenLocalPos();
-}
-
-//
-// changeTime() [not used]
-//
-
-function changeTime() {
-  var q = $("s5").value;   //--- paramÃ¨tre du point traÃ§ant
-  cursor0 = new Cursor(shape0,shape0.length*q);
-  cursor1 = new Cursor(shape1,-cursor0.s);
-}
-
-//
-// updatePenLocalPos()
-//
-function updatePenLocalPos() {
-  var k = Math.floor(shape1.vertices.length*$("s5").value);
-  penLocalPos = shape1.vertices[k].p;
-}
-
-//
-// draw()
-//
-
-function draw(ctx) {
-  ctx.clearRect(0, 0,canvasW,canvasH);  
-  ctx.save();
-  ctx.translate(canvasW/2,canvasH/2);
-  ctx.lineWidth=3;
-  //--- couleurs pour la base -----
-  ctx.strokeStyle="#0000FF"; 
-  ctx.fillStyle = "#FFFF00";
-  
-  var dt = time-oldTime;
-  oldTime = time;
-  //var fps = document.getElementById('fps');
-  //fps.value = dt;  
-  var ds = dt*$("s6").value;  
-  
-  cursor0.advance(ds);
-  cursor1.advance(-ds);
-  
-  //--- disque du point traÃ§ant -----
-  shape0.draw(ctx);
-  var p0 = cursor0.pos();
-  var p1 = cursor1.pos();
-  var angle = Math.PI+cursor0.angle()-cursor1.angle();
-  ctx.save();
-  ctx.translate(p0.x,p0.y);
-  ctx.rotate(angle);
-  ctx.translate(-p1.x,-p1.y);
-  shape1.draw(ctx);
- //--- couleurs pour le point traÃ§ant -----
-  ctx.fillStyle = "#FF55FF";
-  ctx.strokeStyle = "#000000";
-  ctx.beginPath();
-  ctx.arc(penLocalPos.x,penLocalPos.y,4,0,Math.PI*2);
-  ctx.closePath();
-  ctx.fill();
-  ctx.beginPath();
-  ctx.arc(penLocalPos.x,penLocalPos.y,5,0,Math.PI*2);
-  ctx.closePath();
-  ctx.stroke();
-  
-  ctx.restore();
-
-  
-  var p = cursor0.pos();
-  var angle = cursor0.angle();
-
-  //----- les triangles des points de contact ----------
-  ctx.save();
-  ctx.translate(p.x,p.y);
-  ctx.rotate(angle);
-  ctx.beginPath();
-  ctx.moveTo(0,5);    //--- tracÃ© des triangles en absolu ----
-  ctx.lineTo(5,10);   //--- comment les passe-t-on Ã  la position de tracÃ©
-  ctx.lineTo(-5,10);
-  ctx.lineTo(0,5);
-  ctx.moveTo(0,-5);
-  ctx.lineTo(5,-10);
-  ctx.lineTo(-5,-10);
-  ctx.lineTo(0,-5);
-  ctx.lineWidth=1;
-  ctx.strokeStyle = "#000000";
-  ctx.fillStyle = "#FF0000";
-  ctx.fill();
-  ctx.stroke();
-  ctx.restore();
-  //--- la trace du point traÃ§ant ---------------------  
-  var c0 = new Cursor(shape0,cursor0.s);
-  var c1 = new Cursor(shape1,cursor1.s);
-  ctx.beginPath();
-  for(var i=0;i<$("s7").value;i++) {
-    var p0 = c0.pos();
-    var p1 = c1.pos();
-    var angle = Math.PI+c0.angle()-c1.angle();
-    var penPos = translation(p0.x,p0.y).mult(rotation(angle).mult(translation(-p1.x,-p1.y))).apply(penLocalPos);
-    if(i==0) ctx.moveTo(penPos.x,penPos.y);
-	else ctx.lineTo(penPos.x,penPos.y);
-	var ds = 2;
-	c0.advance(-ds);
-	c1.advance(ds);
-  }
-  ctx.lineWidth = 3;
-  ctx.strokeStyle = "#990099";
-  ctx.stroke();
-  
-  ctx.restore();
-}
-
-//
-// Start
-//
-if (canvas.getContext!=undefined && canvas.getContext('2d')) {
-  ctx = canvas.getContext('2d');
-  updateShape0();
-  updateShape1();
-  draw(ctx);
-  
-  var timer = setInterval(function() {
-    time = new Date().getTime() - start;
-	draw(ctx);
-  }, 30);
-}	
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
 </script>
-
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
 </body>
 </html>
