@@ -1584,13 +1584,13 @@ images: {
     filename: "EllipseEpitrochoid.html",
     aliases: [],
     done: true,
-    imgCount: 3,
+    imgCount: 23,
     equation: "s_f = s,\\quad s_r = -s,\\quad \\theta = \\pi + \\psi_f - \\psi_r,\\quad T = P_f + R_\\theta(d\\angle\\alpha - P_r)",
     eqFind: ["theta", "pi", "alpha", "s"],
 images: {
-      canonical: "Images/EllipseEpitrochoid/EllipseEpitrochoid01-360.avif",
-      variant1: "Images/EllipseEpitrochoid/EllipseEpitrochoid02-360.avif",
-      variant2: "Images/EllipseEpitrochoid/EllipseEpitrochoid03-360.avif"
+      canonical: "Images/EllipseEpitrochoid/EllipseEpitrochoid08-360.avif",
+      variant1: "Images/EllipseEpitrochoid/EllipseEpitrochoid12-360.avif",
+      variant2: "Images/EllipseEpitrochoid/EllipseEpitrochoid19-360.avif"
     }
   },
   {
