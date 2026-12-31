@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MultiBifolium - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>MultiBifolium</h1>
+      <p class="short-description">Brocard images of bifolium-like curves about a chosen pole.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium01-360.avif"
+           alt="Bifolium-like parent curves">
+      <figcaption>
+        Bifolium-like parent curves: 
+        <span class="figcap-value" style="color:#000000">Bifoliate</span>,
+        <span class="figcap-value" style="color:#FF0000">Bowditch</span>,
+        <span class="figcap-value" style="color:#0000FF">ChronoMath</span>,
+        <span class="figcap-value" style="color:#009600">Half Quadrifolium</span>,
+        <span class="figcap-value" style="color:#9600FF">Kepler</span>,
+        <span class="figcap-value" style="color:#0096FF">Regular</span>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium02-360.avif"
+           alt="Multibifolium p=3,q=1,x₀=0 (-2 for Bowditch),y₀=0">
+      <figcaption>
+        Multibifolium p=3,q=1,x₀=0 (-2 for Bowditch),y₀=0:
+        <span class="figcap-value" style="color:#000000">Bifoliate</span>,
+        <span class="figcap-value" style="color:#FF0000">Bowditch</span>,
+        <span class="figcap-value" style="color:#0000FF">ChronoMath</span>,
+        <span class="figcap-value" style="color:#009600">Half Quadrifolium</span>,
+        <span class="figcap-value" style="color:#9600FF">Kepler</span>,
+        <span class="figcap-value" style="color:#0096FF">Regular</span>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium03-360.avif"
+           alt="Regular Multibifolium p=6,q=1,x₀=0,y₀=0">
+      <figcaption>Regular Multibifolium p=6,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium04-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0,y₀=0.125">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0,y₀=0.125</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium05-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0,y₀=0.1875">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0,y₀=0.1875</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium06-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0,y₀=0.0625">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0,y₀=0.0625</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium07-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0,y₀=-0.0625">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0,y₀=-0.0625</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium08-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0.25,y₀=0.25">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0.25,y₀=0.25</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium09-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0.3247,y₀=0.1912">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0.3247,y₀=0.1912</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium10-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0.1571,y₀=0.1111">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0.1571,y₀=0.1111</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium11-360.avif"
+           alt="Regular Multibifolium p=1,q=1,x₀=0.1051,y₀=0.1847">
+      <figcaption>Regular Multibifolium p=1,q=1,x₀=0.1051,y₀=0.1847</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium12-360.avif"
+           alt="Regular Multibifolium p=3,q=1,x₀=0.2034,y₀=0.0457">
+      <figcaption>Regular Multibifolium p=3,q=1,x₀=0.2034,y₀=0.0457</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium13-360.avif"
+           alt="Regular Multibifolium p=8,q=9,x₀=0,y₀=0.1875">
+      <figcaption>Regular Multibifolium p=8,q=9,x₀=0,y₀=0.1875</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium14-360.avif"
+           alt="Regular Multibifolium p=3,q=4,x₀=0,y₀=0.1875">
+      <figcaption>Regular Multibifolium p=3,q=4,x₀=0,y₀=0.1875</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium15-360.avif"
+           alt="Regular Multibifolium p=5,q=4,x₀=0,y₀=0.0625">
+      <figcaption>Regular Multibifolium p=5,q=4,x₀=0,y₀=0.0625</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium16-360.avif"
+           alt="Regular Multibifolium p=2,q=7,x₀=0.25,y₀=0.25">
+      <figcaption>Regular Multibifolium p=2,q=7,x₀=0.25,y₀=0.25</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium17-360.avif"
+           alt="Regular Multibifolium p=5,q=3,x₀=0.2034,y₀=0.0457">
+      <figcaption>Regular Multibifolium p=5,q=3,x₀=0.2034,y₀=0.0457</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium18-360.avif"
+           alt="Regular Multibifolium p=7,q=2,x₀=0.25,y₀=0.25">
+      <figcaption>Regular Multibifolium p=7,q=2,x₀=0.25,y₀=0.25</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium19-360.avif"
+           alt="Regular Multibifolium p=5,q=7,x₀=0,y₀=0.1875">
+      <figcaption>Regular Multibifolium p=5,q=7,x₀=0,y₀=0.1875</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium20-360.avif"
+           alt="Regular Multibifolium p=12,q=7,x₀=0,y₀=0.1875">
+      <figcaption>Regular Multibifolium p=12,q=7,x₀=0,y₀=0.1875</figcaption>
+    </figure>
+      <figure>
+      <img src="Images/MultiBifolium/MultiBifolium21-360.avif"
+           alt="Regular Multibifolium p=12,q=11,x₀=0,y₀=0.0625">
+      <figcaption>Regular Multibifolium p=12,q=11,x₀=0,y₀=0.0625</figcaption>
+    </figure>
+      <figure>
+      <img src="Images/MultiBifolium/MultiBifolium22-360.avif"
+           alt="Regular Multibifolium p=17,q=7,x₀=0,y₀=0.1">
+      <figcaption>Regular Multibifolium p=17,q=7,x₀=0,y₀=0.1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium23-360.avif"
+           alt="Regular Multibifolium p=17,q=8,x₀=0.1,y₀=0.1">
+      <figcaption>Regular Multibifolium p=17,q=8,x₀=0.1,y₀=0.1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium24-360.avif"
+           alt="Regular Multibifolium p=5,q=-2,x₀=0.1,y₀=0.1">
+      <figcaption>Regular Multibifolium p=5,q=-2,x₀=0.1,y₀=0.1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium25-360.avif"
+           alt="Regular Multibifolium p=18,q=-5,x₀=0,y₀=0.0625">
+      <figcaption>Regular Multibifolium p=18,q=-5,x₀=0,y₀=0.0625</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium26-360.avif"
+           alt="Regular Multibifolium p=17,q=8,x₀=0.15,y₀=0.1">
+      <figcaption>Regular Multibifolium p=17,q=8,x₀=0.15,y₀=0.1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium27-360.avif"
+           alt="Regular Multibifolium p=3,q=2,x₀=0,y₀=0.1875">
+      <figcaption>Regular Multibifolium p=3,q=2,x₀=0,y₀=0.1875</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBifolium/MultiBifolium28-360.avif"
+           alt="Regular Multibifolium p=4,q=3,x₀=0.125,y₀=0.25">
+      <figcaption>Regular Multibifolium p=4,q=3,x₀=0.125,y₀=0.25</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 320px;">
+    <div class="equation-line">
+      <div class="equation-label">Bifoliate polar equation:</div>
+      \[ r=\dfrac{8\cos\theta\sin^2\theta}{3+\cos 4\theta} \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Bowditch parametric equations:</div>
+      \[ x=2\sin t,\quad y=\cos t-2\sin(t/2+\pi/4) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">ChronoMath polar equation:</div>
+      \[ r=\cos\theta(1-\cos 4\theta) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Half Quadrifolium polar equation:</div>
+      \[ r=\sin 2\theta \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Kepler bifolium polar equation:</div>
+      \[ r=\sin^2\theta\cos\theta \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Regular bifolium polar equation:</div>
+      \[ r=\sin\theta\cos^2\theta \]
+    </div>
+
+    <div class="equation-line">
+      <div class="equation-label">Bifoliate implicit equation:</div>
+    \[ \Bigl( \bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2 +\bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2 \Bigr)^2 \\ \Bigl( 3+\cos\Bigl(4\operatorname{atan2}\bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0)), x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)\Bigr)\Bigr)\\ =8\bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)
+  \bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2 \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">ChronoMath implicit equation:</div>
+    \[ \Bigl( \bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  +\bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  \Bigr)^3 \\ =8\bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^3
+  \bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2\]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Half Quadrifolium implicit equation:</div>
+    \[ \Bigl( \bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  +\bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  \Bigr)^3 \\ =4\bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  \bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2 \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Kepler bifolium implicit equation:</div>
+    \[ \Bigl( \bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  +\bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  \Bigr)^2 \\ =\bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)
+  \bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2 \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Regular bifolium implicit equation:</div>
+    \[ \Bigl( \bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  +\bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  \Bigr)^2 \\ =\bigl(x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(n\operatorname{atan2}(y-y_0,x-x_0))\bigr)^2
+  \bigl(y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(n\operatorname{atan2}(y-y_0,x-x_0))\bigr) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">Bowditch implicit equation:</div>
+    \[ x_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\cos\bigl(n\operatorname{atan2}(y-y_0,x-x_0)\bigr) =2\sin t, y_0+\sqrt{(x-x_0)^2+(y-y_0)^2}\sin\bigl(n\operatorname{atan2}(y-y_0,x-x_0)\bigr) \\ =\cos t-2\sin(t/2+\pi/4) \]
+    </div>
+
+    
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The six parent curves are two-lobed figures drawn from the <a href="Bifolium.html">bifolium</a>, <a href="Bifoliate.html">bifoliate</a>, <a href="Bean.html">bean</a>, and <a href="Folium.html">folium</a>  families, plus one parametric form taken from the <a href="Bowditch.html">Bowditch</a> (Lissajous-like) collection. Each is subjected to the Brocard (fan) transformation<sup>1</sup> about a chosen pole \((x_0,y_0)\). The transformation replaces a point at polar angle \(\alpha\) and distance \(\rho\) from the pole by a point at the same distance but at angle \(\alpha/n\) where \(n=p/q\). The resulting image is then optionally arrayed about the pole.</p>
+    <p>No engineering or natural-science applications particular to these Brocard images have been located. The parent curves themselves appear in classical geometry (folia, roses, beans) and in a few kinematic or decorative contexts; those uses attach to the parents rather than to their Brocard transforms.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml</a> (Brocard/fan transformation)</li>
+    </ol>
+  </section>
+
+  <section class="code-ribbon">
+    <h2>AutoLISP Code</h2>
+<pre><code>(defun C:MULTIBIFOLIUM (/ id iq dcl opt kw mode dpr dct dpt span basept xaxisangle cd sa sb sm om os divcount cosangle sinangle plineents segcount
+                          baseinfo divpt xstep paramstep restartflag xc yc skm a1 a2 x1 y1 x2 y2 eq_display fa fb fc fd fe ff fg fh fi fj fk)
+  (defun M_X (a b c d e / f g h i j k l m n o)
+    (setq f (eval a2))
+    (cond
+      ((eq d 0) (setq g (sin f) h (cos f) i (/ (* 8.0 h g g) (+ 3.0 (cos (* 4.0 f)))) j (* i h) k (* i g)))
+      ((eq d 1) (setq j (* 2.0 (sin f)) k (- (sin (+ f (/ pi 2.0))) (* 2.0 (sin (+ (/ f 2.0) (/ pi 4.0)))))))
+      ((eq d 2) (setq g (sin f) h (cos f) i (* h (- 1.0 (cos (* 4.0 f)))) j (* i h) k (* i g)))
+      ((eq d 3) (setq g (sin f) h (cos f) i (sin (* 2.0 f)) j (* i h) k (* i g)))
+      ((eq d 4) (setq g (sin f) h (cos f) i (* g g h) j (* i h) k (* i g)))
+      ((eq d 5) (setq g (sin f) h (cos f) i (* g h h) j (* i h) k (* i g))))
+    (setq l (- j b)
+          m (- k c)
+          n (atan m l))
+    (if (null fi)
+      (setq fi n)
+      (progn
+        (setq o (- n fi))
+        (while (> o pi) (setq n (- n (* 2.0 pi)) o (- n fi)))
+        (while (< o (- pi)) (setq n (+ n (* 2.0 pi)) o (- n fi)))
+        (setq fi n)))
+    (if e (+ b (* (max 1e-9 (sqrt (+ (* l l) (* m m)))) (cos (/ fi a)))) (+ c (* (max 1e-9 (sqrt (+ (* l l) (* m m)))) (sin (/ fi a))))))
+  (setq id "MultiBifolium"
+        iq "Brocard images of bifolium-like curves"
+        dcl "MULTIBIFOLIUM"
+        opt '("Bifoliate" "Bowditch" "ChronoMath" "Half Quadrifolium" "Kepler" "Regular")
+        kw 5
+        mode 'polar
+        dpr "# of divisions per fundamental piece"
+        dct 720
+        dpt nil
+        span 720
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_integer 2 "p (n=p/q)" 3)
+        fb (get_integer 2 "q (n=p/q)" 1)
+        fc (GCD fa fb)
+        fd (/ fa fc)
+        fe (/ fb fc)
+        ff (/ (float fa) fb)
+        fg (get_real 0 "x0 (pole x)" 0.0)
+        fh (get_real 0 "y0 (pole y)" 0.0)
+        fi nil
+        eq_display (strcat "\np=" (itoa fd) ", q=" (itoa fe) ", x0=" (rtos fg 2 4) ", y0=" (rtos fh 2 4)))
+  (cond
+    ((eq kw 0)
+     (princ "Bifoliate equation: r=8cosθsin²θ/(3+cos(4θ))")
+     (setq paramstep (* paramstep 0.25)
+           xc (list 'M_X ff fg fh 0 T)
+           yc (list 'M_X ff fg fh 0 nil)))
+    ((eq kw 1)
+     (princ "Bowditch equation: x=2sin(t), y=cos(t)-2sin(t/2+π/4)")
+     (setq xc (list 'M_X ff fg fh 1 T)
+           yc (list 'M_X ff fg fh 1 nil)))
+    ((eq kw 2)
+     (princ "ChronoMath equation: r=cosθ(1-cos(4θ))")
+     (setq paramstep (* paramstep 0.25)
+           xc (list 'M_X ff fg fh 2 T)
+           yc (list 'M_X ff fg fh 2 nil)))
+    ((eq kw 3)
+     (princ "Half Quadrifolium equation: r=sin(2θ)")
+     (setq paramstep (* paramstep 0.25)
+           xc (list 'M_X ff fg fh 3 T)
+           yc (list 'M_X ff fg fh 3 nil)))
+    ((eq kw 4)
+     (princ "Kepler equation: r=sin²θ·cosθ")
+     (setq paramstep (* paramstep 0.25)
+           xc (list 'M_X ff fg fh 4 T)
+           yc (list 'M_X ff fg fh 4 nil)))
+    ((eq kw 5)
+     (princ "Regular equation: r=sinθ·cos²θ")
+     (setq paramstep (* paramstep 0.25)
+           xc (list 'M_X ff fg fh 5 T)
+           yc (list 'M_X ff fg fh 5 nil))))
+  (setq skm '(T T T)
+        a1 0.0
+        a2 a1
+        x1 (eval xc)
+        y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc)
+        y2 '(eval yc))
+  (cc)
+  (setq fj (get_integer 0 "N (number of copies" fd)
+        fk (entlast)
+        cd (getvar "cmdecho"))
+  (setvar "cmdecho" 0)
+  (if fk (command "_.array" fk "" "_polar" (list fg fh) fj 360.0 ""))
+  (setvar "cmdecho" cd)
+  (princ))
+(C:MULTIBIFOLIUM)</code></pre>
+  </section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

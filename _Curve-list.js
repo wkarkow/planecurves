@@ -3093,6 +3093,96 @@ images: {
     }
   },
   {
+    id: "multibifolium",
+    title: "Multibifolium",
+    filename: "MultiBifolium.html",
+    aliases: [],
+    done: true,
+    imgCount: 28,
+    equation: "\\Bigl(\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2 +\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2 \\Bigr)^2 \\\\ \\Bigl( 3+\\cos\\Bigl(4\\operatorname{atan2}\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0)), x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)\\Bigr)\\Bigr)\\\\=8\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr) \\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2, \\\\ \\Bigl(\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2+\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2\\Bigr)^3 \\\\=8\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^3\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2, \\\\ \\Bigl(\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2+\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2\\Bigr)^3 \\\\=4\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2, \\\\ \\Bigl(\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2+\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2\\Bigr)^2 \\\\=\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2, \\\\ \\Bigl(\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2 +\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2\\Bigr)^2 \\\\ =\\bigl(x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr)^2\\bigl(y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(n\\operatorname{atan2}(y-y_0,x-x_0))\\bigr), \\\\ x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos\\bigl(n\\operatorname{atan2}(y-y_0,x-x_0)\\bigr) =2\\sin t, y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin\\bigl(n\\operatorname{atan2}(y-y_0,x-x_0)\\bigr)=\\cos t-2\\sin(t/2+\\pi/4)",
+    eqFind: ["sqrt", "x^2", "y^2", "cos^2", "cos^3", "sin^2", "sin^3", "atan2"],
+images: {
+      canonical: "Images/MultiBifolium/MultiBifolium04-360.avif",
+      variant1: "Images/MultiBifolium/MultiBifolium19-360.avif",
+      variant2: "Images/MultiBifolium/MultiBifolium25-360.avif"
+    }
+  },
+  {
+    id: "multibowditchheart",
+    title: "MultiBowditch Heart",
+    filename: "MultiBowditchHeart.html",
+    aliases: [],
+    done: true,
+    imgCount: 15,
+    equation: "x = x_0 + \\sqrt{\\bigl(\\sin t - x_0\\bigr)^2 + \\bigl(\\sin(t+\\pi/2) - 0.5\\sin(1.5t+\\pi/4) - y_0\\bigr)^2} \\cos\\Biggl(\\dfrac{\\operatorname{atan2}\\bigl(\\sin(t+\\pi/2)-0.5\\sin(1.5t+\\pi/4)-y_0,\\ \\sin t - x_0\\bigr)}{\\dfrac{p}{q}}\\Biggr), \\\\ y = y_0 + \\sqrt{\\bigl(\\sin t - x_0\\bigr)^2 + \\bigl(\\sin(t+\\pi/2) - 0.5\\sin(1.5t+\\pi/4) - y_0\\bigr)^2} \\sin\\Biggl(\\dfrac{\\operatorname{atan2}\\bigl(\\sin(t+\\pi/2)-0.5\\sin(1.5t+\\pi/4)-y_0,\\ \\sin t - x_0\\bigr)}{\\dfrac{p}{q}}\\Biggr)",
+    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+images: {
+      canonical: "Images/MultiBowditchHeart/MultiBowditchHeart04-360.avif",
+      variant1: "Images/MultiBowditchHeart/MultiBowditchHeart10-360.avif",
+      variant2: "Images/MultiBowditchHeart/MultiBowditchHeart16-360.avif"
+    }
+  },
+  {
+    id: "multicardioid",
+    title: "Multicardioid",
+    filename: "MultiCardioid.html",
+    aliases: ["Brocard Trefoil Curve"],
+    done: true,
+    imgCount: 92,
+    equation: "\\bigl((\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0)^2+(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0)^2-(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0)\\bigr)^2 =(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0)^2+(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0)^2",
+    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+images: {
+      canonical: "Images/MultiCardioid/MultiCardioid01-360.avif",
+      variant1: "Images/MultiCardioid/MultiCardioid32-360.avif",
+      variant2: "Images/MultiCardioid/MultiCardioid64-360.avif"
+    }
+  },
+  {
+    id: "multidqlogo",
+    title: "MultiDQ-Logo",
+    filename: "MultiDQLogo.html",
+    aliases: ["Brocard Trefoil Curve"],
+    done: true,
+    imgCount: 18,
+    equation: "4\\bigl(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0\\bigr)^2 =\\bigl(1-\\bigl(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0\\bigr)^2\\bigr)^3",
+    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+images: {
+      canonical: "Images/MultiDQLogo/MultiDQLogo02-360.avif",
+      variant1: "Images/MultiDQLogo/MultiDQLogo07-360.avif",
+      variant2: "Images/MultiDQLogo/MultiDQLogo08-360.avif"
+    }
+  },
+  {
+    id: "multiellipse",
+    title: "Multiellipse",
+    filename: "MultiEllipse.html",
+    aliases: [],
+    done: true,
+    imgCount: 17,
+    equation: "b^2\\bigl(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0\\bigr)^2 + a^2\\bigl(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0\\bigr)^2 = a^2 b^2",
+    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+images: {
+      canonical: "Images/MultiEllipse/MultiEllipse01-360.avif",
+      variant1: "Images/MultiEllipse/MultiEllipse11-360.avif",
+      variant2: "Images/MultiEllipse/MultiEllipse17-360.avif"
+    }
+  },
+  {
+    id: "multifish",
+    title: "MultiFish",
+    filename: "MultiFish.html",
+    aliases: [],
+    done: true,
+    imgCount: 20,
+    equation: "x_0+\\rho\\cos\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\cos t+2\\sqrt{2}\\cos(\\dfrac{t}{2}),\\quad y_0+\\rho\\sin\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\sin t",
+    eqFind: ["rho", "cos", "sqrt", "theta", "sin", "p", "q"],
+images: {
+      canonical: "Images/MultiFish/MultiFish10-360.avif",
+      variant1: "Images/MultiFish/MultiFish14-360.avif",
+      variant2: "Images/MultiFish/MultiFish17-360.avif"
+    }
+  },
+  {
     id: "nephroid",
     title: "Nephroid",
     filename: "Nephroid.html",

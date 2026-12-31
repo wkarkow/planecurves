@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MultiEllipse - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>MultiEllipse</h1>
+      <p class="short-description">The image of the ellipse under the Brocard transformation about a chosen pole.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse01-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse02-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0.5,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse03-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=1,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse04-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=1.5,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse05-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=2,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse06-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=2.5,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=2.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse07-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=3,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse08-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0.25">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0.25</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse09-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0.5">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse10-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0.75">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=0.75</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse11-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=1">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse12-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=1.5">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=1.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse13-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=2">
+      <figcaption>MultiEllipse, a=2,b=1,p=3,q=1,x₀=0,y₀=2</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse14-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=8,q=9,x₀=0,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=8,q=9,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse15-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=8,q=9,x₀=1,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=8,q=9,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse16-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=8,q=9,x₀=2,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=8,q=9,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiEllipse/MultiEllipse17-360.avif"
+           alt="MultiEllipse, a=2,b=1,p=8,q=9,x₀=3.398327849165385,y₀=0">
+      <figcaption>MultiEllipse, a=2,b=1,p=8,q=9,x₀=3.398327849165385,y₀=0</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 220px;">
+    <div class="equation-line">
+      <div class="equation-label">MultiEllipse equation:</div>
+      \[ b^2\bigl(\rho\cos(\dfrac{p}{q}\theta)-x_0\bigr)^2 + a^2\bigl(\rho\sin(\dfrac{p}{q}\theta)-y_0\bigr)^2 = a^2 b^2 \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The Brocard transformation<sup>1</sup> (also called the fan transformation) replaces \(x\) and \(y\) in a Cartesian equation by \(\rho\cos(n\theta)-x_0\) and \(\rho\sin(n\theta)-y_0\), where \((x_0,y_0)\) is a chosen pole and \(n=p/q\) is a positive rational number written in lowest terms. The polar angles measured from the pole are thereby divided by \(n\), and the resulting figure is completed by a polar array of \(p\) copies about the same pole. Henri Brocard (1845–1922), a French artillery officer, introduced the construction in 1894 while studying a particular case that Gaston de Longchamps later named the Brocard trefoil; the same angular substitution applied to a cardioid yields the multicardioid family.<sup>1,2</sup></p>
+    <p>When the identical substitution is performed on the ellipse \(x^2/a^2+y^2/b^2=1\), the image is the multiellipse whose equation appears above. If the pole coincides with a focus of the ellipse, the curve is a polygasteroid—the name given by Gino Loria in 1930 to the Brocard transforms of conics taken with respect to one of their poles.<sup>3</sup> Polygasteroids also arise as the inverses of conchoids of roses and as the axial projections of certain cylindrical sine waves or conical developments; special cases include the Booth oval (\(n=2\)) and various projections of torus knots.<sup>3,4</sup></p>
+    <p>No engineering or natural-science applications of the multiellipse (arbitrary pole) have been located. The parent ellipse appears throughout mechanics, optics, and structural design, but those uses attach to the original curve rather than to its Brocard images. The focus-pole special case inherits the geometric constructions already noted for the polygasteroid (mating profiles of ellipses, cone developments, torus projections), again without independent applied uses.<sup>3,4</sup></p>
+    <p>For the particular parameters \(a=2\), \(b=1\), \(p=8\), \(q=9\), \(y_0=0\) that produce Image 17, the eight ovals touch when the pole lies on the major axis at a distance \(x_0\approx 3.3983\). With the pole outside the ellipse the continuous polar angle subtended by the ellipse is a finite sector of angular width \(\sigma\). After division by \(n=8/9\) each image oval occupies a sector of width \(\sigma\cdot 9/8\). Setting that width equal to the array spacing \(360^\circ/8=45^\circ\) forces neighboring ovals to meet exactly along their common extreme rays. The rays that realize the extreme angles are the tangent lines drawn from the pole to the ellipse; their points of tangency satisfy \(\cos t=a/x_0\). The half-angle \(\alpha=\sigma/2\) between those tangents is then
+    \[
+    \alpha=\arctan\Biggl(\frac{b/x_0}{\sqrt{1-(a/x_0)^2}}\Biggr).
+    \]
+    Requiring \(\alpha=\pi/9\) and solving for \(x_0\) yields the numerical value cited above. At every larger \(x_0\) the ovals separate; at every smaller \(x_0\) they overlap.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml</a> (definition of the Brocard/fan transformation; examples including conics to polygasteroids)</li>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/multicardioide/multicardioide.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/multicardioide/multicardioide.shtml</a> (multicardioid as the analogous Brocard image of the cardioid; 1894 origin)</li>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/polygasteroid/polygasteroid.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/polygasteroid/polygasteroid.shtml</a> (polygasteroids as Brocard transforms of conics about a pole; Loria 1930; mating profiles and projections)</li>
+      <li><a href="https://mathworld.wolfram.com/Polygasteroid.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/Polygasteroid.html</a> (polar equation; Brocard angle rescaling of the focus-polar form of a conic; geometric constructions)</li>
+    </ol>
+  </section>
+
+  <section class="code-ribbon">
+    <h2>AutoLISP Code</h2>
+<pre><code>(defun C:MULTIELLIPSE (/ id iq dcl opt kw mode dpr dct dpt span basept xaxisangle cd sa sb sm om os divcount cosangle sinangle plineents segcount
+                         baseinfo divpt xstep paramstep restartflag xc yc skm a1 a2 x1 y1 x2 y2 eq_display fa fb fc fd fe ff fg fh fi fj fk fl fm)
+  (defun M_X (a b c d e f / g h i j k l)
+    (setq g (eval a2)
+          h (- (* b (cos g)) d)
+          i (- (* c (sin g)) e)
+          l (sqrt (+ (* h h) (* i i)))
+          j (if (< l 1e-9) 0.0 (atan i h)))
+    (if (null fi)
+      (setq fi j)
+      (progn
+        (setq k (- j fi))
+        (while (> k pi) (setq j (- j (* 2.0 pi)) k (- j fi)))
+        (while (< k (- pi)) (setq j (+ j (* 2.0 pi)) k (- j fi)))
+        (setq fi j)))
+    (if f (+ d (* (max 1e-9 l) (cos (/ fi a)))) (+ e (* (max 1e-9 l) (sin (/ fi a))))))
+  (setq id "MultiEllipse"
+        iq "b²(ρ cos(nθ)-x₀)² + a²(ρ sin(nθ)-y₀)² = a² b²"
+        dcl nil opt nil kw 0 mode 'polar
+        dpr "# of divisions per fundamental piece"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_real 0 "a (semi-major)" 2.0)
+        fb (get_real 0 "b (semi-minor)" 1.0)
+        fc (get_integer 2 "p (n=p/q)" 3)
+        fd (get_integer 2 "q (n=p/q)" 1)
+        fe (GCD fc fd)
+        ff (/ fc fe)
+        fg (/ fd fe)
+        fh (/ (float fc) fd)
+        fk (get_real 0 "x₀ (pole x)" 0.0)
+        fl (get_real 0 "y₀ (pole y)" 0.0)
+        eq_display (strcat "\na=" (rtos fa 2 4) ", b=" (rtos fb 2 4) ", p=" (itoa ff) ", q=" (itoa fg) ", x₀=" (rtos fk 2 4) ", y₀=" (rtos fl 2 4))
+        fi nil
+        xc (list 'M_X fh fa fb fk fl T)
+        yc (list 'M_X fh fa fb fk fl nil)
+        skm '(T T T)
+        a1 0.0 a2 a1
+        x1 (eval xc) y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc) y2 '(eval yc))
+  (cc)
+  (setq fm (get_integer 0 "N (number of copies" ff)
+        fj (entlast)
+        cd (getvar "cmdecho"))
+  (if fj (command "_.array" fj "" "_polar" (list fk fl) fm 360.0 ""))
+  (setvar "cmdecho" cd)
+  (princ))
+(C:MULTIELLIPSE)</code></pre>
+  </section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MultiBowditchHeart - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>MultiBowditchHeart</h1>
+      <p class="short-description">Brocard images of the parametric Bowditch/Lissajous-type heart curve \(x=\sin t\), \(y=\sin(t+\pi/2)-0.5\sin(1.5t+\pi/4)\).</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart01-360.avif"
+           alt="MultiBowditchHeart parent, x=sin(t), y=sin(t+π/2)-0.5sin(1.5t+π/4)">
+      <figcaption>
+        <span class="figcap-value" style="color:#FF0000">MultiBowditchHeart parent, x=sin(t), y=sin(t+π/2)-0.5sin(1.5t+π/4)</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart02-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=0,y₀=0">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart03-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=-0.9142,y₀=0">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=-0.9142,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart04-360.avif"
+           alt="MultiBowditchHeart, p=6,q=5,x₀=-0.9142,y₀=0">
+      <figcaption>MultiBowditchHeart, p=5,q=5,x₀=-0.9142,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart05-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=-1,y₀=0.5">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=-1,y₀=0.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart06-360.avif"
+           alt="MultiBowditchHeart, p=6,q=5,x₀=-1,y₀=0.5">
+      <figcaption>MultiBowditchHeart, p=6,q=5,x₀=-1,y₀=0.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart07-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=-0.5,y₀=0.8660">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=-0.5,y₀=0.8660</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart08-360.avif"
+           alt="MultiBowditchHeart, p=6,q=5,x₀=-0.5,y₀=0.8660">
+      <figcaption>MultiBowditchHeart, p=6,q=5,x₀=-0.5,y₀=0.8660</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart09-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=0.2724,y₀=1.4281">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=0.2724,y₀=1.4281</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart10-360.avif"
+           alt="MultiBowditchHeart, p=6,q=5,x₀=0.2724,y₀=1.4281">
+      <figcaption>MultiBowditchHeart, p=6,q=5,x₀=0.2724,y₀=1.4281</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart11-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=1,y₀=0">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart12-360.avif"
+           alt="MultiBowditchHeart, p=6,q=5,x₀=1,y₀=0">
+      <figcaption>MultiBowditchHeart, p=6,q=5,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart13-360.avif"
+           alt="MultiBowditchHeart, p=6,q=1,x₀=0,y₀=0.6464">
+      <figcaption>MultiBowditchHeart, p=6,q=1,x₀=0,y₀=0.6464</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart14-360.avif"
+           alt="MultiBowditchHeart, p=6,q=5,x₀=0,y₀=0.6464">
+      <figcaption>MultiBowditchHeart, p=6,q=5,x₀=0,y₀=0.6464</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart15-360.avif"
+           alt="MultiBowditchHeart, p=21,q=130,x₀=0.2724,y₀=1.4281">
+      <figcaption>MultiBowditchHeart, p=21,q=130,x₀=0.2724,y₀=1.4281</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiBowditchHeart/MultiBowditchHeart16-360.avif"
+           alt="MultiBowditchHeart, p=21,q=130,x₀=1,y₀=0">
+      <figcaption>MultiBowditchHeart, p=21,q=130,x₀=1,y₀=0</figcaption>
+    </figure>
+  </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 280px;">
+    <div class="equation-line">
+      <div class="equation-label">Bowditch Heart equations:</div>
+      \[ x=\sin t,\qquad y=\sin(t+\pi/2)-0.5\sin(1.5t+\pi/4) \]
+    </div>
+    <div class="equation-line">
+      <div class="equation-label">MultiBowditchHeart equations:</div>
+      \[ x = x_0 + \sqrt{\bigl(\sin t - x_0\bigr)^2 + \bigl(\sin(t+\pi/2) - 0.5\sin(1.5t+\pi/4) - y_0\bigr)^2} \cos\Biggl(\dfrac{\operatorname{atan2}\bigl(\sin(t+\pi/2)-0.5\sin(1.5t+\pi/4)-y_0,\ \sin t - x_0\bigr)}{\dfrac{p}{q}}\Biggr), \\
+      y = y_0 + \sqrt{\bigl(\sin t - x_0\bigr)^2 + \bigl(\sin(t+\pi/2) - 0.5\sin(1.5t+\pi/4) - y_0\bigr)^2} \sin\Biggl(\dfrac{\operatorname{atan2}\bigl(\sin(t+\pi/2)-0.5\sin(1.5t+\pi/4)-y_0,\ \sin t - x_0\bigr)}{\dfrac{p}{q}}\Biggr) \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The Brocard transformation<sup>1</sup> (also called the fan transformation) acts on a plane curve relative to a chosen pole \((x_0,y_0)\) by preserving the distance of each point from the pole while dividing the polar angle of the relative vector by a positive number \(n\). When \(n\) is rational, written \(n=p/q\) in lowest terms, the resulting curve closes after a suitable number of copies and is invariant under rotation by \(2\pi/p\) (or a multiple) about the pole. The construction therefore produces a polar array of the transformed base figure. Applied to the cardioid it yields the multicardioid family studied by Henri Brocard; applied to the present parent curve it yields the MultiBowditchHeart figures shown above.</p>
+    <p>Henri Brocard (1845–1922), a French army officer and mathematician, investigated the Brocard points, circle and angle of a triangle from 1875 onward.<sup>2</sup> In 1894 he proposed a particular case of the angular-division construction now named after him; Gaston de Longchamps later called that special case the Brocard trefoil. Robert Ferréol in MathCurve introduced the general name “multicardioid” for the family obtained from a cardioid with arbitrary pole and noted that the same transformation applied to other curves produces well-known families (lines give knots, a circle with pole on its circumference gives roses, etc.).<sup>1,3</sup></p>
+    <p>The parent curve \(x=\sin t\), \(y=\sin(t+\pi/2)-0.5\sin(1.5t+\pi/4)\) is a closed parametric figure of Bowditch/Lissajous type (frequency ratio 2:3 in the second term) selected for its heart-like outline. Curves of this family were studied by Nathaniel Bowditch in 1815 and later by Jules-Antoine Lissajous; they arise as the path of a point under two perpendicular simple harmonic motions. The particular coefficients and phases here produce the heart silhouette. Its Brocard images have no independent classical catalogue name.</p>
+    <p>No engineering or natural-science applications particular to these Brocard images have been located. The underlying Brocard transformation is a purely geometric device for generating rotationally symmetric figures from a given seed curve; any practical use attaches to the seed rather than to the transformed images. The seed itself is an elementary trigonometric parametrization chosen for its compact closed heart shape and has no documented applications of its own beyond the general uses of Lissajous figures in demonstrating oscillatory motion.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml</a> (definition of the Brocard/fan transformation; examples)</li>
+      <li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Brocard/" target="_blank" rel="noopener noreferrer">https://mathshistory.st-andrews.ac.uk/Biographies/Brocard/</a> (biography of Henri Brocard)</li>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/multicardioide/multicardioide.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/multicardioide/multicardioide.shtml</a> (multicardioid as Brocard image of the cardioid; 1894 origin)</li>
+      <li><a href="https://mathworld.wolfram.com/LissajousCurve.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/LissajousCurve.html</a> (Lissajous/Bowditch curves)</li>
+    </ol>
+  </section>
+
+  <section class="code-ribbon">
+    <h2>AutoLISP Code</h2>
+<pre><code>(defun C:MULTIBOWDITCHHEART (/ id iq dcl opt kw mode dpr dct dpt span basept xaxisangle cd sa sb sm om os divcount cosangle sinangle plineents segcount
+                               baseinfo divpt xstep paramstep restartflag xc yc skm a1 a2 x1 y1 x2 y2 eq_display fa fb fc fd fe ff fg fh fi fj fk)
+  (defun M_X (a b c d / e f g h i)
+    (setq e (eval a2)
+          f (- (sin e) b)
+          g (- (- (sin (+ e (/ pi 2.0))) (* 0.5 (sin (+ (* 1.5 e) (/ pi 4.0))))) c)
+          h (atan g f))
+    (if (null fi)
+      (setq fi h)
+      (progn
+        (setq i (- h fi))
+        (while (> i pi) (setq h (- h (* 2.0 pi)) i (- h fi)))
+        (while (< i (- pi)) (setq h (+ h (* 2.0 pi)) i (- h fi)))
+        (setq fi h)))
+    (if d (+ b (* (max 1e-9 (sqrt (+ (* f f) (* g g)))) (cos (/ fi a)))) (+ c (* (max 1e-9 (sqrt (+ (* f f) (* g g)))) (sin (/ fi a))))))
+  (setq id "MultiBowditchHeart"
+        iq "x=x0+ρ cos(α/n), y=y0+ρ sin(α/n), ρ=√((sin(t)-x0)²+(sin(t+π/2)-0.5*sin(1.5*t+π/4)-y0)²), α=atan2(sin(t+π/2)-0.5*sin(1.5*t+π/4)-y0, sin(t)-x0)"
+        dcl nil opt nil kw 0 mode 'polar
+        dpr "# of divisions per fundamental piece"
+        dct 720
+        dpt nil
+        span 720
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_integer 2 "p (n=p/q)" 6)
+        fb (get_integer 2 "q (n=p/q)" 1)
+        fc (GCD fa fb)
+        fd (/ fa fc)
+        fe (/ fb fc)
+        ff (/ (float fa) fb)
+        fg (get_real 0 "x0 (pole x)" 0.0)
+        fh (get_real 0 "y0 (pole y)" 0.0)
+        eq_display (strcat "\np= " (itoa fd) ", q= " (itoa fe) ", x0=" (rtos fg 2 4) ", y0=" (rtos fh 2 4) ")")
+        fi nil
+        xc (list 'M_X ff fg fh T)
+        yc (list 'M_X ff fg fh nil)
+        skm '(T T T)
+        a1 0.0 a2 a1
+        x1 (eval xc) y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc) y2 '(eval yc))
+  (cc)
+  (setq fj (get_integer 0 "N (number of copies" fd)
+        fk (entlast)
+        cd (getvar "cmdecho"))
+  (setvar "cmdecho" 0)
+  (if fk (command "_.array" fk "" "_polar" (list fg fh) fj 360.0 ""))
+  (setvar "cmdecho" cd)
+  (princ))
+(C:MULTIBOWDITCHHEART)</code></pre>
+  </section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>

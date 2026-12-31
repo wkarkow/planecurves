@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multicardioid - Plane Curves with AutoCAD</title>
+  <link rel="stylesheet" href="_styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="header-container">
+      <nav class="main-nav left-nav">
+        <a href="_Main.html">Home</a>
+        <a href="_CurveIndex.html">Curve Lookup</a>
+        <a href="_AliasIndex.html">Alias Lookup</a>
+      </nav>
+      <h2 class="site-title">
+        <a href="_Main.html">Plane Curves with AutoCAD</a>
+      </h2>
+      <nav class="main-nav right-nav">
+        <a href="_EquationIndex.html">Equation Lookup</a>
+        <a href="_ImageIndex.html">Image Lookup</a>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <section class="curve-header">
+    <div class="curve-nav">
+      <a href="#" class="prev-link">Previous curve</a>
+      <a href="#" class="next-link">Next curve</a>
+    </div>
+    <div class="curve-title-block">
+      <h1>Multicardioid</h1>
+      <p class="short-description">The image of the cardioid under the Brocard transformation about a chosen pole.</p>
+    </div>
+  </section>
+
+  <section class="image-gallery">
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid01-360.avif"
+           alt="Multicardioid, p=3,q=1,color-coded by pole location">
+      <figcaption>Multicardioid, p=3,q=1,color-coded by pole location</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid02-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid03-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid04-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid05-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid06-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid07-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid08-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid09-360.avif"
+           alt="Multicardioid, p=1,q=3,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=1,q=3,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid10-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid11-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid12-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid13-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid14-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid15-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid16-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid17-360.avif"
+           alt="Multicardioid, p=1,q=2,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=1,q=2,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid18-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid19-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid20-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid21-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid22-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid23-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid24-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid25-360.avif"
+           alt="Multicardioid, p=2,q=3,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=2,q=3,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid26-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid27-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid28-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid29-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid30-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid31-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid32-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid33-360.avif"
+           alt="Multicardioid, p=4,q=3,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=4,q=3,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid34-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid35-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid36-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid37-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid38-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid39-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid40-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid41-360.avif"
+           alt="Multicardioid, p=3,q=2,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=3,q=2,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid42-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid43-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid44-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid45-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid46-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid47-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid48-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid49-360.avif"
+           alt="Multicardioid, p=5,q=3,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=5,q=3,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid50-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid51-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid52-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid53-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid54-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid55-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid56-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid57-360.avif"
+           alt="Multicardioid, p=2,q=1,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=2,q=1,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid58-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid59-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid60-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid61-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid62-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid63-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid64-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=2,y₀=0, Brocard trefoil">
+      <figcaption>Multicardioid, p=3,q=1,x₀=2,y₀=0, Brocard trefoil</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid65-360.avif"
+           alt="Multicardioid, p=3,q=1,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=3,q=1,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid66-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid67-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid68-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid69-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid70-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid71-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid72-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid73-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=4,q=1,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid74-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid75-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid76-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid77-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid78-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid79-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid80-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid81-360.avif"
+           alt="Multicardioid, p=5,q=1,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=5,q=1,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid82-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=-1,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=-1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid83-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=-0.5,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=-0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid84-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=0,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=0,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid85-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=0.5,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=0.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid86-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=1,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=1,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid87-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=1.5,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=1.5,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid88-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=2,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=2,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid89-360.avif"
+           alt="Multicardioid, p=6,q=1,x₀=3,y₀=0">
+      <figcaption>Multicardioid, p=6,q=1,x₀=3,y₀=0</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid90-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=0,y₀=1">
+      <figcaption>Multicardioid, p=4,q=1,x₀=0,y₀=1</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid91-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=1,y₀=0.5">
+      <figcaption>Multicardioid, p=4,q=1,x₀=1,y₀=0.5</figcaption>
+    </figure>
+    <figure>
+      <img src="Images/MultiCardioid/MultiCardioid92-360.avif"
+           alt="Multicardioid, p=4,q=1,x₀=1.5,y₀=0.5">
+      <figcaption>Multicardioid, p=4,q=1,x₀=1.5,y₀=0.5</figcaption>
+    </figure>
+   </section>
+
+  <section class="equation-ribbon" style="--label-min-width: 220px;">
+    <div class="equation-line">
+      <div class="equation-label">Multicardioid equation:</div>
+      \[
+      \bigl((\rho\cos(\dfrac{p}{q}\theta)-x_0)^2+(\rho\sin(\dfrac{p}{q}\theta)-y_0)^2-(\rho\cos(\dfrac{p}{q}\theta)-x_0)\bigr)^2
+      =(\rho\cos(\dfrac{p}{q}\theta)-x_0)^2+(\rho\sin(\dfrac{p}{q}\theta)-y_0)^2
+      \]
+    </div>
+  </section>
+
+  <section>
+    <h2>History and Applications</h2>
+    <p>The Brocard transformation<sup>1</sup> replaces \(x\) and \(y\) in any Cartesian equation by \(\rho\cos(n\theta)-x_0\) and \(\rho\sin(n\theta)-y_0\), where \((x_0,y_0)\) is the pole of the transformation. To ensure closure of the resulting curve when \(n\) is rational, \(n\) is written as the ratio of integers \(p/q\). The effect is to generate a polar array of copies of the transformed entity about the chosen pole. When the transformation is applied to the cardioid \(r=a(1+\cos\theta)\) whose Cartesian equation is \((x^2+y^2-ax)^2=a^2(x^2+y^2)\), the result is the multicardioid whose equation appears above.</p>
+    <p>Henri Brocard (1845–1922), a French army officer and mathematician, is best known for the Brocard points, Brocard circle and Brocard angle of a triangle, which he investigated from 1875 onward.<sup>2</sup> In 1894 he proposed a particular case of the curve obtained by the angular-division construction now called the Brocard (or fan) transformation; Gaston de Longchamps later named that special case the Brocard trefoil. MathCurve introduced the general name “multicardioid” for the family obtained by applying the transformation to a cardioid with an arbitrary pole<sup>3</sup>, with a link to Brocard's original article. The transformation itself produces rotationally symmetric curves from a wide variety of starting curves (lines yield knots, circles on their circumference yield roses, etc.); the multicardioid is simply the member of that family that begins with a cardioid.</p>
+    <p>No engineering or natural-science applications of the multicardioid itself have been located. The underlying cardioid<sup>4</sup> appears in optics (catacaustic of a circle), gear tooth profiles and certain acoustic or electromagnetic radiation patterns, but those uses attach to the parent curve rather than to its Brocard transforms.</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/brocard/brocard.shtml</a> (definition of the Brocard/fan transformation)</li>
+      <li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Brocard/" target="_blank" rel="noopener noreferrer">https://mathshistory.st-andrews.ac.uk/Biographies/Brocard/</a> (biography of Henri Brocard)</li>
+      <li><a href="https://www.mathcurve.com/courbes2d.gb/multicardioide/multicardioide.shtml" target="_blank" rel="noopener noreferrer">https://www.mathcurve.com/courbes2d.gb/multicardioide/multicardioide.shtml</a> (multicardioid as Brocard image of the cardioid; 1894 origin; Brocard trefoil)</li>
+      <li><a href="https://mathworld.wolfram.com/Cardioid.html" target="_blank" rel="noopener noreferrer">https://mathworld.wolfram.com/Cardioid.html</a> (cardioid equation; brief mention of multicardioid and Brocard trefoil)</li>
+    </ol>
+  </section>
+
+  <section class="code-ribbon">
+    <h2>AutoLISP Code</h2>
+<pre><code>(defun C:MULTICARDIOID (/ id iq dcl opt kw mode dpr dct dpt span basept xaxisangle cd sa sb sm om os divcount cosangle sinangle plineents segcount
+                          baseinfo divpt xstep paramstep restartflag xc yc skm a1 a2 x1 y1 x2 y2 eq_display fa fb fc fd fe ff fg fh fi fj fk)
+  (defun M_X (a b c d / e f g h i j)
+    (setq e (eval a2)
+          f (+ 1.0 (cos e))
+          g (- (* f (cos e)) b)
+          h (- (* f (sin e)) c)
+          i (atan h g))
+    (if (null fi)
+      (setq fi i)
+      (progn
+        (setq j (- i fi))
+        (while (> j pi) (setq i (- i (* 2.0 pi)) j (- i fi)))
+        (while (< j (- pi)) (setq i (+ i (* 2.0 pi)) j (- i fi)))
+        (setq fi i)))
+    (if d (+ b (* (max 1e-9 (sqrt (+ (* g g) (* h h)))) (cos (/ fi a))))
+                 (+ c (* (max 1e-9 (sqrt (+ (* g g) (* h h)))) (sin (/ fi a))))))
+  (setq id "Multicardioid"
+        iq "((ρ cos(nθ)-x₀)²+(ρ sin(nθ)-y₀)²-(ρ cos(nθ)-x₀))²=(ρ cos(nθ)-x₀)²+(ρ sin(nθ)-y₀)²"
+        dcl nil opt nil kw 0 mode 'polar
+        dpr "# of divisions per fundamental piece"
+        dct 360
+        dpt nil
+        span 360
+        kw (ca id iq dcl opt kw mode dpr dct dpt span)
+        fa (get_integer 2 "p (n=p/q)" 3)
+        fb (get_integer 2 "q (n=p/q)" 1)
+        fc (GCD fa fb)
+        fd (/ fa fc)
+        fe (/ fb fc)
+        ff (/ (float fa) fb)
+        fg (get_real 0 "x₀ (pole x)" 2.0)
+        fh (get_real 0 "y₀ (pole y)" 0.0)
+        eq_display (strcat "\np= " (itoa fd) ", q= " (itoa fe) ", x₀=" (rtos fg 2 4) ", y₀=" (rtos fh 2 4) ")")
+        fi nil
+        xc (list 'M_X ff fg fh T)
+        yc (list 'M_X ff fg fh nil)
+        skm '(T T T)
+        a1 0.0 a2 a1
+        x1 (eval xc) y1 (eval yc)
+        a2 '(+ a1 paramstep)
+        x2 '(eval xc) y2 '(eval yc))
+  (cc)
+  (setq fj (get_integer 0 "N (number of copies" fd)
+        fk (entlast)
+        cd (getvar "cmdecho"))
+  (setvar "cmdecho" 0)
+  (if fk (command "_.array" fk "" "_polar" (list fg fh) fj 360.0 ""))
+  (setvar "cmdecho" cd)
+  (princ))
+(C:MULTICARDIOID)</code></pre>
+  </section>
+</main>
+
+<!-- ==================== MODAL ==================== -->
+<div id="imageModal" class="modal">
+  <span class="close-button">&times;</span>
+  <div class="modal-content">
+    <img id="modalImage" src="" alt="Large view of curve">
+    <div id="modalCaption" class="modal-caption"></div>
+  </div>
+</div>
+<!-- ==================== END MODAL ==================== -->
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$", right: "$", display: false},
+        {left: "\\(", right: "\\)", display: false}
+      ]
+    });
+  });
+</script>
+<script src="_Curve-list.js"></script>
+<script src="_Curve-nav.js"></script>
+<script src="_Modal.js"></script>
+</body>
+</html>
