@@ -506,15 +506,14 @@
     <div class="equation-line">
       <div class="equation-label">Multicardioid equation:</div>
       \[
-      \bigl((\rho\cos(\dfrac{p}{q}\theta)-x_0)^2+(\rho\sin(\dfrac{p}{q}\theta)-y_0)^2-(\rho\cos(\dfrac{p}{q}\theta)-x_0)\bigr)^2
-      =(\rho\cos(\dfrac{p}{q}\theta)-x_0)^2+(\rho\sin(\dfrac{p}{q}\theta)-y_0)^2
+      \bigl((\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(\dfrac{p}{q}\theta)-x_0)^2+(\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(\dfrac{p}{q}\theta)-y_0)^2-(\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(\dfrac{p}{q}\theta)-x_0)\bigr)^2 \\\\ =(\sqrt{(x-x_0)^2+(y-y_0)^2}\cos(\dfrac{p}{q}\theta)-x_0)^2+(\sqrt{(x-x_0)^2+(y-y_0)^2}\sin(\dfrac{p}{q}\theta)-y_0)^2
       \]
     </div>
   </section>
 
   <section>
     <h2>History and Applications</h2>
-    <p>The Brocard transformation<sup>1</sup> replaces \(x\) and \(y\) in any Cartesian equation by \(\rho\cos(n\theta)-x_0\) and \(\rho\sin(n\theta)-y_0\), where \((x_0,y_0)\) is the pole of the transformation. To ensure closure of the resulting curve when \(n\) is rational, \(n\) is written as the ratio of integers \(p/q\). The effect is to generate a polar array of copies of the transformed entity about the chosen pole. When the transformation is applied to the cardioid \(r=a(1+\cos\theta)\) whose Cartesian equation is \((x^2+y^2-ax)^2=a^2(x^2+y^2)\), the result is the multicardioid whose equation appears above.</p>
+    <p>The Brocard transformation<sup>1</sup> replaces \(x\) and \(y\) in any Cartesian equation by \(\rho\cos(n\theta)-x_0\) and \(\rho\sin(n\theta)-y_0\), where \((x_0,y_0)\) is the pole of the transformation and \(\rho=\sqrt{(x-x_0)^2+(y-y_0)^2}\). To ensure closure of the resulting curve when \(n\) is rational, \(n\) is written as the ratio of integers \(p/q\). The effect is to generate a polar array of copies of the transformed entity about the chosen pole. When the transformation is applied to the cardioid \(r=a(1+\cos\theta)\) whose Cartesian equation is \((x^2+y^2-ax)^2=a^2(x^2+y^2)\), the result is the multicardioid whose equation appears above.</p>
     <p>Henri Brocard (1845–1922), a French army officer and mathematician, is best known for the Brocard points, Brocard circle and Brocard angle of a triangle, which he investigated from 1875 onward.<sup>2</sup> In 1894 he proposed a particular case of the curve obtained by the angular-division construction now called the Brocard (or fan) transformation; Gaston de Longchamps later named that special case the Brocard trefoil. MathCurve introduced the general name “multicardioid” for the family obtained by applying the transformation to a cardioid with an arbitrary pole<sup>3</sup>, with a link to Brocard's original article. The transformation itself produces rotationally symmetric curves from a wide variety of starting curves (lines yield knots, circles on their circumference yield roses, etc.); the multicardioid is simply the member of that family that begins with a cardioid.</p>
     <p>No engineering or natural-science applications of the multicardioid itself have been located. The underlying cardioid<sup>4</sup> appears in optics (catacaustic of a circle), gear tooth profiles and certain acoustic or electromagnetic radiation patterns, but those uses attach to the parent curve rather than to its Brocard transforms.</p>
   </section>

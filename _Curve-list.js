@@ -3129,8 +3129,8 @@ images: {
     aliases: ["Brocard Trefoil Curve"],
     done: true,
     imgCount: 92,
-    equation: "\\bigl((\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0)^2+(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0)^2-(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0)\\bigr)^2 =(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0)^2+(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0)^2",
-    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+    equation: "\\bigl((\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(\\dfrac{p}{q}\\theta)-x_0)^2+(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(\\dfrac{p}{q}\\theta)-y_0)^2-(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(\\dfrac{p}{q}\\theta)-x_0)\\bigr)^2 \\\\ =(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(\\dfrac{p}{q}\\theta)-x_0)^2+(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(\\dfrac{p}{q}\\theta)-y_0)^2",
+    eqFind: ["x^4", "y^4", "cos^2", "sin^2", "p", "q"],
 images: {
       canonical: "Images/MultiCardioid/MultiCardioid01-360.avif",
       variant1: "Images/MultiCardioid/MultiCardioid32-360.avif",
@@ -3144,8 +3144,8 @@ images: {
     aliases: ["Brocard Trefoil Curve"],
     done: true,
     imgCount: 18,
-    equation: "4\\bigl(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0\\bigr)^2 =\\bigl(1-\\bigl(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0\\bigr)^2\\bigr)^3",
-    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+    equation: "4\\bigl(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(\\dfrac{p}{q}\\theta)-y_0\\bigr)^2 =\\bigl(1-\\bigl(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(\\dfrac{p}{q}\\theta)-x_0\\bigr)^2\\bigr)^3",
+    eqFind: ["x^6", "y^6", "cos^2", "sin^2", "p", "q"],
 images: {
       canonical: "Images/MultiDQLogo/MultiDQLogo02-360.avif",
       variant1: "Images/MultiDQLogo/MultiDQLogo07-360.avif",
@@ -3159,8 +3159,8 @@ images: {
     aliases: [],
     done: true,
     imgCount: 17,
-    equation: "b^2\\bigl(\\rho\\cos(\\dfrac{p}{q}\\theta)-x_0\\bigr)^2 + a^2\\bigl(\\rho\\sin(\\dfrac{p}{q}\\theta)-y_0\\bigr)^2 = a^2 b^2",
-    eqFind: ["rho^2", "cos^2", "sin^2", "p", "q"],
+    equation: "b^2\\bigl(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos(\\dfrac{p}{q}\\theta)-x_0\\bigr)^2 + a^2\\bigl(\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin(\\dfrac{p}{q}\\theta)-y_0\\bigr)^2 = a^2 b^2",
+    eqFind: ["x^4", "y^4", "cos^2", "sin^2", "p", "q"],
 images: {
       canonical: "Images/MultiEllipse/MultiEllipse01-360.avif",
       variant1: "Images/MultiEllipse/MultiEllipse11-360.avif",
@@ -3174,12 +3174,27 @@ images: {
     aliases: [],
     done: true,
     imgCount: 20,
-    equation: "x_0+\\rho\\cos\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\cos t+2\\sqrt{2}\\cos(\\dfrac{t}{2}),\\quad y_0+\\rho\\sin\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\sin t",
-    eqFind: ["rho", "cos", "sqrt", "theta", "sin", "p", "q"],
+    equation: "x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\cos t+2\\sqrt{2}\\cos(\\dfrac{t}{2}),\\quad y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\sin t",
+    eqFind: ["x^2", "y^2", "cos", "sqrt", "theta", "sin", "p", "q"],
 images: {
       canonical: "Images/MultiFish/MultiFish10-360.avif",
       variant1: "Images/MultiFish/MultiFish14-360.avif",
       variant2: "Images/MultiFish/MultiFish17-360.avif"
+    }
+  },
+  {
+    id: "multiraindrop",
+    title: "MultiRaindrop",
+    filename: "MultiRaindrop.html",
+    aliases: [],
+    done: true,
+    imgCount: 21,
+    equation: "x_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\cos\\bigl(\\dfrac{p}{q}\\theta\\bigr)=\\dfrac{3(\\cos t+1)\\sin t}{4\\cos t+5},\\quad y_0+\\sqrt{(x-x_0)^2+(y-y_0)^2}\\sin\\bigl(\\dfrac{p}{q}\\theta\\bigr)=-\\dfrac{6\\cos^{2}t+14\\cos t+7}{2(4\\cos t+5)} ",
+    eqFind: ["x^2", "y^2", "cos", "sqrt", "theta", "sin", "p", "q"],
+images: {
+      canonical: "Images/MultiRaindrop/MultiRaindrop10-360.avif",
+      variant1: "Images/MultiRaindrop/MultiRaindrop14-360.avif",
+      variant2: "Images/MultiRaindrop/MultiRaindrop21-360.avif"
     }
   },
   {
