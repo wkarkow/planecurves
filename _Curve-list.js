@@ -835,6 +835,51 @@ images: {
     }
   },
   {
+    id: "circlecatsine",
+    title: "Circular Catastrophic Sine Curve",
+    filename: "CircleCatSine.html",
+    aliases: [],
+    done: true,
+    imgCount: 20,
+    equation: "r = n \\pm (n\\theta)^a\\sin(n\\theta)",
+    eqFind: ["r=", "n", "theta^"],
+images: {
+      canonical: "Images/CircleCatSine/CircleCatSine01-360.avif",
+      variant1: "Images/CircleCatSine/CircleCatSine12-360.avif",
+      variant2: "Images/CircleCatSine/CircleCatSine16-360.avif"
+    }
+  },
+  {
+    id: "circlesine",
+    title: "Circular Sine Curve",
+    filename: "CircleSine.html",
+    aliases: [],
+    done: true,
+    imgCount: 13,
+    equation: "r = \\dfrac{n\\pi}{b} \\pm a \\sin(n\\theta)",
+    eqFind: ["r=", "theta"],
+images: {
+      canonical: "Images/CircleSine/CircleSine01-360.avif",
+      variant1: "Images/CircleSine/CircleSine08-360.avif",
+      variant2: "Images/CircleSine/CircleSine12-360.avif"
+    }
+  },
+  {
+    id: "circlesinesum",
+    title: "Circular Sine Summation Curve",
+    filename: "CircleSineSum.html",
+    aliases: [],
+    done: true,
+    imgCount: 3,
+    equation: "r = n \\pm \\bigl[ a \\sin(n\\theta)^{b} + c \\sin(d n \\theta)^{e} \\bigr]",
+    eqFind: ["r=", "theta", "sin^", "n"],
+images: {
+      canonical: "Images/CircleSineSum/CircleSineSum01-360.avif",
+      variant1: "Images/CircleSineSum/CircleSineSum02-360.avif",
+      variant2: "Images/CircleSineSum/CircleSineSum03-360.avif"
+    }
+  },
+  {
     id: "circular-asymptotic-spiral",
     title: "Circular Asymptotic Spiral",
     filename: "AsympCircle.html",
